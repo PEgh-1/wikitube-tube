@@ -649,11 +649,11 @@
       "cards": [
         {
           "shot": 4,
-          "on": "sweating",
+          "on": "avoid",
           "kind": "avoid",
           "title": "Avoid",
           "text": "Wearing them during heavy sweating.",
-          "dur": 4.4
+          "dur": 3.4
         }
       ],
       "gags": [
@@ -737,11 +737,11 @@
       "cards": [
         {
           "shot": 3,
-          "on": "pocket",
+          "on": "Keep",
           "kind": "avoid",
           "title": "Avoid",
           "text": "Carrying the case loose in a pocket full of lint.",
-          "dur": 4.4
+          "dur": 3.8
         }
       ],
       "gags": [],

@@ -362,5 +362,23 @@
     ],
     "badge": "THE MISTAKE EVERYONE MAKES",
     "mascot": "panic"
+  },
+  "2026-12-03-clean-airpods-case-ear-tips": {
+    "photo": "thumbs/airpods.jpg",
+    "position": "40% 45%",
+    "zoom": 1.5,
+    "lines": [
+      {
+        "text": "MUFFLED",
+        "hi": true,
+        "size": 130
+      },
+      {
+        "text": "AIRPODS?",
+        "size": 126
+      }
+    ],
+    "badge": "CLEAN THEM SAFELY",
+    "mascot": "idea"
   }
 }

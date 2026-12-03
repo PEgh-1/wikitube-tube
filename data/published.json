@@ -409,5 +409,25 @@
       "publishAt": "2026-12-06T11:30:00.000Z",
       "url": "https://youtube.com/shorts/kiu7eLLtRss"
     }
+  },
+  {
+    "episodeId": "2026-11-26-clean-inside-windshield",
+    "title": "How to Clean the Inside of Your Windshield (The Mistake Everyone Makes)",
+    "long": {
+      "videoId": "poqeeG4bb-Q",
+      "publishAt": "2026-12-07T16:30:00.000Z",
+      "url": "https://youtu.be/poqeeG4bb-Q"
+    },
+    "short": {
+      "videoId": "4nDBRZF0d58",
+      "publishAt": "2026-12-07T17:00:00.000Z",
+      "url": "https://youtube.com/shorts/4nDBRZF0d58"
+    },
+    "uploadedAt": "2026-12-03T10:58:11.847Z",
+    "short2": {
+      "videoId": "pzUZMXmVzh4",
+      "publishAt": "2026-12-07T11:30:00.000Z",
+      "url": "https://youtube.com/shorts/pzUZMXmVzh4"
+    }
   }
 ]

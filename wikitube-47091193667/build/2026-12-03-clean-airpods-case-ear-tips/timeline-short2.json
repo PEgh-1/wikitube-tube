@@ -1,0 +1,338 @@
+{
+  "kind": "short",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "totalSec": 17.266666666666666,
+  "durationInFrames": 518,
+  "scenes": [
+    {
+      "type": "short2-hook",
+      "kind": "mistake",
+      "title": "Canned air on AirPods",
+      "image": {
+        "key": "short2-hook.jpg",
+        "kind": "photo",
+        "width": 1080,
+        "height": 1920,
+        "provider": "gemini-web",
+        "file": "assets/2026-12-03-clean-airpods-case-ear-tips/images/short2-hook.jpg",
+        "focus": null
+      },
+      "start": 0,
+      "duration": 2.8666666666666667,
+      "segments": [
+        {
+          "id": "short2-hook",
+          "file": "assets/2026-12-03-clean-airpods-case-ear-tips/audio/short2-hook.mp3",
+          "at": 0,
+          "duration": 2.507755,
+          "words": [
+            {
+              "w": "Don't",
+              "s": 0,
+              "e": 0.255
+            },
+            {
+              "w": "use",
+              "s": 0.337,
+              "e": 0.569
+            },
+            {
+              "w": "compressed",
+              "s": 0.604,
+              "e": 1.103
+            },
+            {
+              "w": "air",
+              "s": 1.161,
+              "e": 1.347
+            },
+            {
+              "w": "on",
+              "s": 1.428,
+              "e": 1.521
+            },
+            {
+              "w": "your",
+              "s": 1.568,
+              "e": 1.684
+            },
+            {
+              "w": "AirPods.",
+              "s": 1.742,
+              "e": 2.508
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "short2-beat",
+      "kind": "mistake",
+      "index": 1,
+      "total": 2,
+      "label": "Why it fails",
+      "title": "It damages the speaker",
+      "image": {
+        "key": "mistake-3",
+        "kind": "photo",
+        "width": 1920,
+        "height": 1080,
+        "provider": "gemini-web",
+        "file": "assets/2026-12-03-clean-airpods-case-ear-tips/images/mistake-3.jpg",
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "start": 2.8666666666666667,
+      "duration": 4.666666666666667,
+      "segments": [
+        {
+          "id": "short2-beat-1",
+          "file": "assets/2026-12-03-clean-airpods-case-ear-tips/audio/short2-beat-1.mp3",
+          "at": 2.8666666666666667,
+          "duration": 4.318912,
+          "words": [
+            {
+              "w": "Compressed",
+              "s": 0,
+              "e": 0.511
+            },
+            {
+              "w": "air",
+              "s": 0.569,
+              "e": 0.755
+            },
+            {
+              "w": "or",
+              "s": 0.836,
+              "e": 0.917
+            },
+            {
+              "w": "a",
+              "s": 0.964,
+              "e": 0.987
+            },
+            {
+              "w": "vacuum",
+              "s": 1.057,
+              "e": 1.463
+            },
+            {
+              "w": "on",
+              "s": 1.509,
+              "e": 1.579
+            },
+            {
+              "w": "the",
+              "s": 1.626,
+              "e": 1.695
+            },
+            {
+              "w": "speaker",
+              "s": 1.73,
+              "e": 2.148
+            },
+            {
+              "w": "can",
+              "s": 2.392,
+              "e": 2.578
+            },
+            {
+              "w": "damage",
+              "s": 2.659,
+              "e": 3.088
+            },
+            {
+              "w": "the",
+              "s": 3.135,
+              "e": 3.205
+            },
+            {
+              "w": "delicate",
+              "s": 3.263,
+              "e": 3.669
+            },
+            {
+              "w": "parts.",
+              "s": 3.704,
+              "e": 4.319
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "short2-beat",
+      "kind": "mistake",
+      "index": 2,
+      "total": 2,
+      "label": "Do this instead",
+      "title": "A dry cotton swab",
+      "image": {
+        "key": "step-3",
+        "query": "cotton swab earbud mesh",
+        "prompt": "On a light wooden desk next to a bright window: a hand gently rubbing the tip of a clean dry white cotton swab on the speaker mesh of a plain white wireless earbud with a short stem, no logo held between two fingers of the other hand, macro close-up. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "assets/2026-12-03-clean-airpods-case-ear-tips/images/step-3-2.jpg",
+        "kind": "photo",
+        "width": 1920,
+        "height": 1080,
+        "provider": "gemini-web",
+        "credit": null,
+        "text": "Use a clean, dry cotton swab, and gently rub the mesh, using very light pressure.",
+        "wordStart": 19,
+        "focus": null,
+        "notes": null,
+        "fx": null,
+        "punchOn": null,
+        "compareFile": null,
+        "compareLabels": null
+      },
+      "start": 7.533333333333333,
+      "duration": 6.1,
+      "segments": [
+        {
+          "id": "short2-beat-2",
+          "file": "assets/2026-12-03-clean-airpods-case-ear-tips/audio/short2-beat-2.mp3",
+          "at": 7.533333333333333,
+          "duration": 5.758549,
+          "words": [
+            {
+              "w": "Use",
+              "s": 0,
+              "e": 0.244
+            },
+            {
+              "w": "a",
+              "s": 0.279,
+              "e": 0.302
+            },
+            {
+              "w": "clean,",
+              "s": 0.36,
+              "e": 0.766
+            },
+            {
+              "w": "dry",
+              "s": 0.848,
+              "e": 1.161
+            },
+            {
+              "w": "cotton",
+              "s": 1.277,
+              "e": 1.637
+            },
+            {
+              "w": "swab,",
+              "s": 1.707,
+              "e": 2.275
+            },
+            {
+              "w": "and",
+              "s": 2.45,
+              "e": 2.612
+            },
+            {
+              "w": "gently",
+              "s": 2.682,
+              "e": 3.03
+            },
+            {
+              "w": "rub",
+              "s": 3.1,
+              "e": 3.262
+            },
+            {
+              "w": "the",
+              "s": 3.332,
+              "e": 3.402
+            },
+            {
+              "w": "mesh,",
+              "s": 3.448,
+              "e": 3.924
+            },
+            {
+              "w": "using",
+              "s": 4.133,
+              "e": 4.447
+            },
+            {
+              "w": "very",
+              "s": 4.528,
+              "e": 4.772
+            },
+            {
+              "w": "light",
+              "s": 4.841,
+              "e": 5.05
+            },
+            {
+              "w": "pressure.",
+              "s": 5.108,
+              "e": 5.758
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "short-cta",
+      "start": 13.633333333333333,
+      "duration": 3.6333333333333333,
+      "segments": [
+        {
+          "id": "short2-cta",
+          "file": "assets/2026-12-03-clean-airpods-case-ear-tips/audio/short2-cta.mp3",
+          "at": 13.633333333333333,
+          "duration": 2.647075,
+          "words": [
+            {
+              "w": "The",
+              "s": 0,
+              "e": 0.104
+            },
+            {
+              "w": "full",
+              "s": 0.151,
+              "e": 0.372
+            },
+            {
+              "w": "seven-step",
+              "s": 0.453,
+              "e": 1.045
+            },
+            {
+              "w": "guide",
+              "s": 1.126,
+              "e": 1.509
+            },
+            {
+              "w": "is",
+              "s": 1.555,
+              "e": 1.672
+            },
+            {
+              "w": "on",
+              "s": 1.741,
+              "e": 1.846
+            },
+            {
+              "w": "the",
+              "s": 1.904,
+              "e": 1.973
+            },
+            {
+              "w": "channel.",
+              "s": 2.02,
+              "e": 2.647
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "chapters": []
+}

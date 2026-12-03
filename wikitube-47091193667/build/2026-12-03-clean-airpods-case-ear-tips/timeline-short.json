@@ -1,0 +1,479 @@
+{
+  "kind": "short",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "totalSec": 30.033333333333335,
+  "durationInFrames": 901,
+  "scenes": [
+    {
+      "type": "short-hook",
+      "title": "How to Clean Your AirPods",
+      "punch": "Muffled AirPods?",
+      "image": {
+        "key": "hero",
+        "query": "white wireless earbuds charging case",
+        "prompt": "White wireless earbuds and an open charging case on a clean desk with a soft cloth and cotton swabs beside them, shallow depth of field, photorealistic, no text",
+        "file": "assets/2026-12-03-clean-airpods-case-ear-tips/images/hero.jpg",
+        "kind": "photo",
+        "width": 1920,
+        "height": 1080,
+        "provider": "gemini-web",
+        "credit": null
+      },
+      "start": 0,
+      "duration": 7.233333333333333,
+      "segments": [
+        {
+          "id": "short-hook",
+          "file": "assets/2026-12-03-clean-airpods-case-ear-tips/audio/short-hook.mp3",
+          "at": 0,
+          "duration": 6.873107,
+          "words": [
+            {
+              "w": "Muffled",
+              "s": 0,
+              "e": 0.383
+            },
+            {
+              "w": "AirPods?",
+              "s": 0.418,
+              "e": 1.138
+            },
+            {
+              "w": "The",
+              "s": 1.649,
+              "e": 1.777
+            },
+            {
+              "w": "speaker",
+              "s": 1.858,
+              "e": 2.229
+            },
+            {
+              "w": "mesh",
+              "s": 2.299,
+              "e": 2.613
+            },
+            {
+              "w": "is",
+              "s": 2.682,
+              "e": 2.845
+            },
+            {
+              "w": "clogged.",
+              "s": 2.914,
+              "e": 3.553
+            },
+            {
+              "w": "Never",
+              "s": 3.994,
+              "e": 4.273
+            },
+            {
+              "w": "poke",
+              "s": 4.343,
+              "e": 4.598
+            },
+            {
+              "w": "it",
+              "s": 4.621,
+              "e": 4.691
+            },
+            {
+              "w": "with",
+              "s": 4.726,
+              "e": 4.853
+            },
+            {
+              "w": "a",
+              "s": 4.9,
+              "e": 4.923
+            },
+            {
+              "w": "pin.",
+              "s": 4.969,
+              "e": 5.445
+            },
+            {
+              "w": "Do",
+              "s": 5.956,
+              "e": 6.154
+            },
+            {
+              "w": "this.",
+              "s": 6.235,
+              "e": 6.873
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "short-step",
+      "index": 1,
+      "total": 3,
+      "title": "Wipe the outside",
+      "image": {
+        "key": "step-2",
+        "query": "wiping earbuds cloth",
+        "prompt": "On a light wooden desk next to a bright window: a hand wiping the white body of a plain white wireless earbud with a short stem, no logo with a soft dry grey lint-free cloth, the open charging case beside it, close-up. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "assets/2026-12-03-clean-airpods-case-ear-tips/images/step-2-1.jpg",
+        "kind": "photo",
+        "width": 1920,
+        "height": 1080,
+        "provider": "gemini-web",
+        "credit": null,
+        "text": "Step two. Use a soft, dry, lint-free cloth to wipe the body of each earbud.",
+        "wordStart": 0,
+        "focus": null,
+        "notes": null,
+        "fx": null,
+        "punchOn": null,
+        "compareFile": null,
+        "compareLabels": null
+      },
+      "start": 7.233333333333333,
+      "duration": 7.633333333333334,
+      "segments": [
+        {
+          "id": "short-step-1",
+          "file": "assets/2026-12-03-clean-airpods-case-ear-tips/audio/short-step-1.mp3",
+          "at": 7.233333333333333,
+          "duration": 7.291066,
+          "words": [
+            {
+              "w": "One.",
+              "s": 0,
+              "e": 0.395
+            },
+            {
+              "w": "Wipe",
+              "s": 0.906,
+              "e": 1.195
+            },
+            {
+              "w": "the",
+              "s": 1.23,
+              "e": 1.311
+            },
+            {
+              "w": "earbuds",
+              "s": 1.37,
+              "e": 1.904
+            },
+            {
+              "w": "with",
+              "s": 1.962,
+              "e": 2.113
+            },
+            {
+              "w": "a",
+              "s": 2.159,
+              "e": 2.194
+            },
+            {
+              "w": "soft,",
+              "s": 2.263,
+              "e": 2.681
+            },
+            {
+              "w": "dry,",
+              "s": 2.716,
+              "e": 3.169
+            },
+            {
+              "w": "lint-free",
+              "s": 3.262,
+              "e": 3.842
+            },
+            {
+              "w": "cloth.",
+              "s": 3.889,
+              "e": 4.481
+            },
+            {
+              "w": "Keep",
+              "s": 4.992,
+              "e": 5.212
+            },
+            {
+              "w": "moisture",
+              "s": 5.305,
+              "e": 5.805
+            },
+            {
+              "w": "out",
+              "s": 5.886,
+              "e": 6.141
+            },
+            {
+              "w": "of",
+              "s": 6.199,
+              "e": 6.257
+            },
+            {
+              "w": "the",
+              "s": 6.315,
+              "e": 6.385
+            },
+            {
+              "w": "openings.",
+              "s": 6.455,
+              "e": 7.291
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "short-step",
+      "index": 2,
+      "total": 3,
+      "title": "Dry swab the mesh",
+      "image": {
+        "key": "step-3",
+        "query": "cotton swab earbud mesh",
+        "prompt": "On a light wooden desk next to a bright window: a hand gently rubbing the tip of a clean dry white cotton swab on the speaker mesh of a plain white wireless earbud with a short stem, no logo held between two fingers of the other hand, macro close-up. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "assets/2026-12-03-clean-airpods-case-ear-tips/images/step-3-2.jpg",
+        "kind": "photo",
+        "width": 1920,
+        "height": 1080,
+        "provider": "gemini-web",
+        "credit": null,
+        "text": "Use a clean, dry cotton swab, and gently rub the mesh, using very light pressure.",
+        "wordStart": 19,
+        "focus": null,
+        "notes": null,
+        "fx": null,
+        "punchOn": null,
+        "compareFile": null,
+        "compareLabels": null
+      },
+      "start": 14.866666666666667,
+      "duration": 6.333333333333333,
+      "segments": [
+        {
+          "id": "short-step-2",
+          "file": "assets/2026-12-03-clean-airpods-case-ear-tips/audio/short-step-2.mp3",
+          "at": 14.866666666666667,
+          "duration": 5.990748,
+          "words": [
+            {
+              "w": "Two.",
+              "s": 0,
+              "e": 0.499
+            },
+            {
+              "w": "Gently",
+              "s": 0.94,
+              "e": 1.312
+            },
+            {
+              "w": "rub",
+              "s": 1.37,
+              "e": 1.544
+            },
+            {
+              "w": "the",
+              "s": 1.626,
+              "e": 1.695
+            },
+            {
+              "w": "speaker",
+              "s": 1.73,
+              "e": 2.09
+            },
+            {
+              "w": "mesh",
+              "s": 2.148,
+              "e": 2.415
+            },
+            {
+              "w": "with",
+              "s": 2.473,
+              "e": 2.613
+            },
+            {
+              "w": "a",
+              "s": 2.659,
+              "e": 2.682
+            },
+            {
+              "w": "dry",
+              "s": 2.74,
+              "e": 3.031
+            },
+            {
+              "w": "cotton",
+              "s": 3.123,
+              "e": 3.483
+            },
+            {
+              "w": "swab.",
+              "s": 3.565,
+              "e": 4.145
+            },
+            {
+              "w": "Never",
+              "s": 4.586,
+              "e": 4.888
+            },
+            {
+              "w": "use",
+              "s": 5.004,
+              "e": 5.248
+            },
+            {
+              "w": "a",
+              "s": 5.283,
+              "e": 5.318
+            },
+            {
+              "w": "pin.",
+              "s": 5.364,
+              "e": 5.991
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "short-step",
+      "index": 3,
+      "total": 3,
+      "title": "Wash the tips",
+      "image": {
+        "key": "step-5",
+        "query": "rinsing silicone ear tips",
+        "prompt": "At a bathroom wash basin with a gentle stream of clear water running from the tap: fingers rinsing two small white silicone ear tips under the water, no soap anywhere, a folded grey cloth on the edge of the basin, close-up. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "assets/2026-12-03-clean-airpods-case-ear-tips/images/step-5-2.jpg",
+        "kind": "photo",
+        "width": 1920,
+        "height": 1080,
+        "provider": "gemini-web",
+        "credit": null,
+        "text": "Wash them under running water, since Apple advises against soap, and dry them completely with a lint-free cloth.",
+        "wordStart": 25,
+        "focus": null,
+        "notes": null,
+        "fx": null,
+        "punchOn": null,
+        "compareFile": null,
+        "compareLabels": null
+      },
+      "start": 21.2,
+      "duration": 6.3,
+      "segments": [
+        {
+          "id": "short-step-3",
+          "file": "assets/2026-12-03-clean-airpods-case-ear-tips/audio/short-step-3.mp3",
+          "at": 21.2,
+          "duration": 5.944308,
+          "words": [
+            {
+              "w": "Three.",
+              "s": 0,
+              "e": 0.546
+            },
+            {
+              "w": "Rinse",
+              "s": 0.987,
+              "e": 1.289
+            },
+            {
+              "w": "removable",
+              "s": 1.37,
+              "e": 1.939
+            },
+            {
+              "w": "silicone",
+              "s": 1.985,
+              "e": 2.543
+            },
+            {
+              "w": "ear",
+              "s": 2.589,
+              "e": 2.763
+            },
+            {
+              "w": "tips",
+              "s": 2.821,
+              "e": 3.112
+            },
+            {
+              "w": "with",
+              "s": 3.158,
+              "e": 3.321
+            },
+            {
+              "w": "water,",
+              "s": 3.379,
+              "e": 3.831
+            },
+            {
+              "w": "and",
+              "s": 4.157,
+              "e": 4.366
+            },
+            {
+              "w": "dry",
+              "s": 4.447,
+              "e": 4.737
+            },
+            {
+              "w": "them",
+              "s": 4.807,
+              "e": 4.981
+            },
+            {
+              "w": "completely.",
+              "s": 5.062,
+              "e": 5.944
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "short-cta",
+      "start": 27.5,
+      "duration": 2.533333333333333,
+      "segments": [
+        {
+          "id": "short-cta",
+          "file": "assets/2026-12-03-clean-airpods-case-ear-tips/audio/short-cta.mp3",
+          "at": 27.5,
+          "duration": 1.532517,
+          "words": [
+            {
+              "w": "Full",
+              "s": 0,
+              "e": 0.244
+            },
+            {
+              "w": "guide",
+              "s": 0.302,
+              "e": 0.627
+            },
+            {
+              "w": "on",
+              "s": 0.662,
+              "e": 0.731
+            },
+            {
+              "w": "the",
+              "s": 0.778,
+              "e": 0.848
+            },
+            {
+              "w": "channel.",
+              "s": 0.882,
+              "e": 1.533
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "startedAt": "2026-12-03T10:58:17.573Z",
+  "mock": false,
+  "skipUpload": true,
+  "steps": [
+    {
+      "id": "generate",
+      "status": "ok",
+      "seconds": 0
+    },
+    {
+      "id": "tts",
+      "status": "ok",
+      "seconds": 0
+    },
+    {
+      "id": "images",
+      "status": "ok",
+      "seconds": 1
+    },
+    {
+      "id": "render",
+      "status": "ok",
+      "seconds": 1106
+    },
+    {
+      "id": "srt",
+      "status": "ok",
+      "seconds": 0
+    },
+    {
+      "id": "qc",
+      "status": "ok",
+      "seconds": 15
+    },
+    {
+      "id": "upload",
+      "status": "skipped"
+    }
+  ],
+  "ok": true,
+  "finishedAt": "2026-12-03T11:17:00.446Z",
+  "episodeId": "2026-12-03-clean-airpods-case-ear-tips"
+}

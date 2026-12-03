@@ -80,7 +80,7 @@ P = {
  7: [
   C + "macro close-up of a faint thin haze beginning to form on the inside of a clean windshield in glancing light, a fingertip hovering near it without touching.",
   C + "a fingertip stopped just short of the glass, one oily fingerprint visible on the inside of the windshield, close-up.",
-  C + "a hand held flat in a stop gesture above an unlit plain white cigarette and a plain black vape pen lying on the centre console, close-up.",
+  C + "an open hand held up flat in a calm stop gesture in front of the perfectly clean, clear windshield, tidy clean cabin, close-up.",
   C + "a hand wiping the top of the grey dashboard with a damp microfiber cloth, a clean stripe through a light layer of dust, the windshield just above.",
   C + "a hand pushing a plain unlabelled aerosol can away, one patch of the dashboard unnaturally glossy and shiny and reflecting in the windshield above it.",
   C + "a hand pressing the window switch on the driver's door, the side window half lowered, bright summer trees outside.",

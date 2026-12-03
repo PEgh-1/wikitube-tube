@@ -344,5 +344,23 @@
     ],
     "badge": "8 KITCHEN BASICS",
     "mascot": "idea"
+  },
+  "2026-11-26-clean-inside-windshield": {
+    "photo": "thumbs/windshield.jpg",
+    "position": "62% 78%",
+    "zoom": 1.5,
+    "lines": [
+      {
+        "text": "HAZY",
+        "hi": true,
+        "size": 150
+      },
+      {
+        "text": "WINDSHIELD?",
+        "size": 104
+      }
+    ],
+    "badge": "THE MISTAKE EVERYONE MAKES",
+    "mascot": "panic"
   }
 }

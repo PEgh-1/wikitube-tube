@@ -389,5 +389,25 @@
       "publishAt": "2026-12-05T11:30:00.000Z",
       "url": "https://youtube.com/shorts/R5zMyqyuk3M"
     }
+  },
+  {
+    "episodeId": "2026-12-02-learn-to-cook-basics",
+    "title": "Learn to Cook: 8 Kitchen Basics Every Beginner Should Know",
+    "long": {
+      "videoId": "wZkt-DcHkvU",
+      "publishAt": "2026-12-06T16:30:00.000Z",
+      "url": "https://youtu.be/wZkt-DcHkvU"
+    },
+    "short": {
+      "videoId": "SX6PEztF4ew",
+      "publishAt": "2026-12-06T17:00:00.000Z",
+      "url": "https://youtube.com/shorts/SX6PEztF4ew"
+    },
+    "uploadedAt": "2026-12-03T10:00:17.544Z",
+    "short2": {
+      "videoId": "kiu7eLLtRss",
+      "publishAt": "2026-12-06T11:30:00.000Z",
+      "url": "https://youtube.com/shorts/kiu7eLLtRss"
+    }
   }
 ]

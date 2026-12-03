@@ -429,5 +429,25 @@
       "publishAt": "2026-12-07T11:30:00.000Z",
       "url": "https://youtube.com/shorts/pzUZMXmVzh4"
     }
+  },
+  {
+    "episodeId": "2026-12-03-clean-airpods-case-ear-tips",
+    "title": "How to Clean AirPods (Fix Muffled Sound Without Damaging Them)",
+    "long": {
+      "videoId": "kWqeLdD3KZI",
+      "publishAt": "2026-12-08T16:30:00.000Z",
+      "url": "https://youtu.be/kWqeLdD3KZI"
+    },
+    "short": {
+      "videoId": "8AiWgwrxWuA",
+      "publishAt": "2026-12-08T17:00:00.000Z",
+      "url": "https://youtube.com/shorts/8AiWgwrxWuA"
+    },
+    "uploadedAt": "2026-12-03T11:22:03.576Z",
+    "short2": {
+      "videoId": "ShCGfinuoVo",
+      "publishAt": "2026-12-08T11:30:00.000Z",
+      "url": "https://youtube.com/shorts/ShCGfinuoVo"
+    }
   }
 ]

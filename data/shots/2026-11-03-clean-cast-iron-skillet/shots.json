@@ -1,416 +1,301 @@
 {
   "episodeId": "2026-11-03-clean-cast-iron-skillet",
+  "version": 3,
   "source": "gemini-web (navigateur, sans API)",
-  "style": "Photorealistic photograph for a cooking how-to video. Home kitchen with a light oak countertop and white subway tiles, natural soft window light, warm tones, shallow depth of field. Always the same well-used black cast iron skillet (10 inch, one long handle). 16:9 landscape format. No text, no letters, no captions, no logos, no watermark.",
+  "style": "Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust-orange cotton shirt, only hands and forearms in the frame, no head, no face. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+  "hero": {
+    "prompt": "In a bright kitchen, on a light wooden countertop next to a window: a hand holding the handle of a clean, deep black, smoothly seasoned plain cast iron skillet with one long handle, the empty cooking surface catching the window light, a small white bowl of coarse salt and a folded plain white towel beside it, three-quarter view. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust-orange cotton shirt, only hands and forearms in the frame, no head, no face. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+    "file": "hero.jpg"
+  },
+  "youneed": {
+    "prompt": "Flat lay photographed from directly above on a light wood surface, items neatly arranged with clear space between them: a small plain white bowl filled with coarse salt, a small plain clear glass bottle of golden cooking oil with no label, a folded plain white lint-free cotton towel, and a stiff wooden dish brush with natural bristles next to a small plain plastic pan scraper. No packaging, no labels. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust-orange cotton shirt, only hands and forearms in the frame, no head, no face. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+    "file": "youneed.jpg",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  "mistakesSubtitle": "that ruin more skillets than anything else",
+  "mistakes": [
+    {
+      "prompt": "In a bright kitchen, at a white ceramic sink set into a light wooden countertop: a plain black cast iron skillet with one long handle left soaking under the water in the sink filled with greyish dishwater, orange rust spots starting on its rim and handle, a hand letting go of the handle, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust-orange cotton shirt, only hands and forearms in the frame, no head, no face. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+      "file": "mistake-1.jpg",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "prompt": "In a bright kitchen, in front of an open dishwasher with its lower rack pulled out: a hand placing a plain black cast iron skillet with one long handle on the rack between plain white plates, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust-orange cotton shirt, only hands and forearms in the frame, no head, no face. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+      "file": "mistake-2.jpg",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "prompt": "In a bright kitchen, in front of an open light wooden cupboard: a hand putting a plain black cast iron skillet with one long handle that is still wet, with clear water droplets on its surface, onto the cupboard shelf, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust-orange cotton shirt, only hands and forearms in the frame, no head, no face. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+      "file": "mistake-3.jpg",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
   "shots": {
+    "step-1": [
+      {
+        "text": "Step one. Clean the skillet while it is still warm, right after cooking.",
+        "prompt": "In a bright kitchen, on a plain stainless steel gas stove set into a light wooden countertop: a hand lifting a plain black cast iron skillet with one long handle off the burner by its handle right after cooking, a few browned food bits in the pan, a light haze of steam above it, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust-orange cotton shirt, only hands and forearms in the frame, no head, no face. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-1.jpg"
+      },
+      {
+        "text": "Run hot water over it and use your brush or scraper to lift the loose food.",
+        "prompt": "In a bright kitchen, at a white ceramic sink set into a light wooden countertop: hot water running from the tap into a plain black cast iron skillet with one long handle, one hand holding the handle while the other scrubs the loose food bits with a stiff wooden brush, light steam rising, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust-orange cotton shirt, only hands and forearms in the frame, no head, no face. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-2.jpg"
+      },
+      {
+        "text": "Warm iron releases residue far more easily than cold iron, and a quick rinse now saves you a scrubbing session later.",
+        "prompt": "In a bright kitchen, at a white ceramic sink set into a light wooden countertop: a hand rinsing a plain black cast iron skillet with one long handle under the running tap, the loose food residue sliding off the warm cooking surface with the water, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust-orange cotton shirt, only hands and forearms in the frame, no head, no face. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-3.jpg"
+      },
+      {
+        "text": "If the pan is screaming hot, let it cool for a couple of minutes first, because a blast of cold water on very hot iron can crack it.",
+        "prompt": "In a bright kitchen, on a plain stainless steel gas stove set into a light wooden countertop: a plain black cast iron skillet with one long handle resting on the switched-off burner with smoke rising from it, an open hand held still above it in a calm wait gesture, the sink tap visible in the background. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust-orange cotton shirt, only hands and forearms in the frame, no head, no face. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-4.jpg"
+      }
+    ],
     "step-2": [
       {
         "text": "Step two. For anything that didn't rinse off, pour in a generous handful of coarse salt and a splash of water.",
-        "prompt": "Close-up, three-quarter view from above: a hand pours a generous handful of coarse sea salt into a black cast iron skillet that still has a few stuck-on browned food bits, a small splash of water glistening at the bottom. Photorealistic photograph for a cooking how-to video. Home kitchen with a light oak countertop and white subway tiles, natural soft window light, warm tones, shallow depth of field. Always the same well-used black cast iron skillet (10 inch, one long handle). 16:9 landscape format. No text, no letters, no captions, no logos, no watermark.",
-        "file": "step-2-1.jpg",
-        "focus": [
-          0.55,
-          0.55
-        ],
-        "notes": [
-          {
-            "type": "circle",
-            "at": [
-              0.4,
-              0.685
-            ],
-            "text": "Stuck-on bits",
-            "label": [
-              0.24,
-              0.47
-            ],
-            "on": "rinse",
-            "r": 0.05
-          }
-        ],
-        "cut": {
-          "file": "step-2-1b.jpg",
-          "on": "pour",
-          "focus": [
-            0.52,
-            0.6
-          ],
-          "notes": [
-            {
-              "type": "arrow",
-              "at": [
-                0.41,
-                0.68
-              ],
-              "text": "Cover every stuck bit",
-              "label": [
-                0.27,
-                0.32
-              ],
-              "on": "salt"
-            },
-            {
-              "type": "arrow",
-              "at": [
-                0.7,
-                0.63
-              ],
-              "text": "+ a splash of water",
-              "label": [
-                0.76,
-                0.44
-              ],
-              "on": "splash"
-            }
-          ]
-        }
+        "prompt": "In a bright kitchen, on a light wooden countertop next to a window: a hand pouring a generous handful of coarse salt into a plain black cast iron skillet with one long handle with a few stuck-on browned bits, a small splash of water glistening in the bottom, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust-orange cotton shirt, only hands and forearms in the frame, no head, no face. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-1.jpg"
       },
       {
         "text": "Work it around with a towel or your brush in small circles.",
-        "prompt": "Close-up: a hand scrubs coarse salt in small circles inside the black cast iron skillet with a folded beige cotton kitchen towel, salt grains scattered across the dark surface. Photorealistic photograph for a cooking how-to video. Home kitchen with a light oak countertop and white subway tiles, natural soft window light, warm tones, shallow depth of field. Always the same well-used black cast iron skillet (10 inch, one long handle). 16:9 landscape format. No text, no letters, no captions, no logos, no watermark.",
-        "file": "step-2-2.jpg",
-        "focus": [
-          0.52,
-          0.62
-        ],
-        "notes": [],
-        "cut": {
-          "on": "with",
-          "focus": [
-            0.52,
-            0.62
-          ],
-          "zoom": 1.3,
-          "notes": [
-            {
-              "type": "swirl",
-              "at": [
-                0.5,
-                0.66
-              ],
-              "text": "Small circles",
-              "label": [
-                0.78,
-                0.5
-              ],
-              "on": "brush",
-              "r": 0.1
-            }
-          ]
-        }
+        "prompt": "In a bright kitchen, on a light wooden countertop next to a window: a hand rubbing coarse salt around the inside of a plain black cast iron skillet with one long handle in small circles with a folded plain white towel, the other hand holding the handle, close-up from above. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust-orange cotton shirt, only hands and forearms in the frame, no head, no face. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-2.jpg"
       },
       {
         "text": "The salt grains scrub away stuck-on bits without cutting into the seasoning the way a steel scouring pad would.",
-        "prompt": "Macro shot: white coarse salt grains rubbing against stuck-on brown bits on the glossy black seasoned surface of a cast iron skillet; a steel wool scouring pad lies unused and out of focus on the counter behind. Photorealistic photograph for a cooking how-to video. Home kitchen with a light oak countertop and white subway tiles, natural soft window light, warm tones, shallow depth of field. Always the same well-used black cast iron skillet (10 inch, one long handle). 16:9 landscape format. No text, no letters, no captions, no logos, no watermark.",
-        "file": "step-2-3.jpg",
-        "focus": [
-          0.6,
-          0.7
-        ],
-        "notes": [
-          {
-            "type": "arrow",
-            "at": [
-              0.52,
-              0.62
-            ],
-            "text": "Seasoning stays intact",
-            "label": [
-              0.42,
-              0.28
-            ],
-            "on": "cutting"
-          }
-        ],
-        "cut": {
-          "file": "step-2-3b.jpg",
-          "on": "steel",
-          "focus": [
-            0.62,
-            0.7
-          ],
-          "notes": [
-            {
-              "type": "cross",
-              "at": [
-                0.62,
-                0.78
-              ],
-              "text": "No steel wool",
-              "label": [
-                0.3,
-                0.42
-              ],
-              "on": "steel",
-              "r": 0.17
-            }
-          ]
-        }
+        "prompt": "In a bright kitchen, on a light wooden countertop next to a window: macro close-up of coarse salt grains being rubbed over a stuck-on browned bit on the black cooking surface of a cast iron skillet with a folded white towel, a plain steel scouring pad lying unused on the countertop beside the pan. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust-orange cotton shirt, only hands and forearms in the frame, no head, no face. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-3.jpg"
       },
       {
         "text": "When the salt turns brown, you've picked up the grime.",
-        "prompt": "Top-down view: the black cast iron skillet filled with coarse salt that has turned brown and grey with grime, next to a little pile of clean white salt on the counter for contrast. Photorealistic photograph for a cooking how-to video. Home kitchen with a light oak countertop and white subway tiles, natural soft window light, warm tones, shallow depth of field. Always the same well-used black cast iron skillet (10 inch, one long handle). 16:9 landscape format. No text, no letters, no captions, no logos, no watermark.",
-        "file": "step-2-4.jpg",
-        "focus": [
-          0.46,
-          0.58
-        ],
-        "notes": [
-          {
-            "type": "arrow",
-            "at": [
-              0.46,
-              0.54
-            ],
-            "text": "Brown = grime lifted",
-            "label": [
-              0.64,
-              0.24
-            ],
-            "on": "brown"
-          }
-        ]
+        "prompt": "In a bright kitchen, on a light wooden countertop next to a window: close-up from above of a plain black cast iron skillet with one long handle filled with coarse salt that has turned brown and dirty, a fingertip pointing at the brown salt. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust-orange cotton shirt, only hands and forearms in the frame, no head, no face. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-4.jpg"
       },
       {
         "text": "Rinse it out and check the surface.",
-        "prompt": "A hand holds the black cast iron skillet under a running kitchen tap, dirty brown salt washing away and revealing a clean, smooth black surface, water droplets catching the light. Photorealistic photograph for a cooking how-to video. Home kitchen with a light oak countertop and white subway tiles, natural soft window light, warm tones, shallow depth of field. Always the same well-used black cast iron skillet (10 inch, one long handle). 16:9 landscape format. No text, no letters, no captions, no logos, no watermark.",
-        "file": "step-2-5.jpg",
-        "focus": [
-          0.58,
-          0.5
-        ],
-        "notes": [
-          {
-            "type": "arrow",
-            "at": [
-              0.585,
-              0.36
-            ],
-            "text": "Rinse",
-            "label": [
-              0.8,
-              0.28
-            ],
-            "on": "rinse"
-          },
-          {
-            "type": "circle",
-            "at": [
-              0.6,
-              0.6
-            ],
-            "text": "Smooth & black?",
-            "label": [
-              0.82,
-              0.62
-            ],
-            "on": "check",
-            "r": 0.1
-          }
-        ]
+        "prompt": "In a bright kitchen, at a white ceramic sink set into a light wooden countertop: a hand rinsing brown salt out of a plain black cast iron skillet with one long handle under the running tap, the clean black surface appearing, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust-orange cotton shirt, only hands and forearms in the frame, no head, no face. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-5.jpg"
+      },
+      {
+        "text": "If something is still stuck, the next step is for you.",
+        "prompt": "In a bright kitchen, on a light wooden countertop next to a window: macro close-up of one stubborn burnt patch still stuck on the black cooking surface of a rinsed cast iron skillet, a fingertip pointing at it. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust-orange cotton shirt, only hands and forearms in the frame, no head, no face. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-6.jpg"
       }
     ],
     "step-3": [
       {
         "text": "Step three. Stuck-on food that won't budge gets the boiling trick.",
-        "prompt": "Close-up: a black cast iron skillet on the counter with a stubborn layer of burnt, crusted food stuck to the bottom, a stiff brush lying beside it. Photorealistic photograph for a cooking how-to video. Home kitchen with a light oak countertop and white subway tiles, natural soft window light, warm tones, shallow depth of field. Always the same well-used black cast iron skillet (10 inch, one long handle). 16:9 landscape format. No text, no letters, no captions, no logos, no watermark.",
-        "file": "step-3-1.jpg",
-        "focus": [
-          0.62,
-          0.55
-        ],
-        "notes": [
-          {
-            "type": "circle",
-            "at": [
-              0.64,
-              0.56
-            ],
-            "text": "Burnt-on layer",
-            "label": [
-              0.24,
-              0.42
-            ],
-            "on": "stuck-on",
-            "r": 0.13
-          }
-        ]
+        "prompt": "In a bright kitchen, on a light wooden countertop next to a window: a plain wooden spatula pushing against a burnt, stuck-on layer of food in a plain black cast iron skillet with one long handle without moving it, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust-orange cotton shirt, only hands and forearms in the frame, no head, no face. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-1.jpg"
       },
       {
         "text": "Add a centimetre of water to the pan, put it back on the stove and bring it to a simmer for two or three minutes.",
-        "prompt": "A black cast iron skillet on a gas stove burner with a low blue flame, a shallow centimetre of water gently simmering inside, small bubbles and light steam rising. Photorealistic photograph for a cooking how-to video. Home kitchen with a light oak countertop and white subway tiles, natural soft window light, warm tones, shallow depth of field. Always the same well-used black cast iron skillet (10 inch, one long handle). 16:9 landscape format. No text, no letters, no captions, no logos, no watermark.",
-        "file": "step-3-2.jpg",
-        "focus": [
-          0.55,
-          0.52
-        ],
-        "notes": [
-          {
-            "type": "arrow",
-            "at": [
-              0.55,
-              0.52
-            ],
-            "text": "1 cm of water",
-            "label": [
-              0.24,
-              0.36
-            ],
-            "on": "centimetre"
-          }
-        ],
-        "cut": {
-          "file": "step-3-2b.jpg",
-          "on": "bring",
-          "focus": [
-            0.55,
-            0.58
-          ],
-          "notes": [
-            {
-              "type": "arrow",
-              "at": [
-                0.52,
-                0.6
-              ],
-              "text": "Gentle simmer",
-              "label": [
-                0.24,
-                0.62
-              ],
-              "on": "simmer"
-            }
-          ]
-        }
+        "prompt": "In a bright kitchen, on a plain stainless steel gas stove set into a light wooden countertop: a plain black cast iron skillet with one long handle on a lit burner with a shallow layer of water gently simmering inside, small bubbles and light steam, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust-orange cotton shirt, only hands and forearms in the frame, no head, no face. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-2.jpg"
       },
       {
         "text": "The heat and the water loosen the burnt layer, and a gentle nudge with a wooden spatula lifts it right off.",
-        "prompt": "Close-up: a hand uses a wooden spatula to gently lift a burnt layer off the bottom of a black cast iron skillet filled with shallow simmering water, the residue peeling away easily. Photorealistic photograph for a cooking how-to video. Home kitchen with a light oak countertop and white subway tiles, natural soft window light, warm tones, shallow depth of field. Always the same well-used black cast iron skillet (10 inch, one long handle). 16:9 landscape format. No text, no letters, no captions, no logos, no watermark.",
-        "file": "step-3-3.jpg",
-        "focus": [
-          0.55,
-          0.58
-        ],
-        "notes": [
-          {
-            "type": "arrow",
-            "at": [
-              0.5,
-              0.62
-            ],
-            "text": "Burnt layer loosens",
-            "label": [
-              0.22,
-              0.34
-            ],
-            "on": "loosen"
-          }
-        ],
-        "cut": {
-          "file": "step-3-3b.jpg",
-          "on": "gentle",
-          "focus": [
-            0.68,
-            0.52
-          ],
-          "notes": [
-            {
-              "type": "arrow",
-              "at": [
-                0.8,
-                0.42
-              ],
-              "text": "Wooden spatula",
-              "label": [
-                0.66,
-                0.18
-              ],
-              "on": "wooden"
-            },
-            {
-              "type": "circle",
-              "at": [
-                0.63,
-                0.55
-              ],
-              "on": "lifts",
-              "r": 0.08
-            }
-          ]
-        }
+        "prompt": "In a bright kitchen, on a plain stainless steel gas stove set into a light wooden countertop: a hand nudging the loosened burnt layer with a plain wooden spatula in the simmering water of a plain black cast iron skillet with one long handle, dark flakes lifting off the bottom, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust-orange cotton shirt, only hands and forearms in the frame, no head, no face. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-3.jpg"
       },
       {
         "text": "Pour the water out and move on.",
-        "prompt": "Hands holding the black cast iron skillet by its handle with a kitchen towel, pouring cloudy hot water out into a stainless steel sink, steam rising. Photorealistic photograph for a cooking how-to video. Home kitchen with a light oak countertop and white subway tiles, natural soft window light, warm tones, shallow depth of field. Always the same well-used black cast iron skillet (10 inch, one long handle). 16:9 landscape format. No text, no letters, no captions, no logos, no watermark.",
-        "file": "step-3-4.jpg",
-        "focus": [
-          0.66,
-          0.62
-        ],
-        "notes": [
-          {
-            "type": "arrow",
-            "at": [
-              0.67,
-              0.74
-            ],
-            "text": "Pour it out",
-            "label": [
-              0.3,
-              0.55
-            ],
-            "on": "pour"
-          }
-        ]
+        "prompt": "In a bright kitchen, at a white ceramic sink set into a light wooden countertop: a hand tilting a plain black cast iron skillet with one long handle by its handle and pouring the cloudy hot water out into the sink, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust-orange cotton shirt, only hands and forearms in the frame, no head, no face. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-4.jpg"
       },
       {
         "text": "Never let the pan sit in that water once the heat is off.",
-        "prompt": "A neglected black cast iron skillet left soaking, full of murky cold water in a kitchen sink, slight orange rust starting on the rim, dull flat light, a mood of something being ruined. Photorealistic photograph for a cooking how-to video. Home kitchen with a light oak countertop and white subway tiles, natural soft window light, warm tones, shallow depth of field. Always the same well-used black cast iron skillet (10 inch, one long handle). 16:9 landscape format. No text, no letters, no captions, no logos, no watermark.",
-        "file": "step-3-5.jpg",
-        "focus": [
-          0.47,
-          0.5
-        ],
-        "notes": [
-          {
-            "type": "arrow",
-            "at": [
-              0.36,
-              0.36
-            ],
-            "text": "Rust starts here",
-            "label": [
-              0.74,
-              0.26
-            ],
-            "on": "sit"
-          }
-        ]
+        "prompt": "In a bright kitchen, at a white ceramic sink set into a light wooden countertop: a plain black cast iron skillet with one long handle sitting in the sink with still water left standing inside it, an open hand held above it in a firm stop gesture, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust-orange cotton shirt, only hands and forearms in the frame, no head, no face. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-5.jpg"
+      }
+    ],
+    "step-4": [
+      {
+        "text": "Step four. Towel-dry the skillet, then put it back on a medium burner for one or two minutes.",
+        "prompt": "In a bright kitchen, on a light wooden countertop next to a window: two hands drying the inside of a plain black cast iron skillet with one long handle with a folded plain white cotton towel, the gas stove visible just behind it, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust-orange cotton shirt, only hands and forearms in the frame, no head, no face. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-1.jpg"
+      },
+      {
+        "text": "You want every trace of moisture gone, including the water hiding in the pores of the iron that a towel can't reach.",
+        "prompt": "In a bright kitchen, on a plain stainless steel gas stove set into a light wooden countertop: macro close-up of the dark, slightly damp cooking surface of a plain black cast iron skillet with one long handle on a lit burner, tiny wisps of steam rising from the iron as the last moisture evaporates. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust-orange cotton shirt, only hands and forearms in the frame, no head, no face. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-2.jpg"
+      },
+      {
+        "text": "When the surface looks dull and dry all the way across, and the handle is warm to the touch, you're ready for oil.",
+        "prompt": "In a bright kitchen, on a plain stainless steel gas stove set into a light wooden countertop: fingertips lightly touching the end of the handle of a plain black cast iron skillet with one long handle on the burner, the cooking surface looking dull, matte and completely dry, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust-orange cotton shirt, only hands and forearms in the frame, no head, no face. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-3.jpg"
+      },
+      {
+        "text": "Moisture is the single biggest cause of rust, so don't skip this.",
+        "prompt": "In a bright kitchen, on a light wooden countertop next to a window: macro close-up of orange rust spots and a few water droplets on the black cooking surface of a cast iron skillet, a fingertip pointing at the rust. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust-orange cotton shirt, only hands and forearms in the frame, no head, no face. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-4.jpg"
+      },
+      {
+        "text": "Next comes the oil, and the amount matters.",
+        "prompt": "In a bright kitchen, on a light wooden countertop next to a window: a hand setting a small plain clear glass bottle of golden oil and a metal teaspoon down next to the dry, warm plain black cast iron skillet with one long handle, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust-orange cotton shirt, only hands and forearms in the frame, no head, no face. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-5.jpg"
+      }
+    ],
+    "step-5": [
+      {
+        "text": "Step five. While the pan is still warm, pour in about a teaspoon of neutral oil.",
+        "prompt": "In a bright kitchen, on a light wooden countertop next to a window: a hand pouring golden oil from a metal teaspoon into the middle of the dry plain black cast iron skillet with one long handle, a small plain glass bottle of oil beside it, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust-orange cotton shirt, only hands and forearms in the frame, no head, no face. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-1.jpg"
+      },
+      {
+        "text": "Use a folded paper towel to spread it over the entire cooking surface, up the sides and across the handle.",
+        "prompt": "In a bright kitchen, on a light wooden countertop next to a window: a hand spreading oil with a folded white paper towel over the whole inside of a plain black cast iron skillet with one long handle, up the sides and toward the handle, the surface glistening, close-up from above. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust-orange cotton shirt, only hands and forearms in the frame, no head, no face. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-2.jpg"
+      },
+      {
+        "text": "Then take a fresh towel and wipe it all back off, as if you had made a mistake.",
+        "prompt": "In a bright kitchen, on a light wooden countertop next to a window: a hand wiping the inside of a plain black cast iron skillet with one long handle firmly with a fresh, clean, folded white paper towel, the used oily paper towel lying on the countertop beside the pan, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust-orange cotton shirt, only hands and forearms in the frame, no head, no face. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-3.jpg"
+      },
+      {
+        "text": "The microscopic layer left behind is exactly the right amount.",
+        "prompt": "In a bright kitchen, on a light wooden countertop next to a window: macro close-up of the cooking surface of a plain black cast iron skillet with one long handle looking dark and satin with only the faintest sheen, a fingertip gliding lightly across it. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust-orange cotton shirt, only hands and forearms in the frame, no head, no face. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-4.jpg"
+      },
+      {
+        "text": "If the pan looks shiny or wet, there's too much oil.",
+        "prompt": "In a bright kitchen, on a light wooden countertop next to a window: close-up of a plain black cast iron skillet with one long handle whose cooking surface looks very shiny and wet with a visible pool of oil, a fingertip pointing at the excess oil. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust-orange cotton shirt, only hands and forearms in the frame, no head, no face. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-5.jpg"
+      }
+    ],
+    "step-6": [
+      {
+        "text": "Step six. Put the oiled skillet back on the burner and turn the heat up.",
+        "prompt": "In a bright kitchen, on a plain stainless steel gas stove set into a light wooden countertop: one hand setting the lightly oiled plain black cast iron skillet with one long handle on the burner while the other hand turns a plain unmarked stove knob, a blue flame under the pan, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust-orange cotton shirt, only hands and forearms in the frame, no head, no face. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-1.jpg"
+      },
+      {
+        "text": "In a minute or two you'll see a faint wisp of smoke.",
+        "prompt": "In a bright kitchen, on a plain stainless steel gas stove set into a light wooden countertop: a faint thin wisp of smoke rising from the empty plain black cast iron skillet with one long handle on a lit burner, backlit by the window light, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust-orange cotton shirt, only hands and forearms in the frame, no head, no face. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-2.jpg"
+      },
+      {
+        "text": "That means the oil has reached its smoke point and is bonding to the iron, which is what actually builds the seasoning.",
+        "prompt": "In a bright kitchen, on a plain stainless steel gas stove set into a light wooden countertop: macro close-up of the cooking surface of a plain black cast iron skillet with one long handle on a lit burner, the thin film of oil darkening on the iron, a faint haze of smoke just above the surface. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust-orange cotton shirt, only hands and forearms in the frame, no head, no face. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-3.jpg"
+      },
+      {
+        "text": "Let it go for about thirty seconds, then turn off the heat.",
+        "prompt": "In a bright kitchen, on a plain stainless steel gas stove set into a light wooden countertop: a hand turning a plain unmarked stove knob to off, the flame under a plain black cast iron skillet with one long handle gone out, the last trace of smoke fading above the pan, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust-orange cotton shirt, only hands and forearms in the frame, no head, no face. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-4.jpg"
+      },
+      {
+        "text": "Doing this after every wash is how a pan gets that deep, glassy black finish.",
+        "prompt": "In a bright kitchen, on a plain stainless steel gas stove set into a light wooden countertop: close-up of the cooking surface of a plain black cast iron skillet with one long handle with a deep, glassy, even black finish reflecting the window light. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust-orange cotton shirt, only hands and forearms in the frame, no head, no face. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-5.jpg"
+      },
+      {
+        "text": "One step is left: putting the skillet away.",
+        "prompt": "In a bright kitchen, on a plain stainless steel gas stove set into a light wooden countertop: a plain black cast iron skillet with one long handle resting on the switched-off burner, a hand opening the door of a light wooden cupboard beside the stove, an empty dry shelf visible inside. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust-orange cotton shirt, only hands and forearms in the frame, no head, no face. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-6.jpg"
+      }
+    ],
+    "step-7": [
+      {
+        "text": "Step seven. Let the skillet cool completely, then store it somewhere dry.",
+        "prompt": "In a bright kitchen, in front of an open light wooden cupboard: a hand placing the cool, clean, dry plain black cast iron skillet with one long handle onto a dry wooden shelf, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust-orange cotton shirt, only hands and forearms in the frame, no head, no face. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-1.jpg"
+      },
+      {
+        "text": "Leave the lid off so air can circulate, and if you stack other pans inside it, slide a paper towel in between to protect the surface.",
+        "prompt": "In a bright kitchen, in front of an open light wooden cupboard: a hand sliding a white paper towel between a plain black cast iron skillet with one long handle and a smaller plain pan stacked inside it on the shelf, a plain pan lid set aside next to them, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust-orange cotton shirt, only hands and forearms in the frame, no head, no face. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-2.jpg"
+      },
+      {
+        "text": "Avoid cupboards right under the sink or next to the dishwasher, where humidity collects.",
+        "prompt": "In a bright kitchen: an open cupboard directly under the sink showing the drain pipes, right next to the closed door of a plain dishwasher, a hand holding a plain black cast iron skillet with one long handle by its handle away from the cupboard, the other hand open in a stop gesture. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust-orange cotton shirt, only hands and forearms in the frame, no head, no face. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-3.jpg"
+      },
+      {
+        "text": "A pan stored this way will be ready to cook the moment you take it out.",
+        "prompt": "In a bright kitchen, in front of an open light wooden cupboard: a hand lifting the clean, well-seasoned plain black cast iron skillet with one long handle off the shelf by its handle, the gas stove visible beside it, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust-orange cotton shirt, only hands and forearms in the frame, no head, no face. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-4.jpg"
       }
     ]
   },
   "extras": {
-    "step-2": {
-      "facts": [
+    "intro": {
+      "pose": "chef",
+      "diagram": "cast-iron-pan",
+      "title": "What the seasoning is",
+      "mode": "layer",
+      "chips": [
         {
-          "shot": 1,
-          "on": "handful",
-          "kind": "measure",
-          "big": "1 handful",
-          "small": "coarse salt",
-          "dur": 4.2
+          "on": "thin",
+          "label": "A thin layer",
+          "sub": "of baked-on oil",
+          "mode": "layer"
+        },
+        {
+          "on": "seasoning",
+          "label": "The seasoning",
+          "sub": "the non-stick surface",
+          "mode": "layer"
+        },
+        {
+          "on": "builds",
+          "label": "Every wash builds it up",
+          "sub": "or strips it away",
+          "mode": "bond"
+        },
+        {
+          "on": "five",
+          "label": "About five minutes",
+          "sub": "to clean it properly",
+          "mode": "bond"
+        },
+        {
+          "on": "nothing",
+          "label": "Almost nothing needed",
+          "sub": "already in your kitchen",
+          "mode": "bond"
         }
       ],
+      "gags": []
+    },
+    "step-1": {
+      "ticks": [
+        {
+          "shot": 2,
+          "on": "brush",
+          "label": "Brush or scraper"
+        }
+      ],
+      "facts": [],
       "cards": [
         {
-          "shot": 3,
-          "on": "scrub",
-          "kind": "why",
-          "title": "Why it works",
-          "text": "Salt is hard enough to scrub, too soft to scratch the seasoning.",
-          "dur": 4.6
+          "shot": 4,
+          "on": "cold",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "Cold water on very hot iron: it can crack it.",
+          "dur": 4.4
         }
       ],
+      "gags": [],
+      "diagrams": []
+    },
+    "step-2": {
       "ticks": [
         {
           "shot": 1,
@@ -420,23 +305,37 @@
         {
           "shot": 2,
           "on": "towel",
-          "label": "Towel or brush"
+          "label": "Lint-free towel"
         }
-      ]
+      ],
+      "facts": [],
+      "cards": [
+        {
+          "shot": 3,
+          "on": "steel",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "A steel scouring pad: it cuts into the seasoning.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [
+        {
+          "shot": 4,
+          "on": "brown",
+          "pose": "thumbs",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": []
     },
     "step-3": {
+      "ticks": [],
       "facts": [
         {
           "shot": 2,
-          "on": "centimetre",
-          "kind": "measure",
-          "big": "1 cm",
-          "small": "of water",
-          "dur": 3.4
-        },
-        {
-          "shot": 2,
-          "on": "two",
+          "on": "three",
           "kind": "timer",
           "big": "2–3 min",
           "small": "at a simmer",
@@ -445,23 +344,143 @@
       ],
       "cards": [
         {
-          "shot": 3,
-          "on": "heat",
-          "kind": "why",
-          "title": "Why it works",
-          "text": "Heat and water soften the burnt layer, so it lifts in one piece.",
-          "dur": 4.8
-        },
-        {
           "shot": 5,
-          "on": "never",
+          "on": "sit",
           "kind": "avoid",
           "title": "Avoid",
-          "text": "Never leave it soaking. That is how rust starts.",
+          "text": "Letting the pan sit in the water.",
           "dur": 4.4
         }
+      ],
+      "gags": [
+        {
+          "shot": 1,
+          "on": "budge",
+          "pose": "panic",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": []
+    },
+    "step-4": {
+      "ticks": [
+        {
+          "shot": 5,
+          "on": "oil",
+          "label": "Neutral oil"
+        }
+      ],
+      "facts": [
+        {
+          "shot": 1,
+          "on": "minutes",
+          "kind": "timer",
+          "big": "1–2 min",
+          "small": "on a medium burner",
+          "dur": 4.0
+        }
+      ],
+      "cards": [
+        {
+          "shot": 4,
+          "on": "rust",
+          "kind": "why",
+          "title": "Why it works",
+          "text": "Moisture is the single biggest cause of rust.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [],
+      "diagrams": [
+        {
+          "shot": 2,
+          "on": "pores",
+          "name": "cast-iron-pan",
+          "mode": "pores",
+          "title": "Water hides in the pores",
+          "dur": 4.8
+        }
       ]
+    },
+    "step-5": {
+      "ticks": [],
+      "facts": [
+        {
+          "shot": 1,
+          "on": "teaspoon",
+          "kind": "measure",
+          "big": "1 teaspoon",
+          "small": "of neutral oil",
+          "dur": 4.0
+        }
+      ],
+      "cards": [
+        {
+          "shot": 5,
+          "on": "shiny",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "A shiny or wet pan: there's too much oil.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [],
+      "diagrams": []
+    },
+    "step-6": {
+      "ticks": [],
+      "facts": [
+        {
+          "shot": 4,
+          "on": "thirty",
+          "kind": "timer",
+          "big": "30 seconds",
+          "small": "then turn off the heat",
+          "dur": 4.0
+        }
+      ],
+      "cards": [],
+      "gags": [],
+      "diagrams": [
+        {
+          "shot": 3,
+          "on": "bonding",
+          "name": "cast-iron-pan",
+          "mode": "bond",
+          "title": "The oil bonds to the iron",
+          "dur": 4.8
+        }
+      ]
+    },
+    "step-7": {
+      "ticks": [],
+      "facts": [],
+      "cards": [
+        {
+          "shot": 3,
+          "on": "sink",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "Cupboards under the sink or next to the dishwasher.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [
+        {
+          "shot": 4,
+          "on": "cook",
+          "pose": "chef",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": []
     }
   },
-  "version": 2
+  "short": [
+    "1-2",
+    "2-2",
+    "6-2"
+  ]
 }

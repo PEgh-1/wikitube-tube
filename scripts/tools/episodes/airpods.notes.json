@@ -1,0 +1,362 @@
+{
+ "extras": {
+  "intro": {
+   "pose": "idea",
+   "diagram": "earbud-clean",
+   "title": "Three rules for a safe clean",
+   "mode": "clog",
+   "chips": [
+    {
+     "on": "wax",
+     "label": "Wax clogs the mesh",
+     "sub": "the tiny speaker mesh",
+     "mode": "clog"
+    },
+    {
+     "on": "lint",
+     "label": "The case collects lint",
+     "sub": "in your pockets",
+     "mode": "clog"
+    },
+    {
+     "on": "liquid",
+     "label": "Keep liquid out",
+     "sub": "of the openings",
+     "mode": "clog"
+    },
+    {
+     "on": "dry",
+     "label": "Soft dry tools",
+     "sub": "on the mesh",
+     "mode": "swab"
+    },
+    {
+     "on": "sharp",
+     "label": "No sharp objects",
+     "sub": "they are delicate",
+     "mode": "swab"
+    }
+   ],
+   "gags": []
+  },
+  "step-1": {
+   "ticks": [
+    {
+     "shot": 3,
+     "on": "cloth",
+     "label": "Soft cloth underneath"
+    }
+   ],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 5,
+     "on": "tap",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Running them under a tap, or soaking them.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [],
+   "diagrams": []
+  },
+  "step-2": {
+   "ticks": [
+    {
+     "shot": 1,
+     "on": "cloth",
+     "label": "Soft, dry, lint-free cloth"
+    }
+   ],
+   "facts": [
+    {
+     "shot": 2,
+     "on": "seventy",
+     "kind": "measure",
+     "big": "70 %",
+     "small": "isopropyl alcohol wipe, outer surfaces",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 5,
+     "on": "bleach",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Bleach, hydrogen peroxide or household cleaners.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 8,
+     "on": "dirty",
+     "pose": "panic",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": []
+  },
+  "step-3": {
+   "ticks": [
+    {
+     "shot": 2,
+     "on": "swab",
+     "label": "Clean, dry cotton swab"
+    }
+   ],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 4,
+     "on": "pin",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Poking the mesh with a sharp tool: it can easily tear.",
+     "dur": 4.4
+    },
+    {
+     "shot": 5,
+     "on": "compressed",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Compressed air or any liquid on the mesh.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [],
+   "diagrams": [
+    {
+     "shot": 1,
+     "on": "wax",
+     "name": "earbud-clean",
+     "mode": "clog",
+     "title": "Where the wax collects",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-4": {
+   "ticks": [
+    {
+     "shot": 3,
+     "on": "putty",
+     "label": "Sticky putty for posters"
+    }
+   ],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 7,
+     "on": "repetition",
+     "kind": "why",
+     "title": "Why it works",
+     "text": "Gentle repetition works better than pressure.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [],
+   "diagrams": [
+    {
+     "shot": 2,
+     "on": "downward",
+     "name": "earbud-clean",
+     "mode": "down",
+     "title": "Mesh facing down",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-5": {
+   "ticks": [
+    {
+     "shot": 2,
+     "on": "water",
+     "label": "Running water, no soap"
+    }
+   ],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 3,
+     "on": "dry",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Refitting damp tips: the water gets into the earbud.",
+     "dur": 4.4
+    },
+    {
+     "shot": 6,
+     "on": "wax",
+     "kind": "why",
+     "title": "Why it works",
+     "text": "Clean ears keep wax from building up again.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 4,
+     "on": "click",
+     "pose": "thumbs",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": []
+  },
+  "step-6": {
+   "ticks": [
+    {
+     "shot": 3,
+     "on": "swab",
+     "label": "Dry swab or soft brush"
+    }
+   ],
+   "facts": [
+    {
+     "shot": 6,
+     "on": "minutes",
+     "kind": "timer",
+     "big": "A few minutes",
+     "small": "lid open, to air out",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 5,
+     "on": "sharp",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "A sharp object in the charging port.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [],
+   "diagrams": []
+  },
+  "step-7": {
+   "ticks": [],
+   "facts": [
+    {
+     "shot": 5,
+     "on": "two",
+     "kind": "timer",
+     "big": "Every 2 weeks",
+     "small": "clean your AirPods",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 4,
+     "on": "sweating",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Wearing them during heavy sweating.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 7,
+     "on": "crisp",
+     "pose": "thumbs",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": [
+    {
+     "shot": 3,
+     "on": "mesh",
+     "name": "earbud-clean",
+     "mode": "swab",
+     "title": "Repeat, gently",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-8": {
+   "ticks": [
+    {
+     "shot": 3,
+     "on": "swab",
+     "label": "Dry cotton swab"
+    }
+   ],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 2,
+     "on": "balance",
+     "kind": "why",
+     "title": "Why it works",
+     "text": "The balance slider should sit in the middle.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [],
+   "diagrams": []
+  },
+  "step-9": {
+   "ticks": [],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 5,
+     "on": "open",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Opening the case or the earbuds yourself.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 2,
+     "on": "water",
+     "pose": "panic",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": []
+  },
+  "step-10": {
+   "ticks": [],
+   "facts": [
+    {
+     "shot": 5,
+     "on": "months",
+     "kind": "timer",
+     "big": "Every few months",
+     "small": "check the ear tips",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 3,
+     "on": "pocket",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Carrying the case loose in a pocket full of lint.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [],
+   "diagrams": []
+  }
+ },
+ "shots": {},
+ "short": [
+  "2-1",
+  "3-2",
+  "5-2"
+ ]
+}

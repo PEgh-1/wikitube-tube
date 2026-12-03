@@ -14,6 +14,10 @@ import { SilverTarnish } from "./diagrams/SilverTarnish";
 import { LaptopClean } from "./diagrams/LaptopClean";
 import { ZipperSlider } from "./diagrams/ZipperSlider";
 import { KitchenTricks } from "./diagrams/KitchenTricks";
+import { CookBasics } from "./diagrams/CookBasics";
+import { WindshieldHaze } from "./diagrams/WindshieldHaze";
+import { EarbudClean } from "./diagrams/EarbudClean";
+import { CastIronPan } from "./diagrams/CastIronPan";
 
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 
@@ -988,6 +992,10 @@ const DIAGRAMS: Record<string, React.FC<{ mode: string; local: number; width?: n
   "laptop-clean": ({ mode, local, width }) => <LaptopClean mode={mode} local={local} width={width} />,
   "zipper-slider": ({ mode, local, width }) => <ZipperSlider mode={mode} local={local} width={width} />,
   "kitchen-tricks": ({ mode, local, width }) => <KitchenTricks mode={mode} local={local} width={width} />,
+  "cook-basics": ({ mode, local, width }) => <CookBasics mode={mode} local={local} width={width} />,
+  "windshield-haze": ({ mode, local, width }) => <WindshieldHaze mode={mode} local={local} width={width} />,
+  "earbud-clean": ({ mode, local, width }) => <EarbudClean mode={mode} local={local} width={width} />,
+  "cast-iron-pan": ({ mode, local, width }) => <CastIronPan mode={mode} local={local} width={width} />,
   "house-drain": ({ mode, local, width }) => <HouseDrain mode={mode} local={local} width={width} />,
 };
 

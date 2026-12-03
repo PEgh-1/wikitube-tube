@@ -4,7 +4,7 @@
   "date": "2026-11-26",
   "slug": "clean-inside-windshield",
   "category": "Car",
-  "title": "How to Clean Inside Your Windshield (No Haze, No Streaks)",
+  "title": "How to Clean Inside Your Windshield",
   "hook": "You clean the inside of your windshield, and it looks worse than before. Smears, haze, blinding glare at sunset. The problem isn't you. It's the method. Seven steps, ten minutes, almost no cost. Stay for step four: it's the mistake almost everyone makes.",
   "hookWords": [
     "Worse",
@@ -26,7 +26,7 @@
   "steps": [
     {
       "title": "Park in the shade and prep",
-      "narration": "Step one. Park the car in the shade, with the engine off and the keys out of the ignition. Hot glass dries cleaner too fast and leaves streaks, so wait until the windshield is cool to the touch. Open the doors for ventilation, and lay a small towel over the dashboard to catch drips and protect the plastic. Remove any phone mounts, toll tags or dashcams you can, and if the cameras and sensors near the mirror are present, leave them alone, and don't spray them. Check that the wipers are lifted off the glass, so you don't have to clean around them. This one minute of preparation makes the rest much faster.",
+      "narration": "Step one. Park the car in the shade, with the engine off and the keys out of the ignition. Hot glass dries cleaner too fast and leaves streaks, so wait until the windshield is cool to the touch. Open the doors for ventilation, and lay a small towel over the dashboard to catch drips and protect the plastic. Remove any phone mounts, toll tags or dashcams you can, and if the cameras and sensors near the mirror are present, leave them alone, and don't spray them. This one minute of preparation makes the rest much faster.",
       "tip": "Cool glass, shade, engine off",
       "mistake": "Cleaning hot glass in direct sun",
       "imageQuery": "parked car shade windshield",
@@ -35,7 +35,7 @@
     },
     {
       "title": "Dust and wipe it dry first",
-      "narration": "Step two. Before you add any liquid, wipe the glass with a dry, clean microfiber cloth. This lifts the dust and loose grit, so you won't turn it into mud with the cleaner. Work in one direction, from top to bottom, and fold the cloth to a fresh side as it gets dirty. Pay attention to the corners and the area near the dashboard. If the cloth comes away with a grey, greasy smear, that is the film we are about to remove. Pay attention to the area along the top edge, because dust tends to collect there in thick lines.",
+      "narration": "Step two. Before you add any liquid, wipe the glass with a dry, clean microfiber cloth. This lifts the dust and loose grit, so you won't turn it into mud with the cleaner. Work in one direction, from top to bottom, and fold the cloth to a fresh side as it gets dirty. Pay attention to the corners and the area near the dashboard. If the cloth comes away with a grey, greasy smear, that is the film we are about to remove. Pay attention to the area along the top edge, because dust tends to collect there in thick lines. Next, how to get into those corners without straining.",
       "tip": "Dry wipe first, always",
       "mistake": "Spraying cleaner on dusty glass",
       "imageQuery": "dusting windshield microfiber",
@@ -53,7 +53,7 @@
     },
     {
       "title": "Apply cleaner to the cloth",
-      "narration": "Step four. Lightly spray ammonia-free glass cleaner onto the microfiber cloth, not directly on the windshield, so no liquid runs down onto the dashboard and electronics. Ammonia can damage window tint and some dashboard plastics, so check the label. As an alternative, use a mix of equal parts distilled water and isopropyl alcohol. The cloth should be barely damp. Wipe in straight lines, from side to side, overlapping each pass a little, so you cover the whole surface. A little cleaner does more than a lot. Work in small sections so the cleaner never dries on the glass before you buff it away, and don't forget the top edge.",
+      "narration": "Step four. Lightly spray ammonia-free glass cleaner onto the microfiber cloth, not directly on the windshield, so no liquid runs down onto the dashboard and electronics. Ammonia can damage window tint and some dashboard plastics, so check the label. As an alternative, use a mix of equal parts distilled water and isopropyl alcohol. The cloth should be barely damp. Wipe in straight lines, from side to side, overlapping each pass a little, so you cover the whole surface. A little cleaner does more than a lot. Work in small sections so the cleaner never dries on the glass before you buff it away, and don't forget the top edge. The next step is the one that gets rid of the streaks.",
       "tip": "Barely damp, never dripping",
       "mistake": "Using ammonia cleaner on tinted glass",
       "imageQuery": "spraying glass cleaner cloth",
@@ -71,7 +71,7 @@
     },
     {
       "title": "Check the glass at an angle",
-      "narration": "Step six. Now inspect your work. Look at the windshield from a few angles, because haze is easiest to see from a low angle or with the sun shining through. If you see streaks or a cloudy patch, repeat the damp and dry method on that area only. Check the lower edge and the corners again. Also clean the back of the rear-view mirror and the edge of the glass, where the black dots are. Then put the dashcam and phone mount back. Walk around and check from the passenger seat too, because the view from there is different, and reveals more.",
+      "narration": "Step six. Now inspect your work. Look at the windshield from a few angles, because haze is easiest to see from a low angle or with the sun shining through. If you see streaks or a cloudy patch, repeat the damp and dry method on that area only. Check the lower edge and the corners again. Also clean the back of the rear-view mirror and the edge of the glass, where the black dots are. Then put the dashcam and phone mount back. Walk around and check from the passenger seat too, because the view from there is different, and reveals more. One step is left: keeping the haze from coming back.",
       "tip": "Look through the glass toward the sun",
       "mistake": "Skipping the final check",
       "imageQuery": "sun glare clean windshield",
@@ -212,5 +212,28 @@
       }
     ],
     "cta": "Full guide on the channel."
+  },
+  "short2": {
+    "kind": "mistake",
+    "title": "Don't spray cleaner on your windshield #shorts",
+    "description": "Spraying cleaner directly onto the inside of the glass runs onto your dashboard and leaves too much liquid behind. Lightly spray ammonia-free glass cleaner onto a microfiber cloth instead: the cloth should be barely damp. Full 7-step guide on the channel. #cartips #cleaning #howto",
+    "headline": "Spraying the glass",
+    "hook": "Don't spray cleaner directly onto the inside of your windshield.",
+    "shot": "short2-hook.jpg",
+    "beats": [
+      {
+        "label": "Why it fails",
+        "title": "It runs onto the dashboard",
+        "narration": "It runs onto your dashboard, and it leaves too much liquid behind.",
+        "shot": "mistake-1"
+      },
+      {
+        "label": "Do this instead",
+        "title": "Spray the cloth",
+        "narration": "Lightly spray ammonia-free glass cleaner onto the microfiber cloth. The cloth should be barely damp.",
+        "shot": "4-1"
+      }
+    ],
+    "cta": "The full seven-step guide is on the channel."
   }
 }

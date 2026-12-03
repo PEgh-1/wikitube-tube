@@ -1,0 +1,253 @@
+{
+ "extras": {
+  "intro": {
+   "pose": "chef",
+   "diagram": "cast-iron-pan",
+   "title": "What the seasoning is",
+   "mode": "layer",
+   "chips": [
+    {
+     "on": "thin",
+     "label": "A thin layer",
+     "sub": "of baked-on oil",
+     "mode": "layer"
+    },
+    {
+     "on": "seasoning",
+     "label": "The seasoning",
+     "sub": "the non-stick surface",
+     "mode": "layer"
+    },
+    {
+     "on": "builds",
+     "label": "Every wash builds it up",
+     "sub": "or strips it away",
+     "mode": "bond"
+    },
+    {
+     "on": "five",
+     "label": "About five minutes",
+     "sub": "to clean it properly",
+     "mode": "bond"
+    },
+    {
+     "on": "nothing",
+     "label": "Almost nothing needed",
+     "sub": "already in your kitchen",
+     "mode": "bond"
+    }
+   ],
+   "gags": []
+  },
+  "step-1": {
+   "ticks": [
+    {
+     "shot": 2,
+     "on": "brush",
+     "label": "Brush or scraper"
+    }
+   ],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 4,
+     "on": "cold",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Cold water on very hot iron: it can crack it.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [],
+   "diagrams": []
+  },
+  "step-2": {
+   "ticks": [
+    {
+     "shot": 1,
+     "on": "salt",
+     "label": "Coarse salt"
+    },
+    {
+     "shot": 2,
+     "on": "towel",
+     "label": "Lint-free towel"
+    }
+   ],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 3,
+     "on": "steel",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "A steel scouring pad: it cuts into the seasoning.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 4,
+     "on": "brown",
+     "pose": "thumbs",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": []
+  },
+  "step-3": {
+   "ticks": [],
+   "facts": [
+    {
+     "shot": 2,
+     "on": "three",
+     "kind": "timer",
+     "big": "2–3 min",
+     "small": "at a simmer",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 5,
+     "on": "sit",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Letting the pan sit in the water.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 1,
+     "on": "budge",
+     "pose": "panic",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": []
+  },
+  "step-4": {
+   "ticks": [
+    {
+     "shot": 5,
+     "on": "oil",
+     "label": "Neutral oil"
+    }
+   ],
+   "facts": [
+    {
+     "shot": 1,
+     "on": "minutes",
+     "kind": "timer",
+     "big": "1–2 min",
+     "small": "on a medium burner",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 4,
+     "on": "rust",
+     "kind": "why",
+     "title": "Why it works",
+     "text": "Moisture is the single biggest cause of rust.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [],
+   "diagrams": [
+    {
+     "shot": 2,
+     "on": "pores",
+     "name": "cast-iron-pan",
+     "mode": "pores",
+     "title": "Water hides in the pores",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-5": {
+   "ticks": [],
+   "facts": [
+    {
+     "shot": 1,
+     "on": "teaspoon",
+     "kind": "measure",
+     "big": "1 teaspoon",
+     "small": "of neutral oil",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 5,
+     "on": "shiny",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "A shiny or wet pan: there's too much oil.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [],
+   "diagrams": []
+  },
+  "step-6": {
+   "ticks": [],
+   "facts": [
+    {
+     "shot": 4,
+     "on": "thirty",
+     "kind": "timer",
+     "big": "30 seconds",
+     "small": "then turn off the heat",
+     "dur": 4.0
+    }
+   ],
+   "cards": [],
+   "gags": [],
+   "diagrams": [
+    {
+     "shot": 3,
+     "on": "bonding",
+     "name": "cast-iron-pan",
+     "mode": "bond",
+     "title": "The oil bonds to the iron",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-7": {
+   "ticks": [],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 3,
+     "on": "sink",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Cupboards under the sink or next to the dishwasher.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 4,
+     "on": "cook",
+     "pose": "chef",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": []
+  }
+ },
+ "shots": {},
+ "short": [
+  "1-2",
+  "2-2",
+  "6-2"
+ ]
+}

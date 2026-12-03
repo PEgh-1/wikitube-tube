@@ -4,8 +4,8 @@
   "date": "2026-12-03",
   "slug": "clean-airpods-case-ear-tips",
   "category": "Tech",
-  "title": "How to Clean Your AirPods (Case, Speaker Mesh, Ear Tips)",
-  "hook": "Muffled sound, one side quieter than the other, a grimy grey case? It's usually earwax and dust. You can clean your AirPods safely in about five minutes, with a few household items. Stay for step three: do it wrong, and you can damage the speaker.",
+  "title": "How to Clean Your AirPods",
+  "hook": "Muffled sound, one side quieter than the other, a grimy grey case? It's usually earwax and dust. Seven steps clean your AirPods safely in about five minutes, with a few household items. Stay for step three: do it wrong, and you can damage the speaker.",
   "hookWords": [
     "Earwax",
     "Safely",
@@ -34,7 +34,7 @@
     },
     {
       "title": "Wipe the outside surfaces",
-      "narration": "Step two. Use a soft, dry, lint-free cloth to wipe the body of each earbud. Apple says you can slightly dampen the cloth with water, or with a seventy percent isopropyl alcohol wipe, for the outer surfaces, but keep moisture away from every opening. Wipe the stems, the glossy casing and the area around the sensors. Use small circular movements, and don't scrub. Don't use bleach, hydrogen peroxide or household cleaners. Let the surface dry completely before moving on. Take your time around the speaker and microphone areas. You can see how dirty they were, by looking at the cloth afterward.",
+      "narration": "Step two. Use a soft, dry, lint-free cloth to wipe the body of each earbud. Apple says you can slightly dampen the cloth with water, or with a seventy percent isopropyl alcohol wipe, for the outer surfaces, but keep moisture away from every opening. Wipe the stems, the glossy casing and the area around the sensors. Use small circular movements, and don't scrub. Don't use bleach, hydrogen peroxide or household cleaners. Let the surface dry completely before moving on. Take your time around the speaker and microphone areas. You can see how dirty they were, by looking at the cloth afterward. Next comes the part that affects the sound the most: the speaker mesh.",
       "tip": "Moisture only on the outside shell",
       "mistake": "Letting liquid run into the openings",
       "imageQuery": "wiping earbuds cloth",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Remove stuck earwax",
-      "narration": "Step four. If wax is stuck in the mesh, keep using a fresh dry swab, replacing it when it gets dirty. Hold the earbud so the mesh faces downward, so loosened wax falls away instead of falling back in. For wax that doesn't budge, a small piece of sticky putty used for posters can lift it off, if pressed on gently and pulled away. Don't use any liquid, and stop if the earbud gets damaged. Check sound quality afterward. Be patient, as it can take several swabs. Gentle repetition works better than pressure.",
+      "narration": "Step four. If wax is stuck in the mesh, keep using a fresh dry swab, replacing it when it gets dirty. Hold the earbud so the mesh faces downward, so loosened wax falls away instead of falling back in. For wax that doesn't budge, a small piece of sticky putty used for posters can lift it off, if pressed on gently and pulled away. Don't use any liquid, and stop if the earbud gets damaged. Check sound quality afterward. Be patient, as it can take several swabs. Gentle repetition works better than pressure. Next, the ear tips, if yours come off.",
       "tip": "Mesh facing down so wax falls out",
       "mistake": "Pushing wax deeper into the speaker",
       "imageQuery": "removing earbud earwax",
@@ -70,7 +70,7 @@
     },
     {
       "title": "Clean the charging case",
-      "narration": "Step six. Open the case, and wipe the outside with a dry cloth, or a slightly dampened one. Apple says a seventy percent isopropyl wipe is fine on the outside. For the inside, where lint and dust build up, use a dry cotton swab or a soft brush to clear the earbud wells, and the hinge. Don't let liquid into the charging port or the case's openings. Never use a sharp object in the Lightning or USB-C port. Leave the lid open for a few minutes to air out. Check the hinge and the lid, which often hide fluff, and which can stop the case from closing correctly.",
+      "narration": "Step six. Open the case, and wipe the outside with a dry cloth, or a slightly dampened one. Apple says a seventy percent isopropyl wipe is fine on the outside. For the inside, where lint and dust build up, use a dry cotton swab or a soft brush to clear the earbud wells, and the hinge. Don't let liquid into the charging port or the case's openings. Never use a sharp object in the Lightning or USB-C port. Leave the lid open for a few minutes to air out. Check the hinge and the lid, which often hide fluff, and which can stop the case from closing correctly. One step is left: drying, testing, and keeping them clean.",
       "tip": "Dry swab for the earbud wells",
       "mistake": "Using liquid on the charging port",
       "imageQuery": "earbuds charging case clean",
@@ -211,5 +211,28 @@
       }
     ],
     "cta": "Full guide on the channel."
+  },
+  "short2": {
+    "kind": "mistake",
+    "title": "Don't use compressed air on your AirPods #shorts",
+    "description": "Compressed air or a vacuum on the speaker can damage the delicate parts. Use a clean, dry cotton swab instead, and gently rub the mesh with very light pressure. Full 7-step guide on the channel. #airpods #cleaning #howto",
+    "headline": "Compressed air on AirPods",
+    "hook": "Don't use compressed air on your AirPods.",
+    "shot": "short2-hook.jpg",
+    "beats": [
+      {
+        "label": "Why it fails",
+        "title": "It damages the speaker",
+        "narration": "Compressed air or a vacuum on the speaker can damage the delicate parts.",
+        "shot": "mistake-3"
+      },
+      {
+        "label": "Do this instead",
+        "title": "A dry cotton swab",
+        "narration": "Use a clean, dry cotton swab, and gently rub the mesh, using very light pressure.",
+        "shot": "3-2"
+      }
+    ],
+    "cta": "The full seven-step guide is on the channel."
   }
 }

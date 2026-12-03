@@ -1,0 +1,423 @@
+{
+ "extras": {
+  "intro": {
+   "pose": "chef",
+   "diagram": "cook-basics",
+   "title": "Technique, not just recipes",
+   "mode": "prep",
+   "chips": [
+    {
+     "on": "well",
+     "label": "How to cook well",
+     "sub": "not just what to cook",
+     "mode": "prep"
+    },
+    {
+     "on": "prepare",
+     "label": "Prepare first",
+     "sub": "everything in its place",
+     "mode": "prep"
+    },
+    {
+     "on": "knife",
+     "label": "Handle your knife safely",
+     "sub": "fingertips tucked back",
+     "mode": "claw"
+    },
+    {
+     "on": "season",
+     "label": "Season as you go",
+     "sub": "taste often",
+     "mode": "season"
+    },
+    {
+     "on": "heat",
+     "label": "Control the heat",
+     "sub": "medium, not too high",
+     "mode": "heat"
+    }
+   ],
+   "gags": []
+  },
+  "step-1": {
+   "ticks": [
+    {
+     "shot": 4,
+     "on": "pans",
+     "label": "Pans and utensils"
+    }
+   ],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 5,
+     "on": "hunt",
+     "kind": "why",
+     "title": "Why it works",
+     "text": "No hunting for an ingredient while something burns.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 6,
+     "on": "change",
+     "pose": "thumbs",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": [
+    {
+     "shot": 3,
+     "on": "bowls",
+     "name": "cook-basics",
+     "mode": "prep",
+     "title": "Everything in its place",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-2": {
+   "ticks": [
+    {
+     "shot": 2,
+     "on": "damp",
+     "label": "Damp cloth"
+    },
+    {
+     "shot": 3,
+     "on": "pinch",
+     "label": "Pinch grip"
+    }
+   ],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 1,
+     "on": "dull",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "A dull knife: it slips and causes cuts.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [],
+   "diagrams": [
+    {
+     "shot": 4,
+     "on": "claw",
+     "name": "cook-basics",
+     "mode": "claw",
+     "title": "The claw grip",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-3": {
+   "ticks": [
+    {
+     "shot": 3,
+     "on": "clean",
+     "label": "A clean spoon each time"
+    }
+   ],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 4,
+     "on": "flat",
+     "kind": "why",
+     "title": "Why it works",
+     "text": "A flat dish usually needs salt.",
+     "dur": 4.4
+    },
+    {
+     "shot": 6,
+     "on": "lemon",
+     "kind": "why",
+     "title": "Why it works",
+     "text": "Lemon or vinegar brightens a heavy dish.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 8,
+     "on": "enemy",
+     "pose": "thumbs",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": [
+    {
+     "shot": 1,
+     "on": "stages",
+     "name": "cook-basics",
+     "mode": "season",
+     "title": "Salt in small amounts",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-4": {
+   "ticks": [
+    {
+     "shot": 6,
+     "on": "drop",
+     "label": "A drop of water"
+    }
+   ],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 1,
+     "on": "high",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Cooking on heat that is too high.",
+     "dur": 4.4
+    },
+    {
+     "shot": 8,
+     "on": "smoke",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Smoking oil: it should only shimmer.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [],
+   "diagrams": [
+    {
+     "shot": 2,
+     "on": "medium",
+     "name": "cook-basics",
+     "mode": "heat",
+     "title": "Medium heat first",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-5": {
+   "ticks": [
+    {
+     "shot": 3,
+     "on": "space",
+     "label": "Space between the pieces"
+    }
+   ],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 7,
+     "on": "wider",
+     "kind": "why",
+     "title": "Why it works",
+     "text": "A wider pan beats any gadget.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 2,
+     "on": "grey",
+     "pose": "panic",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": [
+    {
+     "shot": 1,
+     "on": "steams",
+     "name": "cook-basics",
+     "mode": "crowd",
+     "title": "Why food steams",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-6": {
+   "ticks": [
+    {
+     "shot": 1,
+     "on": "soap",
+     "label": "Wash with soap"
+    },
+    {
+     "shot": 6,
+     "on": "bottom",
+     "label": "Raw meat: bottom shelf"
+    }
+   ],
+   "facts": [
+    {
+     "shot": 4,
+     "on": "degrees",
+     "kind": "measure",
+     "big": "165 °F",
+     "small": "74 °C, in the thickest part",
+     "dur": 4.0
+    },
+    {
+     "shot": 5,
+     "on": "two",
+     "kind": "timer",
+     "big": "2 hours",
+     "small": "leftovers into the fridge",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 2,
+     "on": "juices",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Raw juices on food that won't be cooked.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [],
+   "diagrams": []
+  },
+  "step-7": {
+   "ticks": [],
+   "facts": [
+    {
+     "shot": 2,
+     "on": "five",
+     "kind": "timer",
+     "big": "5–10 min",
+     "small": "let the meat rest",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 6,
+     "on": "nothing",
+     "kind": "why",
+     "title": "Why it works",
+     "text": "The easiest improvement: it costs nothing.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 1,
+     "on": "pause",
+     "pose": "watch",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": []
+  },
+  "step-8": {
+   "ticks": [
+    {
+     "shot": 3,
+     "on": "bowl",
+     "label": "A bowl for scraps"
+    },
+    {
+     "shot": 5,
+     "on": "lid",
+     "label": "Keep a lid nearby"
+    }
+   ],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 6,
+     "on": "water",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Water on a grease fire.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 4,
+     "on": "mountain",
+     "pose": "party",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": []
+  },
+  "step-9": {
+   "ticks": [
+    {
+     "shot": 2,
+     "on": "lemon",
+     "label": "A little lemon juice"
+    }
+   ],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 4,
+     "on": "scrape",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Scraping the burnt bottom.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [],
+   "diagrams": []
+  },
+  "step-10": {
+   "ticks": [],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 1,
+     "on": "dry",
+     "kind": "why",
+     "title": "Why it works",
+     "text": "Dry food browns, wet food steams.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [],
+   "diagrams": []
+  },
+  "step-11": {
+   "ticks": [],
+   "facts": [
+    {
+     "shot": 1,
+     "on": "three",
+     "kind": "measure",
+     "big": "3 times",
+     "small": "the same recipe, in a week",
+     "dur": 4.0
+    }
+   ],
+   "cards": [],
+   "gags": [
+    {
+     "shot": 4,
+     "on": "Soon",
+     "pose": "thumbs",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": []
+  }
+ },
+ "shots": {},
+ "short": [
+  "1-3",
+  "3-3",
+  "4-2"
+ ]
+}

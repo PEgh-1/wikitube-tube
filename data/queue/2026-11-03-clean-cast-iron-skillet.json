@@ -4,16 +4,21 @@
   "date": "2026-11-03",
   "slug": "clean-cast-iron-skillet",
   "category": "Kitchen",
-  "title": "How to Clean a Cast Iron Skillet Without Ruining the Seasoning",
-  "hook": "A cast iron skillet can outlive you. Most people ruin theirs in the sink in under a year. In the next few minutes you'll learn the seven steps that keep a skillet black, slick and rust free for decades.",
-  "intro": "Cast iron is not like a regular non-stick pan. The non-stick surface is a thin layer of baked-on oil called the seasoning, and every wash either builds it up or strips it away. The good news is that cleaning it properly takes about five minutes and needs almost nothing you don't already have in your kitchen.",
+  "title": "How to Clean a Cast Iron Skillet",
+  "hook": "Most people ruin their cast iron skillet in the sink in under a year. Yet it can outlive you. Seven steps keep a skillet black, slick and rust free for decades. Stay for step five: you wipe the oil on, then wipe it all back off.",
+  "hookWords": [
+    "Outlive you",
+    "Seven steps",
+    "Rust free"
+  ],
+  "intro": "Cast iron is not like a regular non-stick pan. The non-stick surface is a thin layer of baked-on oil called the seasoning, and every wash either builds it up or strips it away. Cleaning it properly takes about five minutes and needs almost nothing you don't already have in your kitchen.",
   "youNeed": [
     "Coarse salt",
     "A little neutral oil",
     "A lint-free towel",
     "A stiff brush or pan scraper"
   ],
-  "youNeedNarration": "Here's everything you'll need. Coarse salt, which works as a gentle abrasive. A little neutral oil, like canola, vegetable or flaxseed. A clean, lint-free towel. And a stiff brush or a plastic pan scraper for anything stubborn. That's it.",
+  "youNeedNarration": "You'll need coarse salt, which works as a gentle abrasive, a little neutral oil, like canola, vegetable or flaxseed, a clean, lint-free towel, and a stiff brush or a plastic pan scraper.",
   "heroImageQuery": "cast iron skillet on wooden table",
   "heroImagePrompt": "A well seasoned black cast iron skillet resting on a rustic wooden kitchen counter, soft morning side light, shallow depth of field, warm cream tones, photorealistic, no text",
   "steps": [
@@ -27,7 +32,7 @@
     },
     {
       "title": "Scrub with coarse salt",
-      "narration": "Step two. For anything that didn't rinse off, pour in a generous handful of coarse salt and a splash of water. Work it around with a towel or your brush in small circles. The salt grains scrub away stuck-on bits without cutting into the seasoning the way a steel scouring pad would. When the salt turns brown, you've picked up the grime. Rinse it out and check the surface.",
+      "narration": "Step two. For anything that didn't rinse off, pour in a generous handful of coarse salt and a splash of water. Work it around with a towel or your brush in small circles. The salt grains scrub away stuck-on bits without cutting into the seasoning the way a steel scouring pad would. When the salt turns brown, you've picked up the grime. Rinse it out and check the surface. If something is still stuck, the next step is for you.",
       "tip": "Salt scrubs without scratching",
       "mistake": "Using a steel wool pad on the cooking surface",
       "imageQuery": "coarse salt cast iron pan scrubbing",
@@ -43,7 +48,7 @@
     },
     {
       "title": "Dry it completely on the stove",
-      "narration": "Step four. Towel-dry the skillet, then put it back on a medium burner for one or two minutes. You want every trace of moisture gone, including the water hiding in the pores of the iron that a towel can't reach. When the surface looks dull and dry all the way across, and the handle is warm to the touch, you're ready for oil. Moisture is the single biggest cause of rust, so don't skip this.",
+      "narration": "Step four. Towel-dry the skillet, then put it back on a medium burner for one or two minutes. You want every trace of moisture gone, including the water hiding in the pores of the iron that a towel can't reach. When the surface looks dull and dry all the way across, and the handle is warm to the touch, you're ready for oil. Moisture is the single biggest cause of rust, so don't skip this. Next comes the oil, and the amount matters.",
       "tip": "Towel first, then heat",
       "mistake": "Air-drying on the rack",
       "imageQuery": "cast iron skillet drying stove heat",
@@ -59,7 +64,7 @@
     },
     {
       "title": "Heat until it just starts to smoke",
-      "narration": "Step six. Put the oiled skillet back on the burner and turn the heat up. In a minute or two you'll see a faint wisp of smoke. That means the oil has reached its smoke point and is bonding to the iron, which is what actually builds the seasoning. Let it go for about thirty seconds, then turn off the heat. Doing this after every wash is how a pan gets that deep, glassy black finish.",
+      "narration": "Step six. Put the oiled skillet back on the burner and turn the heat up. In a minute or two you'll see a faint wisp of smoke. That means the oil has reached its smoke point and is bonding to the iron, which is what actually builds the seasoning. Let it go for about thirty seconds, then turn off the heat. Doing this after every wash is how a pan gets that deep, glassy black finish. One step is left: putting the skillet away.",
       "tip": "A wisp of smoke means it's working",
       "mistake": "Turning off the heat before the oil smokes",
       "imageQuery": "cast iron skillet smoking seasoning stove",
@@ -166,5 +171,28 @@
       }
     ],
     "cta": "Full guide on the channel."
+  },
+  "short2": {
+    "kind": "tip",
+    "title": "Wipe the oil OFF your cast iron #shorts",
+    "description": "After washing, wipe a teaspoon of neutral oil over the warm pan, then wipe it all back off. The microscopic layer left behind is exactly the right amount. Full 7-step guide on the channel. #castiron #kitchentips #howto",
+    "headline": "Wipe it back off",
+    "hook": "Oiling your cast iron? Wipe it all back off.",
+    "shot": "short2-hook.jpg",
+    "beats": [
+      {
+        "label": "Do this",
+        "title": "Wipe on, wipe off",
+        "narration": "Spread about a teaspoon of neutral oil over the warm pan, then take a fresh towel and wipe it all back off.",
+        "shot": "5-3"
+      },
+      {
+        "label": "Why it works",
+        "title": "A microscopic layer",
+        "narration": "The microscopic layer left behind is exactly the right amount. If the pan looks shiny or wet, there's too much oil.",
+        "shot": "5-4"
+      }
+    ],
+    "cta": "The full seven-step guide is on the channel."
   }
 }

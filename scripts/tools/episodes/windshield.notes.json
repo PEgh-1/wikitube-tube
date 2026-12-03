@@ -1,0 +1,312 @@
+{
+ "extras": {
+  "intro": {
+   "pose": "idea",
+   "diagram": "windshield-haze",
+   "title": "Why the glass hazes over",
+   "mode": "film",
+   "chips": [
+    {
+     "on": "film",
+     "label": "A thin oily film",
+     "sub": "on the inside",
+     "mode": "film"
+    },
+    {
+     "on": "vapors",
+     "label": "Dashboard vapors",
+     "sub": "released in the heat",
+     "mode": "film"
+    },
+    {
+     "on": "breath",
+     "label": "Breath and fingers",
+     "sub": "add to it",
+     "mode": "film"
+    },
+    {
+     "on": "spreads",
+     "label": "A regular wipe",
+     "sub": "just spreads it around",
+     "mode": "smear"
+    },
+    {
+     "on": "dry",
+     "label": "Dry start, two cloths",
+     "sub": "very little cleaner",
+     "mode": "buff"
+    }
+   ],
+   "gags": []
+  },
+  "step-1": {
+   "ticks": [],
+   "facts": [
+    {
+     "shot": 5,
+     "on": "minute",
+     "kind": "timer",
+     "big": "1 minute",
+     "small": "of preparation",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 2,
+     "on": "Hot",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Hot glass: cleaner dries too fast and leaves streaks.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [],
+   "diagrams": []
+  },
+  "step-2": {
+   "ticks": [
+    {
+     "shot": 1,
+     "on": "microfiber",
+     "label": "Dry microfiber cloth"
+    }
+   ],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 2,
+     "on": "mud",
+     "kind": "why",
+     "title": "Why it works",
+     "text": "Dry first: the dust won't turn into mud.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [],
+   "diagrams": [
+    {
+     "shot": 5,
+     "on": "film",
+     "name": "windshield-haze",
+     "mode": "film",
+     "title": "The film on the glass",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-3": {
+   "ticks": [
+    {
+     "shot": 3,
+     "on": "wand",
+     "label": "Wand or sponge tool"
+    }
+   ],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 5,
+     "on": "force",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Forcing your arm into awkward positions.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 6,
+     "on": "result",
+     "pose": "thumbs",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": []
+  },
+  "step-4": {
+   "ticks": [],
+   "facts": [
+    {
+     "shot": 3,
+     "on": "equal",
+     "kind": "measure",
+     "big": "1 : 1",
+     "small": "distilled water and isopropyl alcohol",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 2,
+     "on": "Ammonia",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Ammonia: it can damage window tint and some plastics.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [],
+   "diagrams": [
+    {
+     "shot": 1,
+     "on": "spray",
+     "name": "windshield-haze",
+     "mode": "spray",
+     "title": "On the cloth, not the glass",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-5": {
+   "ticks": [
+    {
+     "shot": 1,
+     "on": "second",
+     "label": "Second dry cloth"
+    }
+   ],
+   "facts": [],
+   "cards": [],
+   "gags": [],
+   "diagrams": [
+    {
+     "shot": 3,
+     "on": "vertical",
+     "name": "windshield-haze",
+     "mode": "buff",
+     "title": "Change direction",
+     "dur": 4.8
+    },
+    {
+     "shot": 5,
+     "on": "redistributes",
+     "name": "windshield-haze",
+     "mode": "smear",
+     "title": "A dirty cloth spreads the film",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-6": {
+   "ticks": [],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 2,
+     "on": "angle",
+     "kind": "why",
+     "title": "Why it works",
+     "text": "Haze is easiest to see from a low angle.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 3,
+     "on": "streaks",
+     "pose": "panic",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": []
+  },
+  "step-7": {
+   "ticks": [],
+   "facts": [
+    {
+     "shot": 7,
+     "on": "month",
+     "kind": "timer",
+     "big": "Every 1–2 months",
+     "small": "repeat this cleaning",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 2,
+     "on": "fingers",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Touching the glass with your fingers.",
+     "dur": 4.4
+    },
+    {
+     "shot": 5,
+     "on": "shiny",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Shiny dashboard sprays: they make a lot of haze.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [],
+   "diagrams": []
+  },
+  "step-8": {
+   "ticks": [],
+   "facts": [
+    {
+     "shot": 2,
+     "on": "drop",
+     "kind": "measure",
+     "big": "1 drop",
+     "small": "of dish soap, then plain distilled water",
+     "dur": 4.0
+    }
+   ],
+   "cards": [],
+   "gags": [],
+   "diagrams": []
+  },
+  "step-9": {
+   "ticks": [],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 2,
+     "on": "tape",
+     "kind": "why",
+     "title": "Why it works",
+     "text": "Clear tape keeps dirt out of the chip.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [],
+   "diagrams": []
+  },
+  "step-10": {
+   "ticks": [],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 2,
+     "on": "blade",
+     "kind": "why",
+     "title": "Why it works",
+     "text": "A dirty blade smears the glass.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 1,
+     "on": "clean",
+     "pose": "thumbs",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": []
+  }
+ },
+ "shots": {},
+ "short": [
+  "2-1",
+  "4-1",
+  "5-3"
+ ]
+}

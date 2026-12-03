@@ -4,7 +4,7 @@
   "date": "2026-12-02",
   "slug": "learn-to-cook-basics",
   "category": "Kitchen",
-  "title": "Learn to Cook: 8 Kitchen Basics Every Beginner Should Know",
+  "title": "Learn to Cook: 8 Kitchen Basics",
   "hook": "Cooking feels hard when you're a beginner. But most of it comes down to a handful of habits. Learn these eight kitchen basics, and every recipe you try turns out better. Stay for step five: it's why your food steams instead of browning.",
   "hookWords": [
     "Habits",
@@ -34,7 +34,7 @@
     },
     {
       "title": "Use your knife safely",
-      "narration": "Step two. Keep your knife sharp, because a dull knife slips and causes cuts. Place a damp cloth under the cutting board so it can't move. Hold the knife with a pinch grip, thumb and forefinger on the blade just above the handle. Curl the fingers of your other hand into a claw shape, with the fingertips tucked back, and rest the flat side of the blade against your knuckles as a guide. Cut slowly, and let the knife do the work. If you're nervous, practise on a carrot or a potato first, slowly, until the movement feels natural.",
+      "narration": "Step two. Keep your knife sharp, because a dull knife slips and causes cuts. Place a damp cloth under the cutting board so it can't move. Hold the knife with a pinch grip, thumb and forefinger on the blade just above the handle. Curl the fingers of your other hand into a claw shape, with the fingertips tucked back, and rest the flat side of the blade against your knuckles as a guide. Cut slowly, and let the knife do the work. If you're nervous, practise on a carrot or a potato first, slowly, until the movement feels natural. Next, the most important skill in cooking: tasting.",
       "tip": "Fingertips tucked, knuckles guide the blade",
       "mistake": "Cutting with straight, exposed fingers",
       "imageQuery": "knife claw grip",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Control the heat",
-      "narration": "Step four. Most beginners cook on heat that is too high. Preheat your pan for a couple of minutes on medium heat before adding oil, and use high heat only for searing. When food browns too fast or smokes, turn it down. If it's barely sizzling, turn it up. Different pans heat differently, so learn how yours behaves. A good test is to flick a drop of water into the hot pan, which should sizzle immediately. Heat control separates browning from burning. Oil should shimmer, not smoke, before food goes in. If it smokes, remove the pan from the heat for a moment.",
+      "narration": "Step four. Most beginners cook on heat that is too high. Preheat your pan for a couple of minutes on medium heat before adding oil, and use high heat only for searing. When food browns too fast or smokes, turn it down. If it's barely sizzling, turn it up. Different pans heat differently, so learn how yours behaves. A good test is to flick a drop of water into the hot pan, which should sizzle immediately. Heat control separates browning from burning. Oil should shimmer, not smoke, before food goes in. If it smokes, remove the pan from the heat for a moment. Next, why food steams instead of browning.",
       "tip": "Medium heat is your best friend",
       "mistake": "Cooking everything on the highest setting",
       "imageQuery": "pan heating gas stove",
@@ -70,7 +70,7 @@
     },
     {
       "title": "Practice food safety",
-      "narration": "Step six. Wash your hands with soap before you start, and after handling raw meat, poultry or eggs. Use separate cutting boards, or wash well between uses, so raw juices never touch food that won't be cooked. Keep cold food cold and hot food hot. Cook poultry until it reaches 165 degrees Fahrenheit, or 74 Celsius, in the thickest part, and use a thermometer to be sure. Put leftovers in the fridge within two hours. Keep raw and cooked foods apart on the table and in the fridge, and store raw meat on the bottom shelf.",
+      "narration": "Step six. Wash your hands with soap before you start, and after handling raw meat, poultry or eggs. Use separate cutting boards, or wash well between uses, so raw juices never touch food that won't be cooked. Keep cold food cold and hot food hot. Cook poultry until it reaches 165 degrees Fahrenheit, or 74 Celsius, in the thickest part, and use a thermometer to be sure. Put leftovers in the fridge within two hours. Keep raw and cooked foods apart on the table and in the fridge, and store raw meat on the bottom shelf. Next, the easiest improvement you can make: letting food rest.",
       "tip": "A thermometer removes the guesswork",
       "mistake": "Using one board for raw chicken and salad",
       "imageQuery": "washing hands kitchen",
@@ -221,5 +221,28 @@
       }
     ],
     "cta": "Full guide on the channel."
+  },
+  "short2": {
+    "kind": "mistake",
+    "title": "Why your food steams instead of browning #shorts",
+    "description": "When you put too much food in a pan at once, the temperature drops, and the food steams instead of browning. Leave a little space between the pieces, and cook in batches if necessary. Full 8-step guide on the channel. #cooking #beginner #howto",
+    "headline": "Crowding the pan",
+    "hook": "Food steaming instead of browning? Don't crowd the pan.",
+    "shot": "short2-hook.jpg",
+    "beats": [
+      {
+        "label": "Why it fails",
+        "title": "The temperature drops",
+        "narration": "When you put too much food in a pan at once, the temperature drops, and the food steams instead of browning.",
+        "shot": "5-1"
+      },
+      {
+        "label": "Do this instead",
+        "title": "Leave space, cook in batches",
+        "narration": "Leave a little space between the pieces, and cook in batches if necessary.",
+        "shot": "5-3"
+      }
+    ],
+    "cta": "The full eight-step guide is on the channel."
   }
 }

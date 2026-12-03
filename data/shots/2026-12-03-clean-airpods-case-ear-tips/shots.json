@@ -1,0 +1,756 @@
+{
+  "episodeId": "2026-12-03-clean-airpods-case-ear-tips",
+  "version": 3,
+  "source": "gemini-web (navigateur, sans API)",
+  "style": "Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+  "hero": {
+    "prompt": "On a light wooden desk next to a bright window: plain white wireless earbuds with short stems and their small white charging case, no logo, spotless and gleaming, the case open with one earbud inside and the other held between two fingertips, a folded soft grey cloth and two cotton swabs beside them, three-quarter view. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+    "file": "hero.jpg"
+  },
+  "youneed": {
+    "prompt": "Flat lay photographed from directly above on a light wood surface, items neatly arranged with clear space between them: a folded soft grey lint-free cloth, a few white cotton swabs, a new plain white toothbrush with soft bristles, a small plain glass of clear water, and a small plain white pack of wet wipes with no label. No packaging text, no labels. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+    "file": "youneed.jpg",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  "mistakesSubtitle": "that damage your earbuds",
+  "mistakes": [
+    {
+      "prompt": "On a light wooden desk next to a bright window: macro close-up of a hand poking a metal sewing pin into the small dark speaker mesh of a plain white wireless earbud with a short stem, no logo, a wooden toothpick lying on the desk beside it. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+      "file": "mistake-1.jpg",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "prompt": "On a light wooden desk next to a bright window: a hand spraying a plain white spray bottle directly at plain white wireless earbuds with short stems and their small white charging case, no logo, droplets covering the earbuds and a small puddle of liquid around them, close-up. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+      "file": "mistake-2.jpg",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "prompt": "On a light wooden desk next to a bright window: a hand aiming a plain white aerosol can of compressed air with a thin red straw straight at the speaker mesh of a plain white wireless earbud with a short stem, no logo held in the other hand, a small plain handheld vacuum lying on the desk beside it, close-up. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+      "file": "mistake-3.jpg",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "shots": {
+    "step-1": [
+      {
+        "text": "Step one. Take the earbuds out of the case, and make sure they aren't playing or connected to an active call.",
+        "prompt": "On a light wooden desk next to a bright window: a hand lifting a plain white wireless earbud with a short stem, no logo out of its open white charging case, the second earbud still in the case, a smartphone with a dark blank screen lying beside it, close-up. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-1.jpg"
+      },
+      {
+        "text": "Check which AirPods you have, because the ear tips on the Pro models can be removed, and standard models can't.",
+        "prompt": "On a light wooden desk next to a bright window: two plain white wireless earbuds lying side by side, the left one with a soft white silicone ear tip, the right one with a hard plastic end and no ear tip, a fingertip pointing at the silicone tip, macro close-up. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-2.jpg"
+      },
+      {
+        "text": "Work at a clean table with good light, and put a soft cloth under your work area.",
+        "prompt": "On a light wooden desk next to a bright window: two hands spreading a soft grey cloth flat on the clean empty desk under a small white desk lamp that is switched on, plain white wireless earbuds with short stems and their small white charging case, no logo waiting at the edge of the cloth. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-3.jpg"
+      },
+      {
+        "text": "Wash and dry your hands first, since the oils on fingers add to the grime.",
+        "prompt": "In a bright bathroom: two hands drying themselves with a plain white towel next to a wash basin, a plain bar of soap on the edge of the basin, close-up. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-4.jpg"
+      },
+      {
+        "text": "Never run your AirPods under a tap, or soak them.",
+        "prompt": "At a kitchen sink with a stream of water running from the tap: a hand holding two plain white wireless earbuds with short stems, no logo, right under the running water, close-up. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-5.jpg"
+      },
+      {
+        "text": "This is also a good moment to look at the earbuds for cracks or damage, which water could make worse.",
+        "prompt": "On a light wooden desk next to a bright window: macro close-up of a plain white wireless earbud with a short stem, no logo held between two fingertips toward the window light, a thin hairline crack visible on its glossy white shell. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-6.jpg"
+      }
+    ],
+    "step-2": [
+      {
+        "text": "Step two. Use a soft, dry, lint-free cloth to wipe the body of each earbud.",
+        "prompt": "On a light wooden desk next to a bright window: a hand wiping the white body of a plain white wireless earbud with a short stem, no logo with a soft dry grey lint-free cloth, the open charging case beside it, close-up. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-1.jpg"
+      },
+      {
+        "text": "Apple says you can slightly dampen the cloth with water, or with a seventy percent isopropyl alcohol wipe, for the outer surfaces, but keep moisture away from every opening.",
+        "prompt": "On a light wooden desk next to a bright window: a hand pulling a single plain white wet wipe out of a small plain white pack with no label, a small glass of clear water and a folded grey cloth beside it, plain white wireless earbuds with short stems and their small white charging case, no logo lying on the cloth. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-2.jpg"
+      },
+      {
+        "text": "Wipe the stems, the glossy casing and the area around the sensors.",
+        "prompt": "On a light wooden desk next to a bright window: fingers wiping the short stem of a plain white wireless earbud with a short stem, no logo with a corner of a grey cloth, macro close-up on the stem and the glossy shell. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-3.jpg"
+      },
+      {
+        "text": "Use small circular movements, and don't scrub.",
+        "prompt": "On a light wooden desk next to a bright window: a fingertip wrapped in a grey cloth making a small gentle circle on the glossy white shell of a plain white wireless earbud with a short stem, no logo, very light touch, macro close-up. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-4.jpg"
+      },
+      {
+        "text": "Don't use bleach, hydrogen peroxide or household cleaners.",
+        "prompt": "On a light wooden desk next to a bright window: a plain white bottle of bleach, a plain brown bottle and a plain blue spray bottle of household cleaner, all without labels, pushed to the side of the desk by a hand, plain white wireless earbuds with short stems and their small white charging case, no logo in the foreground. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-5.jpg"
+      },
+      {
+        "text": "Let the surface dry completely before moving on.",
+        "prompt": "On a light wooden desk next to a bright window: two plain white wireless earbuds with short stems, no logo, lying on a dry grey cloth to air dry, two hands resting on the desk on either side without touching them. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-6.jpg"
+      },
+      {
+        "text": "Take your time around the speaker and microphone areas.",
+        "prompt": "On a light wooden desk next to a bright window: macro close-up of a corner of a grey cloth moving slowly and carefully around the small dark speaker opening and the tiny microphone hole of a plain white wireless earbud with a short stem, no logo. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-7.jpg"
+      },
+      {
+        "text": "You can see how dirty they were, by looking at the cloth afterward.",
+        "prompt": "On a light wooden desk next to a bright window: a hand holding up a light grey cloth with visible yellowish-brown dirty smudges on it, plain white wireless earbuds with short stems and their small white charging case, no logo clean and shiny on the desk behind. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-8.jpg"
+      },
+      {
+        "text": "Next comes the part that affects the sound the most: the speaker mesh.",
+        "prompt": "On a light wooden desk next to a bright window: extreme macro close-up of the small round dark speaker mesh of a plain white wireless earbud with a short stem, no logo held between two fingertips, the mesh facing the camera and dotted with yellowish wax. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-9.jpg"
+      }
+    ],
+    "step-3": [
+      {
+        "text": "Step three. The tiny mesh over the speaker is where wax collects, and it affects the sound the most.",
+        "prompt": "On a light wooden desk next to a bright window: extreme macro close-up of the small dark speaker mesh of a plain white wireless earbud with a short stem, no logo, clogged with specks of yellow-brown earwax, a fingertip pointing at the mesh. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-1.jpg"
+      },
+      {
+        "text": "Use a clean, dry cotton swab, and gently rub the mesh, using very light pressure.",
+        "prompt": "On a light wooden desk next to a bright window: a hand gently rubbing the tip of a clean dry white cotton swab on the speaker mesh of a plain white wireless earbud with a short stem, no logo held between two fingers of the other hand, macro close-up. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-2.jpg"
+      },
+      {
+        "text": "For stubborn dirt, use a soft-bristled brush and sweep it softly across the mesh.",
+        "prompt": "On a light wooden desk next to a bright window: a hand sweeping the soft bristles of a new plain white toothbrush lightly across the speaker mesh of a plain white wireless earbud with a short stem, no logo, macro close-up. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-3.jpg"
+      },
+      {
+        "text": "Never poke the mesh with a pin, toothpick or any sharp tool, because it can easily tear.",
+        "prompt": "On a light wooden desk next to a bright window: a metal sewing pin and a wooden toothpick held between fingertips just above the speaker mesh of a plain white wireless earbud with a short stem, no logo, without touching it, the other hand open in a stop gesture, macro close-up. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-4.jpg"
+      },
+      {
+        "text": "Do not use compressed air or any liquid on the mesh.",
+        "prompt": "On a light wooden desk next to a bright window: a plain white aerosol can of compressed air with a thin red straw and a plain spray bottle standing at the far side of the desk, a hand pushing them away, a plain white wireless earbud with a short stem, no logo held safely in the other hand in the foreground. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-5.jpg"
+      },
+      {
+        "text": "Go slowly, and take your time.",
+        "prompt": "On a light wooden desk next to a bright window: a hand holding a cotton swab very lightly with just two fingertips against a plain white wireless earbud with a short stem, no logo, slow careful gesture, relaxed fingers, close-up. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-6.jpg"
+      },
+      {
+        "text": "A bright lamp helps you see the mesh clearly.",
+        "prompt": "On a light wooden desk next to a bright window: a small white desk lamp switched on and shining directly on a plain white wireless earbud with a short stem, no logo held between two fingertips, the speaker mesh clearly lit, close-up. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-7.jpg"
+      },
+      {
+        "text": "Change to a fresh swab as soon as the tip gets dirty.",
+        "prompt": "On a light wooden desk next to a bright window: a hand holding a cotton swab with a visibly dirty yellow-brown tip, the other hand picking up a clean white cotton swab from a small pile, close-up. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-8.jpg"
+      }
+    ],
+    "step-4": [
+      {
+        "text": "Step four. If wax is stuck in the mesh, keep using a fresh dry swab, replacing it when it gets dirty.",
+        "prompt": "On a light wooden desk next to a bright window: a hand rubbing a fresh white cotton swab on the wax-clogged speaker mesh of a plain white wireless earbud with a short stem, no logo, three used swabs with dirty tips lying on the grey cloth beside it, macro close-up. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-1.jpg"
+      },
+      {
+        "text": "Hold the earbud so the mesh faces downward, so loosened wax falls away instead of falling back in.",
+        "prompt": "On a light wooden desk next to a bright window: a hand holding a plain white wireless earbud with a short stem, no logo upside down so its speaker mesh faces straight down toward the desk, the other hand brushing the mesh from below with a cotton swab, tiny specks of wax falling onto the grey cloth, close-up. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-2.jpg"
+      },
+      {
+        "text": "For wax that doesn't budge, a small piece of sticky putty used for posters can lift it off, if pressed on gently and pulled away.",
+        "prompt": "On a light wooden desk next to a bright window: fingertips pressing a small ball of plain blue reusable sticky putty gently against the speaker mesh of a plain white wireless earbud with a short stem, no logo, macro close-up. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-3.jpg"
+      },
+      {
+        "text": "Don't use any liquid, and stop if the earbud gets damaged.",
+        "prompt": "On a light wooden desk next to a bright window: a hand setting a plain white wireless earbud with a short stem, no logo down on the grey cloth, the other hand moving a small glass of water away to the far edge of the desk, close-up. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-4.jpg"
+      },
+      {
+        "text": "Check sound quality afterward.",
+        "prompt": "On a light wooden desk next to a bright window: a hand placing one plain white wireless earbud with a short stem, no logo, next to a smartphone with a dark blank screen, a second identical earbud beside it, the open white charging case nearby, close-up. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-5.jpg"
+      },
+      {
+        "text": "Be patient, as it can take several swabs.",
+        "prompt": "On a light wooden desk next to a bright window: a neat row of five used cotton swabs with slightly dirty tips lying on the grey cloth, a hand adding one more to the row, a plain white wireless earbud with a short stem, no logo beside them. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-6.jpg"
+      },
+      {
+        "text": "Gentle repetition works better than pressure.",
+        "prompt": "On a light wooden desk next to a bright window: a hand stroking the speaker mesh of a plain white wireless earbud with a short stem, no logo with a cotton swab held loosely between thumb and forefinger, feather-light touch, macro close-up. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-7.jpg"
+      },
+      {
+        "text": "Next, the ear tips, if yours come off.",
+        "prompt": "On a light wooden desk next to a bright window: two plain white wireless earbuds with short stems and soft white silicone ear tips, no logo, lying on the grey cloth, a fingertip touching one silicone ear tip, macro close-up. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-8.jpg"
+      }
+    ],
+    "step-5": [
+      {
+        "text": "Step five. If you have AirPods Pro or another model with removable silicone ear tips, take them off by pulling them gently from the earbud.",
+        "prompt": "On a light wooden desk next to a bright window: fingers gently pulling a soft white silicone ear tip off the end of a plain white wireless earbud with a short stem, no logo, the tip half removed, macro close-up. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-1.jpg"
+      },
+      {
+        "text": "Wash them under running water, since Apple advises against soap, and dry them completely with a lint-free cloth.",
+        "prompt": "At a bathroom wash basin with a gentle stream of clear water running from the tap: fingers rinsing two small white silicone ear tips under the water, no soap anywhere, a folded grey cloth on the edge of the basin, close-up. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-2.jpg"
+      },
+      {
+        "text": "They must be fully dry before you put them back, otherwise the water gets into the earbud.",
+        "prompt": "On a light wooden desk next to a bright window: two small white silicone ear tips lying on a dry grey cloth, a hand dabbing one of them dry with a corner of the cloth, the earbuds without tips waiting beside them, macro close-up. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-3.jpg"
+      },
+      {
+        "text": "Press the tips back on firmly until they click.",
+        "prompt": "On a light wooden desk next to a bright window: fingers pressing a white silicone ear tip firmly back onto the end of a plain white wireless earbud with a short stem, no logo, macro close-up. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-4.jpg"
+      },
+      {
+        "text": "If the tips are torn or discolored, replace them.",
+        "prompt": "On a light wooden desk next to a bright window: macro close-up of two white silicone ear tips in an open palm, one clean and intact, the other yellowed with a small tear in its edge. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-5.jpg"
+      },
+      {
+        "text": "Wipe your ears with a clean cloth too, because it keeps wax from building up again.",
+        "prompt": "Extreme close-up of a hand wiping the outer part of an ear with a clean folded white cloth, only the ear, a little hair and the hand in the frame, no face visible. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-6.jpg"
+      }
+    ],
+    "step-6": [
+      {
+        "text": "Step six. Open the case, and wipe the outside with a dry cloth, or a slightly dampened one.",
+        "prompt": "On a light wooden desk next to a bright window: a hand wiping the outside of a small plain white earbud charging case with rounded corners, no logo, its lid open, with a dry grey cloth, close-up. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-1.jpg"
+      },
+      {
+        "text": "Apple says a seventy percent isopropyl wipe is fine on the outside.",
+        "prompt": "On a light wooden desk next to a bright window: a hand wiping the closed lid of a small plain white earbud charging case with rounded corners, no logo with a single plain white wet wipe, a small plain white pack of wipes with no label beside it, close-up. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-2.jpg"
+      },
+      {
+        "text": "For the inside, where lint and dust build up, use a dry cotton swab or a soft brush to clear the earbud wells, and the hinge.",
+        "prompt": "On a light wooden desk next to a bright window: a dry white cotton swab cleaning inside one of the two earbud wells of an open plain white charging case with no logo, grey lint visible near the hinge, a soft white toothbrush lying beside it, macro close-up. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-3.jpg"
+      },
+      {
+        "text": "Don't let liquid into the charging port or the case's openings.",
+        "prompt": "On a light wooden desk next to a bright window: macro close-up of the bottom of a small plain white earbud charging case with rounded corners, no logo showing its small charging port, a fingertip covering the port while the other hand holds a damp cloth well away from it. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-4.jpg"
+      },
+      {
+        "text": "Never use a sharp object in the Lightning or USB-C port.",
+        "prompt": "On a light wooden desk next to a bright window: macro close-up of the charging port at the bottom of a small plain white earbud charging case with rounded corners, no logo, a metal sewing pin held near the port without entering it, the other hand open in a stop gesture. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-5.jpg"
+      },
+      {
+        "text": "Leave the lid open for a few minutes to air out.",
+        "prompt": "On a light wooden desk next to a bright window: a small plain white earbud charging case with rounded corners, no logo standing on a grey cloth with its lid wide open and empty, the two earbuds lying beside it, hands resting away from it, calm view. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-6.jpg"
+      },
+      {
+        "text": "Check the hinge and the lid, which often hide fluff, and which can stop the case from closing correctly.",
+        "prompt": "On a light wooden desk next to a bright window: macro close-up of the metal hinge and the inside of the open lid of a small plain white earbud charging case with rounded corners, no logo, a soft toothbrush flicking a small tuft of grey fluff out of the hinge. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-7.jpg"
+      },
+      {
+        "text": "One step is left: drying, testing, and keeping them clean.",
+        "prompt": "On a light wooden desk next to a bright window: plain white wireless earbuds with short stems and their small white charging case, no logo laid out neatly on a dry grey cloth, the case open and empty, a hand placing a cotton swab down beside them, calm wide view. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-8.jpg"
+      }
+    ],
+    "step-7": [
+      {
+        "text": "Step seven. Let everything dry for several minutes, then put the earbuds in the case and check that they charge.",
+        "prompt": "On a light wooden desk next to a bright window: a hand placing a plain white wireless earbud with a short stem, no logo into its open white charging case, a small green light glowing on the front of the case, the other earbud already inside, close-up. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-1.jpg"
+      },
+      {
+        "text": "Play some music and listen for a clear sound on both sides.",
+        "prompt": "On a light wooden desk next to a bright window: an open palm holding two plain white wireless earbuds with short stems, no logo, the other hand tapping a smartphone with a dark blank screen lying on the desk, close-up. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-2.jpg"
+      },
+      {
+        "text": "If one side is still quiet, repeat the mesh cleaning gently.",
+        "prompt": "On a light wooden desk next to a bright window: a hand gently rubbing a dry cotton swab on the speaker mesh of a plain white wireless earbud with a short stem, no logo once more, the second earbud waiting on the grey cloth, macro close-up. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-3.jpg"
+      },
+      {
+        "text": "To keep them clean longer, wipe the earbuds after each use, store them in their case, and avoid wearing them during heavy sweating.",
+        "prompt": "On a light wooden desk next to a bright window: a hand wiping a plain white wireless earbud with a short stem, no logo with a small grey cloth just above its open white charging case, the other earbud already stored inside, a plain rolled gym towel at the edge of the desk. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-4.jpg"
+      },
+      {
+        "text": "Clean your AirPods about every two weeks.",
+        "prompt": "On a light wooden desk next to a bright window: a hand holding a pencil and circling a square on a plain blank grid wall calendar with no writing, plain white wireless earbuds with short stems and their small white charging case, no logo lying beside the calendar on the desk. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-5.jpg"
+      },
+      {
+        "text": "If problems remain, contact Apple support.",
+        "prompt": "On a light wooden desk next to a bright window: a hand holding a smartphone with a dark blank screen in one hand and a closed plain white earbud charging case with no logo in the other, as if about to ask for help, close-up. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-6.jpg"
+      },
+      {
+        "text": "Make a habit of cleaning them every other weekend, and the sound will stay crisp.",
+        "prompt": "On a light wooden desk next to a bright window: a hand closing the lid of a small plain white earbud charging case with rounded corners, no logo with the clean earbuds inside, a folded grey cloth and a few cotton swabs neatly arranged beside it, calm relaxed view. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-7.jpg"
+      }
+    ],
+    "step-8": [
+      {
+        "text": "If one side still sounds quiet, check the balance setting before you clean again.",
+        "prompt": "On a light wooden desk next to a bright window: an open palm holding two plain white wireless earbuds with short stems, no logo, a fingertip of the other hand pointing at one of them, a smartphone with a dark blank screen on the desk beside, close-up. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-8-1.jpg"
+      },
+      {
+        "text": "On your iPhone, open Settings, Accessibility, then Audio and Visual, and make sure the balance slider sits in the middle.",
+        "prompt": "On a light wooden desk next to a bright window: a hand holding a smartphone with a dark blank screen, the thumb sliding sideways across the middle of the screen, plain white wireless earbuds with short stems and their small white charging case, no logo on the desk behind, close-up seen from behind the hand. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-8-2.jpg"
+      },
+      {
+        "text": "If an earbud does not charge, wipe the small metal contacts at the bottom with a dry cotton swab.",
+        "prompt": "On a light wooden desk next to a bright window: macro close-up of a dry white cotton swab wiping the small silver metal contact at the very bottom tip of the stem of a plain white wireless earbud with a short stem, no logo, the open charging case beside it. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-8-3.jpg"
+      },
+      {
+        "text": "Then forget the AirPods in your Bluetooth settings, and pair them again.",
+        "prompt": "On a light wooden desk next to a bright window: a hand holding the open white charging case with both earbuds inside right next to a smartphone with a dark blank screen held in the other hand, close-up. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-8-4.jpg"
+      }
+    ],
+    "step-9": [
+      {
+        "text": "Some problems cannot be fixed with a swab.",
+        "prompt": "On a light wooden desk next to a bright window: a hand putting a used cotton swab down on the desk beside plain white wireless earbuds with short stems and their small white charging case, no logo, the other hand open, palm up, in a helpless gesture, close-up. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-9-1.jpg"
+      },
+      {
+        "text": "If an earbud or the case has been in water, dry it with a cloth and contact Apple.",
+        "prompt": "On a light wooden desk next to a bright window: a hand drying a wet plain white earbud charging case with no logo with a grey cloth, droplets of water on the desk around it, two wet white earbuds lying beside it, close-up. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-9-2.jpg"
+      },
+      {
+        "text": "If one earbud will not charge, or the battery drains very fast, even after cleaning, the battery may be worn.",
+        "prompt": "On a light wooden desk next to a bright window: a hand lifting a plain white wireless earbud with a short stem, no logo out of its open charging case, no light glowing on the case, the other earbud left inside, a white charging cable plugged into the bottom of the case, close-up. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-9-3.jpg"
+      },
+      {
+        "text": "Crackling or distorted sound after a clean mesh also points to a hardware fault.",
+        "prompt": "On a light wooden desk next to a bright window: macro close-up of the perfectly clean dark speaker mesh of a plain white wireless earbud with a short stem, no logo held between two fingertips, the other hand held flat and wavering beside it in a doubtful so-so gesture. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-9-4.jpg"
+      },
+      {
+        "text": "Do not open the case or the earbuds yourself.",
+        "prompt": "On a light wooden desk next to a bright window: a small screwdriver and a thin plastic pry tool lying on the desk next to a closed plain white earbud charging case with no logo, a hand raised flat above them in a stop gesture, close-up. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-9-5.jpg"
+      }
+    ],
+    "step-10": [
+      {
+        "text": "A few habits will keep wax and lint away.",
+        "prompt": "On a light wooden desk next to a bright window: plain white wireless earbuds with short stems and their small white charging case, no logo, clean and shiny, the case open with both earbuds inside, a neatly folded grey cloth beside it, a hand resting calmly on the desk, wide view. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-10-1.jpg"
+      },
+      {
+        "text": "Wipe the earbuds with a dry cloth after each use, especially after exercise.",
+        "prompt": "On a light wooden desk next to a bright window: a hand wiping a plain white wireless earbud with a short stem, no logo with a dry grey cloth, a plain rolled gym towel and a plain water bottle with no label beside it, close-up. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-10-2.jpg"
+      },
+      {
+        "text": "Keep the case closed, and do not carry it loose in a pocket full of lint.",
+        "prompt": "Close-up of a hand sliding a closed plain white earbud charging case with no logo into the open front pocket of a plain grey backpack, away from a pair of blue jeans lying beside it with grey lint spilling out of the turned-out pocket. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-10-3.jpg"
+      },
+      {
+        "text": "Make sure your ears are dry before you put the earbuds in.",
+        "prompt": "Extreme close-up of a hand dabbing the outer part of an ear dry with a small plain white towel, only the ear, slightly damp hair and the hand in the frame, no face visible. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-10-4.jpg"
+      },
+      {
+        "text": "Check the ear tips every few months, and replace them when they look worn.",
+        "prompt": "On a light wooden desk next to a bright window: fingertips holding a worn, yellowed silicone ear tip next to a fresh clean white silicone ear tip, plain white wireless earbuds with short stems and their small white charging case, no logo behind them, macro close-up. Photorealistic photograph for a practical how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a lavender-purple cotton shirt, only hands and forearms in the frame, no head, no face. The earbuds and their case are plain glossy white with no logo and no marking. Any phone screen is switched off and plain black. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-10-5.jpg"
+      }
+    ]
+  },
+  "extras": {
+    "intro": {
+      "pose": "idea",
+      "diagram": "earbud-clean",
+      "title": "Three rules for a safe clean",
+      "mode": "clog",
+      "chips": [
+        {
+          "on": "wax",
+          "label": "Wax clogs the mesh",
+          "sub": "the tiny speaker mesh",
+          "mode": "clog"
+        },
+        {
+          "on": "lint",
+          "label": "The case collects lint",
+          "sub": "in your pockets",
+          "mode": "clog"
+        },
+        {
+          "on": "liquid",
+          "label": "Keep liquid out",
+          "sub": "of the openings",
+          "mode": "clog"
+        },
+        {
+          "on": "dry",
+          "label": "Soft dry tools",
+          "sub": "on the mesh",
+          "mode": "swab"
+        },
+        {
+          "on": "sharp",
+          "label": "No sharp objects",
+          "sub": "they are delicate",
+          "mode": "swab"
+        }
+      ],
+      "gags": []
+    },
+    "step-1": {
+      "ticks": [
+        {
+          "shot": 3,
+          "on": "cloth",
+          "label": "Soft cloth underneath"
+        }
+      ],
+      "facts": [],
+      "cards": [
+        {
+          "shot": 5,
+          "on": "tap",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "Running them under a tap, or soaking them.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [],
+      "diagrams": []
+    },
+    "step-2": {
+      "ticks": [
+        {
+          "shot": 1,
+          "on": "cloth",
+          "label": "Soft, dry, lint-free cloth"
+        }
+      ],
+      "facts": [
+        {
+          "shot": 2,
+          "on": "seventy",
+          "kind": "measure",
+          "big": "70 %",
+          "small": "isopropyl alcohol wipe, outer surfaces",
+          "dur": 4.0
+        }
+      ],
+      "cards": [
+        {
+          "shot": 5,
+          "on": "bleach",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "Bleach, hydrogen peroxide or household cleaners.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [
+        {
+          "shot": 8,
+          "on": "dirty",
+          "pose": "panic",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": []
+    },
+    "step-3": {
+      "ticks": [
+        {
+          "shot": 2,
+          "on": "swab",
+          "label": "Clean, dry cotton swab"
+        }
+      ],
+      "facts": [],
+      "cards": [
+        {
+          "shot": 4,
+          "on": "pin",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "Poking the mesh with a sharp tool: it can easily tear.",
+          "dur": 4.4
+        },
+        {
+          "shot": 5,
+          "on": "compressed",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "Compressed air or any liquid on the mesh.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [],
+      "diagrams": [
+        {
+          "shot": 1,
+          "on": "wax",
+          "name": "earbud-clean",
+          "mode": "clog",
+          "title": "Where the wax collects",
+          "dur": 4.8
+        }
+      ]
+    },
+    "step-4": {
+      "ticks": [
+        {
+          "shot": 3,
+          "on": "putty",
+          "label": "Sticky putty for posters"
+        }
+      ],
+      "facts": [],
+      "cards": [
+        {
+          "shot": 7,
+          "on": "repetition",
+          "kind": "why",
+          "title": "Why it works",
+          "text": "Gentle repetition works better than pressure.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [],
+      "diagrams": [
+        {
+          "shot": 2,
+          "on": "downward",
+          "name": "earbud-clean",
+          "mode": "down",
+          "title": "Mesh facing down",
+          "dur": 4.8
+        }
+      ]
+    },
+    "step-5": {
+      "ticks": [
+        {
+          "shot": 2,
+          "on": "water",
+          "label": "Running water, no soap"
+        }
+      ],
+      "facts": [],
+      "cards": [
+        {
+          "shot": 3,
+          "on": "dry",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "Refitting damp tips: the water gets into the earbud.",
+          "dur": 4.4
+        },
+        {
+          "shot": 6,
+          "on": "wax",
+          "kind": "why",
+          "title": "Why it works",
+          "text": "Clean ears keep wax from building up again.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [
+        {
+          "shot": 4,
+          "on": "click",
+          "pose": "thumbs",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": []
+    },
+    "step-6": {
+      "ticks": [
+        {
+          "shot": 3,
+          "on": "swab",
+          "label": "Dry swab or soft brush"
+        }
+      ],
+      "facts": [
+        {
+          "shot": 6,
+          "on": "minutes",
+          "kind": "timer",
+          "big": "A few minutes",
+          "small": "lid open, to air out",
+          "dur": 4.0
+        }
+      ],
+      "cards": [
+        {
+          "shot": 5,
+          "on": "sharp",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "A sharp object in the charging port.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [],
+      "diagrams": []
+    },
+    "step-7": {
+      "ticks": [],
+      "facts": [
+        {
+          "shot": 5,
+          "on": "two",
+          "kind": "timer",
+          "big": "Every 2 weeks",
+          "small": "clean your AirPods",
+          "dur": 4.0
+        }
+      ],
+      "cards": [
+        {
+          "shot": 4,
+          "on": "sweating",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "Wearing them during heavy sweating.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [
+        {
+          "shot": 7,
+          "on": "crisp",
+          "pose": "thumbs",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": [
+        {
+          "shot": 3,
+          "on": "mesh",
+          "name": "earbud-clean",
+          "mode": "swab",
+          "title": "Repeat, gently",
+          "dur": 4.8
+        }
+      ]
+    },
+    "step-8": {
+      "ticks": [
+        {
+          "shot": 3,
+          "on": "swab",
+          "label": "Dry cotton swab"
+        }
+      ],
+      "facts": [],
+      "cards": [
+        {
+          "shot": 2,
+          "on": "balance",
+          "kind": "why",
+          "title": "Why it works",
+          "text": "The balance slider should sit in the middle.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [],
+      "diagrams": []
+    },
+    "step-9": {
+      "ticks": [],
+      "facts": [],
+      "cards": [
+        {
+          "shot": 5,
+          "on": "open",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "Opening the case or the earbuds yourself.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [
+        {
+          "shot": 2,
+          "on": "water",
+          "pose": "panic",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": []
+    },
+    "step-10": {
+      "ticks": [],
+      "facts": [
+        {
+          "shot": 5,
+          "on": "months",
+          "kind": "timer",
+          "big": "Every few months",
+          "small": "check the ear tips",
+          "dur": 4.0
+        }
+      ],
+      "cards": [
+        {
+          "shot": 3,
+          "on": "pocket",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "Carrying the case loose in a pocket full of lint.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [],
+      "diagrams": []
+    }
+  },
+  "short": [
+    "2-1",
+    "3-2",
+    "5-2"
+  ]
+}

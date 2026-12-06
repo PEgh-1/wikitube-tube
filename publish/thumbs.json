@@ -1,384 +1,480 @@
 {
-  "2026-11-04-unclog-a-toilet": {
-    "photo": "thumbs/toilet.jpg",
-    "flip": true,
-    "position": "75% 60%",
-    "lines": [
-      {
-        "text": "TOILET",
-        "size": 132
-      },
-      {
-        "text": "CLOGGED?",
-        "hi": true,
-        "size": 118
-      }
-    ],
-    "badge": "NO PLUMBER NEEDED",
-    "mascot": "panic"
-  },
-  "2026-11-23-cook-rice-on-the-stove": {
-    "photo": "thumbs/rice.jpg",
-    "position": "35% 50%",
-    "zoom": 1.25,
-    "lines": [
-      {
-        "text": "NO MORE",
-        "size": 118
-      },
-      {
-        "text": "MUSHY",
-        "hi": true,
-        "size": 150
-      },
-      {
-        "text": "RICE",
-        "size": 150
-      }
-    ],
-    "badge": "FLUFFY EVERY TIME",
-    "mascot": "chef"
-  },
-  "2026-11-24-clean-washing-machine": {
-    "photo": "thumbs/washer.jpg",
-    "position": "80% 45%",
-    "zoom": 1.2,
-    "lines": [
-      {
-        "text": "STINKY",
-        "hi": true,
-        "size": 140
-      },
-      {
-        "text": "WASHER?",
-        "size": 112
-      }
-    ],
-    "badge": "VINEGAR + BAKING SODA",
-    "mascot": "nose"
-  },
-  "2026-11-22-cook-steak-in-a-pan": {
-    "photo": "thumbs/steak.jpg",
-    "position": "50% 50%",
-    "zoom": 1.08,
-    "lines": [
-      {
-        "text": "PERFECT",
-        "hi": true,
-        "size": 128
-      },
-      {
-        "text": "STEAK",
-        "size": 150
-      }
-    ],
-    "badge": "IN A PAN, NO GRILL",
-    "mascot": "chef"
-  },
-  "2026-11-28-remove-toilet-ring-hard-water": {
-    "photo": "thumbs/rings.jpg",
-    "position": "50% 50%",
-    "zoom": 1.05,
-    "lines": [
-      {
-        "text": "TOILET",
-        "size": 136
-      },
-      {
-        "text": "RING?",
-        "hi": true,
-        "size": 150
-      }
-    ],
-    "badge": "DISSOLVE IT, DON'T SCRUB",
-    "mascot": "plumber"
-  },
-  "2026-11-29-clean-glass-stovetop": {
-    "photo": "thumbs/stovetop.jpg",
-    "position": "60% 55%",
-    "zoom": 1.15,
-    "lines": [
-      {
-        "text": "BURNT",
-        "size": 140
-      },
-      {
-        "text": "STOVETOP?",
-        "hi": true,
-        "size": 118
-      }
-    ],
-    "badge": "ZERO SCRATCHES",
-    "mascot": "panic"
-  },
-  "2026-12-07-cook-chicken-breast-juicy": {
-    "photo": "thumbs/chicken.jpg",
-    "position": "65% 60%",
-    "zoom": 1.2,
-    "lines": [
-      {
-        "text": "DRY",
-        "size": 150
-      },
-      {
-        "text": "CHICKEN?",
-        "hi": true,
-        "size": 124
-      }
-    ],
-    "badge": "JUICY EVERY TIME",
-    "mascot": "chef"
-  },
-  "2026-12-01-clean-between-oven-door-glass": {
-    "photo": "thumbs/oven.jpg",
-    "position": "50% 50%",
-    "zoom": 1.1,
-    "lines": [
-      {
-        "text": "GREASY",
-        "size": 140
-      },
-      {
-        "text": "OVEN GLASS?",
-        "hi": true,
-        "size": 104
-      }
-    ],
-    "badge": "JUST A SCREWDRIVER",
-    "mascot": "panic"
-  },
-  "2026-12-12-clean-dryer-vent": {
-    "photo": "thumbs/dryer.jpg",
-    "position": "50% 50%",
-    "zoom": 1.1,
-    "lines": [
-      {
-        "text": "CLOGGED",
-        "hi": true,
-        "size": 132
-      },
-      {
-        "text": "DRYER VENT?",
-        "size": 104
-      }
-    ],
-    "badge": "FIRE RISK: CLEAR THE LINT",
-    "mascot": "panic"
-  },
-  "2026-12-10-whiten-yellowed-white-clothes": {
-    "photo": "thumbs/whiten.jpg",
-    "position": "50% 50%",
-    "zoom": 1.1,
-    "lines": [
-      {
-        "text": "YELLOWED",
-        "hi": true,
-        "size": 124
-      },
-      {
-        "text": "WHITES?",
-        "size": 136
-      }
-    ],
-    "badge": "NO CHLORINE BLEACH",
-    "mascot": "nose"
-  },
-  "2026-12-05-remove-grease-kitchen-cabinets": {
-    "photo": "thumbs/cabinets.jpg",
-    "position": "50% 50%",
-    "zoom": 1.1,
-    "lines": [
-      {
-        "text": "STICKY",
-        "hi": true,
-        "size": 140
-      },
-      {
-        "text": "CABINETS?",
-        "size": 116
-      }
-    ],
-    "badge": "DON'T SCRUB",
-    "mascot": "panic"
-  },
-  "2026-12-14-get-rid-of-ants-naturally": {
-    "photo": "thumbs/ants.jpg",
-    "position": "50% 30%",
-    "zoom": 1.0,
-    "lines": [
-      {
-        "text": "ANTS",
-        "hi": true,
-        "size": 150
-      },
-      {
-        "text": "IN THE HOUSE?",
-        "size": 96
-      }
-    ],
-    "badge": "ERASE THEIR TRAIL",
-    "mascot": "panic"
-  },
-  "2026-12-15-clean-windows-without-streaks": {
-    "photo": "thumbs/windows.jpg",
-    "position": "50% 50%",
-    "zoom": 1.05,
-    "lines": [
-      {
-        "text": "STREAKY",
-        "hi": true,
-        "size": 140
-      },
-      {
-        "text": "WINDOWS?",
-        "size": 120
-      }
-    ],
-    "badge": "IT'S YOUR METHOD",
-    "mascot": "panic"
-  },
-  "2026-12-08-cook-pasta-properly": {
-    "photo": "thumbs/pasta.jpg",
-    "position": "50% 50%",
-    "zoom": 1.05,
-    "lines": [
-      {
-        "text": "NEVER",
-        "hi": true,
-        "size": 150
-      },
-      {
-        "text": "RINSE PASTA",
-        "size": 100
-      }
-    ],
-    "badge": "DO THIS INSTEAD",
-    "mascot": "panic"
-  },
-  "2026-12-11-clean-silver-jewelry-at-home": {
-    "photo": "thumbs/silver.jpg",
-    "position": "50% 50%",
-    "zoom": 1.05,
-    "lines": [
-      {
-        "text": "TARNISHED",
-        "hi": true,
-        "size": 118
-      },
-      {
-        "text": "SILVER?",
-        "size": 140
-      }
-    ],
-    "badge": "NO TOOTHPASTE",
-    "mascot": "panic"
-  },
-  "2026-11-21-clean-macbook-screen-keyboard": {
-    "photo": "thumbs/macbook.jpg",
-    "position": "40% 50%",
-    "zoom": 1.05,
-    "lines": [
-      {
-        "text": "NEVER",
-        "hi": true,
-        "size": 150
-      },
-      {
-        "text": "SPRAY IT",
-        "size": 124
-      }
-    ],
-    "badge": "CLEAN IT THIS WAY",
-    "mascot": "panic"
-  },
-  "2026-11-18-fix-a-zipper": {
-    "photo": "thumbs/zipper.jpg",
-    "position": "45% 50%",
-    "zoom": 1.3,
-    "lines": [
-      {
-        "text": "ZIPPER",
-        "hi": true,
-        "size": 150
-      },
-      {
-        "text": "SPLITS?",
-        "size": 140
-      }
-    ],
-    "badge": "JUST USE PLIERS",
-    "mascot": "panic"
-  },
-  "2026-12-13-kitchen-tricks-wish-you-knew": {
-    "photo": "thumbs/kitchen.jpg",
-    "position": "50% 60%",
-    "zoom": 1.15,
-    "lines": [
-      {
-        "text": "8 KITCHEN",
-        "hi": true,
-        "size": 124
-      },
-      {
-        "text": "TRICKS",
-        "size": 150
-      }
-    ],
-    "badge": "PEEL GARLIC IN SECONDS",
-    "mascot": "idea"
-  },
-  "2026-12-02-learn-to-cook-basics": {
-    "photo": "thumbs/basics.jpg",
-    "position": "30% 50%",
-    "zoom": 1.15,
-    "lines": [
-      {
-        "text": "LEARN",
-        "size": 150
-      },
-      {
-        "text": "TO COOK",
-        "hi": true,
-        "size": 140
-      }
-    ],
-    "badge": "8 KITCHEN BASICS",
-    "mascot": "idea"
-  },
-  "2026-11-26-clean-inside-windshield": {
-    "photo": "thumbs/windshield.jpg",
-    "position": "62% 78%",
-    "zoom": 1.5,
-    "lines": [
-      {
-        "text": "HAZY",
-        "hi": true,
-        "size": 150
-      },
-      {
-        "text": "WINDSHIELD?",
-        "size": 104
-      }
-    ],
-    "badge": "THE MISTAKE EVERYONE MAKES",
-    "mascot": "panic"
-  },
-  "2026-12-03-clean-airpods-case-ear-tips": {
-    "photo": "thumbs/airpods.jpg",
-    "position": "40% 45%",
-    "zoom": 1.5,
-    "lines": [
-      {
-        "text": "MUFFLED",
-        "hi": true,
-        "size": 130
-      },
-      {
-        "text": "AIRPODS?",
-        "size": 126
-      }
-    ],
-    "badge": "CLEAN THEM SAFELY",
-    "mascot": "idea"
+ "2026-11-04-unclog-a-toilet": {
+  "photo": "thumbs/toilet.jpg",
+  "flip": true,
+  "position": "75% 60%",
+  "lines": [
+   {
+    "text": "TOILET",
+    "size": 132
+   },
+   {
+    "text": "CLOGGED?",
+    "hi": true,
+    "size": 118
+   }
+  ],
+  "badge": "NO PLUMBER NEEDED",
+  "mascot": "panic",
+  "layout": "full",
+  "full": {
+   "lines": [
+    {
+     "text": "CLOGGED?"
+    },
+    {
+     "text": "NO PLUMBER",
+     "hi": true
+    }
+   ]
   }
+ },
+ "2026-11-23-cook-rice-on-the-stove": {
+  "photo": "thumbs/rice.jpg",
+  "position": "35% 50%",
+  "zoom": 1.25,
+  "lines": [
+   {
+    "text": "NO MORE",
+    "size": 118
+   },
+   {
+    "text": "MUSHY",
+    "hi": true,
+    "size": 150
+   },
+   {
+    "text": "RICE",
+    "size": 150
+   }
+  ],
+  "badge": "FLUFFY EVERY TIME",
+  "mascot": "chef",
+  "layout": "full",
+  "full": {
+   "lines": [
+    {
+     "text": "NO MORE"
+    },
+    {
+     "text": "MUSHY RICE",
+     "hi": true
+    }
+   ]
+  }
+ },
+ "2026-11-24-clean-washing-machine": {
+  "photo": "thumbs/washer.jpg",
+  "position": "80% 45%",
+  "zoom": 1.2,
+  "lines": [
+   {
+    "text": "STINKY",
+    "hi": true,
+    "size": 140
+   },
+   {
+    "text": "WASHER?",
+    "size": 112
+   }
+  ],
+  "badge": "VINEGAR + BAKING SODA",
+  "mascot": "nose"
+ },
+ "2026-11-22-cook-steak-in-a-pan": {
+  "photo": "thumbs/steak.jpg",
+  "position": "50% 50%",
+  "zoom": 1.08,
+  "lines": [
+   {
+    "text": "PERFECT",
+    "hi": true,
+    "size": 128
+   },
+   {
+    "text": "STEAK",
+    "size": 150
+   }
+  ],
+  "badge": "IN A PAN, NO GRILL",
+  "mascot": "chef",
+  "layout": "full",
+  "full": {
+   "lines": [
+    {
+     "text": "PERFECT"
+    },
+    {
+     "text": "STEAK",
+     "hi": true
+    }
+   ]
+  }
+ },
+ "2026-11-28-remove-toilet-ring-hard-water": {
+  "photo": "thumbs/rings.jpg",
+  "position": "50% 50%",
+  "zoom": 1.05,
+  "lines": [
+   {
+    "text": "TOILET",
+    "size": 136
+   },
+   {
+    "text": "RING?",
+    "hi": true,
+    "size": 150
+   }
+  ],
+  "badge": "DISSOLVE IT, DON'T SCRUB",
+  "mascot": "plumber",
+  "layout": "full",
+  "full": {
+   "lines": [
+    {
+     "text": "TOILET RING?"
+    },
+    {
+     "text": "DON'T SCRUB",
+     "hi": true
+    }
+   ]
+  }
+ },
+ "2026-11-29-clean-glass-stovetop": {
+  "photo": "thumbs/stovetop.jpg",
+  "position": "60% 55%",
+  "zoom": 1.15,
+  "lines": [
+   {
+    "text": "BURNT",
+    "size": 140
+   },
+   {
+    "text": "STOVETOP?",
+    "hi": true,
+    "size": 118
+   }
+  ],
+  "badge": "ZERO SCRATCHES",
+  "mascot": "panic"
+ },
+ "2026-12-07-cook-chicken-breast-juicy": {
+  "photo": "thumbs/chicken.jpg",
+  "position": "65% 60%",
+  "zoom": 1.2,
+  "lines": [
+   {
+    "text": "DRY",
+    "size": 150
+   },
+   {
+    "text": "CHICKEN?",
+    "hi": true,
+    "size": 124
+   }
+  ],
+  "badge": "JUICY EVERY TIME",
+  "mascot": "chef"
+ },
+ "2026-12-01-clean-between-oven-door-glass": {
+  "photo": "thumbs/oven.jpg",
+  "position": "50% 50%",
+  "zoom": 1.1,
+  "lines": [
+   {
+    "text": "GREASY",
+    "size": 140
+   },
+   {
+    "text": "OVEN GLASS?",
+    "hi": true,
+    "size": 104
+   }
+  ],
+  "badge": "JUST A SCREWDRIVER",
+  "mascot": "panic",
+  "layout": "full",
+  "full": {
+   "lines": [
+    {
+     "text": "GREASY"
+    },
+    {
+     "text": "OVEN GLASS?",
+     "hi": true
+    }
+   ]
+  }
+ },
+ "2026-12-12-clean-dryer-vent": {
+  "photo": "thumbs/dryer.jpg",
+  "position": "50% 50%",
+  "zoom": 1.1,
+  "lines": [
+   {
+    "text": "CLOGGED",
+    "hi": true,
+    "size": 132
+   },
+   {
+    "text": "DRYER VENT?",
+    "size": 104
+   }
+  ],
+  "badge": "FIRE RISK: CLEAR THE LINT",
+  "mascot": "panic"
+ },
+ "2026-12-10-whiten-yellowed-white-clothes": {
+  "photo": "thumbs/whiten.jpg",
+  "position": "50% 50%",
+  "zoom": 1.1,
+  "lines": [
+   {
+    "text": "YELLOWED",
+    "hi": true,
+    "size": 124
+   },
+   {
+    "text": "WHITES?",
+    "size": 136
+   }
+  ],
+  "badge": "NO CHLORINE BLEACH",
+  "mascot": "nose"
+ },
+ "2026-12-05-remove-grease-kitchen-cabinets": {
+  "photo": "thumbs/cabinets.jpg",
+  "position": "50% 50%",
+  "zoom": 1.1,
+  "lines": [
+   {
+    "text": "STICKY",
+    "hi": true,
+    "size": 140
+   },
+   {
+    "text": "CABINETS?",
+    "size": 116
+   }
+  ],
+  "badge": "DON'T SCRUB",
+  "mascot": "panic"
+ },
+ "2026-12-14-get-rid-of-ants-naturally": {
+  "photo": "thumbs/ants.jpg",
+  "position": "50% 30%",
+  "zoom": 1.0,
+  "lines": [
+   {
+    "text": "ANTS",
+    "hi": true,
+    "size": 150
+   },
+   {
+    "text": "IN THE HOUSE?",
+    "size": 96
+   }
+  ],
+  "badge": "ERASE THEIR TRAIL",
+  "mascot": "panic"
+ },
+ "2026-12-15-clean-windows-without-streaks": {
+  "photo": "thumbs/windows.jpg",
+  "position": "50% 50%",
+  "zoom": 1.05,
+  "lines": [
+   {
+    "text": "STREAKY",
+    "hi": true,
+    "size": 140
+   },
+   {
+    "text": "WINDOWS?",
+    "size": 120
+   }
+  ],
+  "badge": "IT'S YOUR METHOD",
+  "mascot": "panic"
+ },
+ "2026-12-08-cook-pasta-properly": {
+  "photo": "thumbs/pasta.jpg",
+  "position": "50% 50%",
+  "zoom": 1.05,
+  "lines": [
+   {
+    "text": "NEVER",
+    "hi": true,
+    "size": 150
+   },
+   {
+    "text": "RINSE PASTA",
+    "size": 100
+   }
+  ],
+  "badge": "DO THIS INSTEAD",
+  "mascot": "panic"
+ },
+ "2026-12-11-clean-silver-jewelry-at-home": {
+  "photo": "thumbs/silver.jpg",
+  "position": "50% 50%",
+  "zoom": 1.05,
+  "lines": [
+   {
+    "text": "TARNISHED",
+    "hi": true,
+    "size": 118
+   },
+   {
+    "text": "SILVER?",
+    "size": 140
+   }
+  ],
+  "badge": "NO TOOTHPASTE",
+  "mascot": "panic"
+ },
+ "2026-11-21-clean-macbook-screen-keyboard": {
+  "photo": "thumbs/macbook.jpg",
+  "position": "40% 50%",
+  "zoom": 1.05,
+  "lines": [
+   {
+    "text": "NEVER",
+    "hi": true,
+    "size": 150
+   },
+   {
+    "text": "SPRAY IT",
+    "size": 124
+   }
+  ],
+  "badge": "CLEAN IT THIS WAY",
+  "mascot": "panic"
+ },
+ "2026-11-18-fix-a-zipper": {
+  "photo": "thumbs/zipper.jpg",
+  "position": "45% 50%",
+  "zoom": 1.3,
+  "lines": [
+   {
+    "text": "ZIPPER",
+    "hi": true,
+    "size": 150
+   },
+   {
+    "text": "SPLITS?",
+    "size": 140
+   }
+  ],
+  "badge": "JUST USE PLIERS",
+  "mascot": "panic",
+  "layout": "full",
+  "full": {
+   "lines": [
+    {
+     "text": "ZIPPER"
+    },
+    {
+     "text": "SPLITS?",
+     "hi": true
+    }
+   ]
+  }
+ },
+ "2026-12-13-kitchen-tricks-wish-you-knew": {
+  "photo": "thumbs/kitchen.jpg",
+  "position": "50% 60%",
+  "zoom": 1.15,
+  "lines": [
+   {
+    "text": "8 KITCHEN",
+    "hi": true,
+    "size": 124
+   },
+   {
+    "text": "TRICKS",
+    "size": 150
+   }
+  ],
+  "badge": "PEEL GARLIC IN SECONDS",
+  "mascot": "idea"
+ },
+ "2026-12-02-learn-to-cook-basics": {
+  "photo": "thumbs/basics.jpg",
+  "position": "30% 50%",
+  "zoom": 1.15,
+  "lines": [
+   {
+    "text": "LEARN",
+    "size": 150
+   },
+   {
+    "text": "TO COOK",
+    "hi": true,
+    "size": 140
+   }
+  ],
+  "badge": "8 KITCHEN BASICS",
+  "mascot": "idea"
+ },
+ "2026-11-26-clean-inside-windshield": {
+  "photo": "thumbs/windshield.jpg",
+  "position": "62% 78%",
+  "zoom": 1.5,
+  "lines": [
+   {
+    "text": "HAZY",
+    "hi": true,
+    "size": 150
+   },
+   {
+    "text": "WINDSHIELD?",
+    "size": 104
+   }
+  ],
+  "badge": "THE MISTAKE EVERYONE MAKES",
+  "mascot": "panic",
+  "layout": "full",
+  "full": {
+   "lines": [
+    {
+     "text": "HAZY"
+    },
+    {
+     "text": "WINDSHIELD?",
+     "hi": true
+    }
+   ]
+  }
+ },
+ "2026-12-03-clean-airpods-case-ear-tips": {
+  "photo": "thumbs/airpods.jpg",
+  "position": "40% 45%",
+  "zoom": 1.5,
+  "lines": [
+   {
+    "text": "MUFFLED",
+    "hi": true,
+    "size": 130
+   },
+   {
+    "text": "AIRPODS?",
+    "size": 126
+   }
+  ],
+  "badge": "CLEAN THEM SAFELY",
+  "mascot": "idea",
+  "layout": "full",
+  "full": {
+   "lines": [
+    {
+     "text": "MUFFLED"
+    },
+    {
+     "text": "AIRPODS?",
+     "hi": true
+    }
+   ]
+  }
+ }
 }

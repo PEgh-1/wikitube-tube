@@ -83,3 +83,11 @@ Objectif : première étape avant 0 min 55 (elle arrivait à 1 min 36). `data/br
 - Texte choc des Shorts (`short.punch`) : pas de mot de plus de 9 lettres (« WINDSHIELD? » était coupé au bord) ; `short2.headline` : 22 caractères au plus.
 - Encarts : choisir le mot `on` dans la première moitié de la phrase, sinon la carte déborde de 2 à 3 s sur l'image suivante.
 - Contrôle : `qc.py` (planches « 60 premières secondes », une image par encart, Shorts) est à recréer depuis cette section si besoin : une image toutes les 2 s jusqu'à 60 s, puis `start + t + 1 à 2,5 s` pour chaque tick, fact, card, gag et diagram de `timeline-long.json`.
+
+## 11. Décisions du 06/12/2026 (diagnostic de chaîne)
+- Constat : taux de clic des longs à 1,6 % sur 28 jours (7 900 impressions), 87 % des spectateurs du fil Shorts passent au suivant. Doc « Diagnostic YouTube — WikiTube (06/12/2026) », id 1mxyQZRZ6zMrzEKMIxUdvR5Ss87cmtTfKeEvJlhgwfsc.
+- Miniatures : gabarit plein cadre (`"layout": "full"` + `"full": { lines, position, side }` dans `publish/thumbs.json`) pour toutes les nouvelles vidéos : photo du résultat sur toute l'image, 2 lignes, mascotte de 185 px en bas à gauche, rien en bas à droite. Ancien gabarit (panneau corail) gardé pour mémoire, plus utilisé.
+- Refaites le 06/12 : toilettes, anneau, vitre du four, fermeture éclair, pare-brise, AirPods (API, `publish/admin.json` → `thumbnails`). Steak et riz : test A/B YouTube ancien / nouveau (`publish/ab/`).
+- Cadence : 3 longs par semaine (lundi, mercredi, vendredi 17 h 30), 2 vidéos d'avance. Sujets : deux tiers de cuisine (« how to cook… »), un tiers de sujets à faible concurrence, ménage en dernier.
+- Shorts : 2 par jour, tous les deux en contre-intuition (« Stop… », « Don't… », « … isn't … »), 15 à 20 s. Le format « astuce de Wiki » est abandonné.
+- Relever le taux de clic à J+2 de chaque long ; sous 3 %, changer titre ou miniature.

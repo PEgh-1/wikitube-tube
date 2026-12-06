@@ -1,14 +1,13 @@
 {
-  "at": "2026-11-17T09:31:13.267Z",
+  "at": "2026-12-06T12:56:14.584Z",
   "playlists": [
     {
       "title": "Kitchen Basics & Cooking How-Tos",
       "id": "PLCdiLEcUVc2k",
-      "added": [
-        "9OuMPtvsZ_M"
-      ],
+      "added": [],
       "already": [
-        "NOhP95QolFY"
+        "NOhP95QolFY",
+        "9OuMPtvsZ_M"
       ]
     },
     {
@@ -22,11 +21,10 @@
     {
       "title": "Cleaning How-Tos",
       "id": "PLfKQeKEgp-dc",
-      "added": [
-        "tK0R8pIWO_o"
-      ],
+      "added": [],
       "already": [
-        "7pjOrMjN5Tw"
+        "7pjOrMjN5Tw",
+        "tK0R8pIWO_o"
       ]
     }
   ],
@@ -35,29 +33,29 @@
       "videoId": "hzF08Ben-PU",
       "changed": 0,
       "locales": [
-        "pt-BR",
-        "id",
-        "iw",
-        "pl",
-        "ko",
-        "pa",
-        "ar",
-        "ja",
-        "ml",
-        "fr",
-        "de",
-        "es-US",
-        "pt",
         "uk",
-        "ru",
-        "nl-NL",
-        "en",
         "it",
-        "hi",
-        "bn",
-        "te",
-        "es",
+        "ar",
         "fr-FR",
+        "pl",
+        "pt",
+        "de",
+        "ja",
+        "es-US",
+        "pt-BR",
+        "hi",
+        "nl-NL",
+        "te",
+        "ko",
+        "fr",
+        "ru",
+        "pa",
+        "ml",
+        "id",
+        "bn",
+        "iw",
+        "en",
+        "es",
         "ta"
       ]
     },
@@ -65,110 +63,157 @@
       "videoId": "NOhP95QolFY",
       "changed": 0,
       "locales": [
-        "bn",
-        "pt",
-        "pl",
-        "pt-BR",
-        "pa",
-        "de-DE",
         "nl-NL",
-        "de",
-        "es",
-        "uk",
-        "en",
-        "id",
-        "it",
-        "es-US",
-        "hi",
-        "fr-FR",
-        "ru",
-        "fr",
-        "iw",
+        "pl",
         "ja",
-        "ml",
-        "ar",
-        "te",
+        "it",
         "ko",
-        "ta"
+        "fr-FR",
+        "bn",
+        "ml",
+        "te",
+        "hi",
+        "id",
+        "de-DE",
+        "pa",
+        "ta",
+        "es",
+        "fr",
+        "pt",
+        "es-US",
+        "ar",
+        "de",
+        "iw",
+        "en",
+        "ru",
+        "pt-BR",
+        "uk"
       ]
     },
     {
       "videoId": "7pjOrMjN5Tw",
       "changed": 0,
       "locales": [
-        "fr",
-        "te",
-        "it",
-        "es",
-        "pt",
-        "nl-NL",
         "bn",
-        "de-DE",
+        "pt",
+        "it",
+        "fr-FR",
+        "es-US",
+        "fr",
+        "ml",
+        "ja",
+        "pa",
+        "iw",
+        "nl-NL",
+        "uk",
         "id",
         "ru",
-        "ja",
-        "iw",
-        "es-US",
-        "pt-BR",
-        "ko",
-        "ar",
+        "te",
         "pl",
-        "ml",
-        "ta",
-        "uk",
-        "hi",
-        "fr-FR",
         "en",
+        "pt-BR",
         "de",
-        "pa"
+        "ta",
+        "ar",
+        "de-DE",
+        "hi",
+        "ko",
+        "es"
       ]
     },
     {
       "videoId": "9OuMPtvsZ_M",
-      "changed": 8,
+      "changed": 0,
       "locales": [
         "de",
-        "en",
-        "es",
+        "pt-BR",
+        "pl",
         "id",
-        "fr",
-        "hi",
-        "pt",
+        "ar",
+        "ja",
+        "pa",
+        "es",
+        "ru",
+        "es-US",
+        "en",
+        "iw",
         "it",
-        "ja"
+        "de-DE",
+        "uk",
+        "ko",
+        "ml",
+        "ta",
+        "fr",
+        "bn",
+        "fr-FR",
+        "te",
+        "nl-NL",
+        "hi",
+        "pt"
       ]
     },
     {
       "videoId": "tK0R8pIWO_o",
-      "changed": 8,
+      "changed": 0,
       "locales": [
-        "pt",
-        "id",
-        "ja",
         "es",
+        "pl",
+        "pa",
+        "ja",
+        "ta",
         "it",
         "fr",
+        "id",
+        "bn",
         "hi",
+        "en",
+        "fr-FR",
+        "nl-NL",
+        "iw",
+        "ko",
+        "es-US",
+        "pt-BR",
         "de",
-        "en"
+        "ar",
+        "ml",
+        "pt",
+        "uk",
+        "te",
+        "de-DE",
+        "ru"
       ]
     }
   ],
   "thumbnails": [
     {
+      "videoId": "d4Q6CnwCnM8",
+      "file": "publish/thumbs/2026-11-18-fix-a-zipper.jpg",
+      "bytes": 196887
+    },
+    {
+      "videoId": "tK0R8pIWO_o",
+      "file": "publish/thumbs/2026-11-28-remove-toilet-ring-hard-water.jpg",
+      "bytes": 134082
+    },
+    {
       "videoId": "hzF08Ben-PU",
       "file": "publish/thumbs/2026-11-04-unclog-a-toilet.jpg",
-      "bytes": 193122
+      "bytes": 182571
     },
     {
-      "videoId": "NOhP95QolFY",
-      "file": "publish/thumbs/2026-11-23-cook-rice-on-the-stove.jpg",
-      "bytes": 198537
+      "videoId": "DENwW7sEoSk",
+      "file": "publish/thumbs/2026-12-01-clean-between-oven-door-glass.jpg",
+      "bytes": 189028
     },
     {
-      "videoId": "7pjOrMjN5Tw",
-      "file": "publish/thumbs/2026-11-24-clean-washing-machine.jpg",
-      "bytes": 222874
+      "videoId": "poqeeG4bb-Q",
+      "file": "publish/thumbs/2026-11-26-clean-inside-windshield.jpg",
+      "bytes": 210328
+    },
+    {
+      "videoId": "kWqeLdD3KZI",
+      "file": "publish/thumbs/2026-12-03-clean-airpods-case-ear-tips.jpg",
+      "bytes": 210495
     }
   ],
   "errors": []

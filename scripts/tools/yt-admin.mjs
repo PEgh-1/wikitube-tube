@@ -24,7 +24,7 @@ async function api(method, url, json, attempt = 1) {
   const t = await res.text();
   return t ? JSON.parse(t) : {};
 }
-const result = { at: new Date().toISOString(), playlists: [], localizations: [], thumbnails: [], errors: [] };
+const result = { at: new Date().toISOString(), playlists: [], localizations: [], thumbnails: [], reschedule: [], errors: [] };
 try {
   // Playlists
   const mine = (await api("GET", `${YT}/playlists?part=snippet&mine=true&maxResults=50`)).items ?? [];
@@ -67,6 +67,17 @@ try {
     if (!res.ok) throw new Error(`thumbnails.set ${videoId} → ${res.status} : ${(await res.text()).slice(0, 300)}`);
     result.thumbnails.push({ videoId, file, bytes: buf.length });
     log.info(`✔ miniature ${videoId}`);
+  }
+  // Changement de date d'une vidéo programmée (encore privée) : { "<videoId>": "2026-12-09T16:30:00Z" }
+  for (const [videoId, publishAt] of Object.entries(cfg.reschedule ?? {})) {
+    const v = (await api("GET", `${YT}/videos?part=status&id=${videoId}`)).items?.[0];
+    if (!v) { result.errors.push(`vidéo introuvable : ${videoId}`); continue; }
+    if (v.status.privacyStatus !== "private") { result.errors.push(`${videoId} n'est plus privée (${v.status.privacyStatus}) : date inchangée`); continue; }
+    const before = v.status.publishAt ?? null;
+    if (before && new Date(before).getTime() === new Date(publishAt).getTime()) { result.reschedule.push({ videoId, before, after: before, changed: false }); continue; }
+    const out = await api("PUT", `${YT}/videos?part=status`, { id: videoId, status: { ...v.status, privacyStatus: "private", publishAt } });
+    result.reschedule.push({ videoId, before, after: out.status?.publishAt ?? null, changed: true });
+    log.info(`✔ ${videoId} reprogrammée : ${publishAt}`);
   }
 } catch (e) {
   result.errors.push(String(e.message));

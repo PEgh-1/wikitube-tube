@@ -77,12 +77,10 @@
   }
  },
  "rev": 5,
- "thumbnails": {
-  "d4Q6CnwCnM8": "publish/thumbs/2026-11-18-fix-a-zipper.jpg",
-  "tK0R8pIWO_o": "publish/thumbs/2026-11-28-remove-toilet-ring-hard-water.jpg",
-  "hzF08Ben-PU": "publish/thumbs/2026-11-04-unclog-a-toilet.jpg",
-  "DENwW7sEoSk": "publish/thumbs/2026-12-01-clean-between-oven-door-glass.jpg",
-  "poqeeG4bb-Q": "publish/thumbs/2026-11-26-clean-inside-windshield.jpg",
-  "kWqeLdD3KZI": "publish/thumbs/2026-12-03-clean-airpods-case-ear-tips.jpg"
+ "thumbnails": {},
+ "reschedule": {
+  "kWqeLdD3KZI": "2026-12-09T16:30:00Z",
+  "8AiWgwrxWuA": "2026-12-09T17:00:00Z",
+  "ShCGfinuoVo": "2026-12-09T11:30:00Z"
  }
 }

@@ -31,11 +31,11 @@ P = {
  2: [
   K + "hands patting a raw salmon fillet dry with a folded white paper towel on a wooden cutting board, the second fillet waiting beside it.",
   K + "close-up of a hand pressing a white paper towel firmly onto the silver skin of a raw salmon fillet turned skin side up on a cutting board.",
-  "Macro close-up of the silver skin of a raw salmon fillet covered in small glistening water droplets.",
+  K + "extreme close-up of one small rectangular portion-size raw salmon fillet, about the size of a hand, turned skin side up on a cutting board, its silver skin covered in small glistening water droplets.",
   K + "a raw salmon fillet lying skin side down in a stainless steel skillet surrounded by a cloud of white steam and small pools of bubbling water, the skin pale and limp at the edge, close-up.",
   K + "a hand holding up a damp, crumpled white paper towel while the other hand tears a fresh sheet from a plain white roll, two raw salmon fillets on the cutting board below.",
-  K + "close-up of a fingertip touching the dry, matte silver skin of a raw salmon fillet turned skin side up on a cutting board.",
-  K + "close-up of the back edge of a kitchen knife being dragged flat across the silver skin of a raw salmon fillet, a thin line of moisture collecting in front of the blade.",
+  K + "close-up of a fingertip touching the dry, matte silver skin of one small rectangular portion-size raw salmon fillet, about the size of a hand, turned skin side up on a cutting board.",
+  K + "close-up of the back edge of a kitchen knife being dragged flat across the silver skin of one small rectangular portion-size raw salmon fillet, about the size of a hand,, a thin line of moisture collecting in front of the blade.",
   K + "two dry raw salmon fillets, skin side up, on a cutting board beside the gas range, an empty stainless steel skillet on the burner and a small bowl of salt beside the board.",
  ],
  3: [

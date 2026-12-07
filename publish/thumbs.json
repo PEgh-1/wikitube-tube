@@ -476,5 +476,67 @@
     }
    ]
   }
+ },
+ "2026-12-16-cook-salmon-in-a-pan": {
+  "photo": "thumbs/salmon.jpg",
+  "position": "50% 50%",
+  "zoom": 1.05,
+  "lines": [
+   {
+    "text": "CRISPY",
+    "hi": true,
+    "size": 150
+   },
+   {
+    "text": "SALMON",
+    "size": 150
+   }
+  ],
+  "badge": "THE 10-SECOND TRICK",
+  "mascot": "chef",
+  "layout": "full",
+  "full": {
+   "lines": [
+    {
+     "text": "CRISPY SKIN"
+    },
+    {
+     "text": "SALMON",
+     "hi": true
+    }
+   ],
+   "side": "left"
+  }
+ },
+ "2026-12-17-boil-eggs-easy-to-peel": {
+  "photo": "thumbs/eggs.jpg",
+  "position": "50% 50%",
+  "zoom": 1.05,
+  "lines": [
+   {
+    "text": "EASY",
+    "hi": true,
+    "size": 150
+   },
+   {
+    "text": "PEEL EGGS",
+    "size": 130
+   }
+  ],
+  "badge": "NO GREEN RING",
+  "mascot": "thumbs",
+  "layout": "full",
+  "full": {
+   "lines": [
+    {
+     "text": "PEELS"
+    },
+    {
+     "text": "CLEAN",
+     "hi": true
+    }
+   ],
+   "side": "left"
+  }
  }
 }

@@ -613,7 +613,7 @@
           "on": "vary",
           "name": "egg-pot",
           "mode": "timer",
-          "title": "The timer decides the yolk",
+          "title": "Minutes change the yolk",
           "dur": 4.8
         }
       ]

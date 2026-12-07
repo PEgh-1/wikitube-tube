@@ -227,8 +227,8 @@ export const EggPot: React.FC<{ mode: string; local: number; width?: number }> =
   const sy = ey - away * 190;
   return svg(
     <>
-      {label(400, 64, "Boil the water first", 46, C.ink, "middle")}
-      {label(400, 120, "Then lower the eggs in gently", 38, C.teal, "middle")}
+      {label(300, 64, "Boil the water first", 46, C.ink, "middle")}
+      {label(300, 120, "Then lower the eggs in gently", 38, C.teal, "middle")}
       {/* eau */}
       <rect x={L + 5} y={WATER} width={R - L - 10} height={BOT - WATER - 5} fill={WATER_C} />
       <path d={`M${L + 5} ${WATER} q28 ${-8 + Math.sin(local / 5) * 5} 56 0 t56 0 t56 0 t56 0 t56 0 t50 0`} stroke={C.teal} strokeWidth={6} fill="none" strokeLinecap="round" />

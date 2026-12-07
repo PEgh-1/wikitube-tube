@@ -91,3 +91,14 @@ Objectif : première étape avant 0 min 55 (elle arrivait à 1 min 36). `data/br
 - Cadence : 3 longs par semaine (lundi, mercredi, vendredi 17 h 30), 2 vidéos d'avance. Sujets : deux tiers de cuisine (« how to cook… »), un tiers de sujets à faible concurrence, ménage en dernier.
 - Shorts : 2 par jour, tous les deux en contre-intuition (« Stop… », « Don't… », « … isn't … »), 15 à 20 s. Le format « astuce de Wiki » est abandonné.
 - Relever le taux de clic à J+2 de chaque long ; sous 3 %, changer titre ou miniature.
+
+## 12. Passage du 07/12/2026
+- Cadence appliquée : celle du §11 (3 longs par semaine, lundi, mercredi, vendredi 17 h 30, 2 vidéos d'avance), pas celle de l'en-tête. Programmés : œufs durs (`2026-12-17-boil-eggs-easy-to-peel`) le vendredi 11/12, saumon à la poêle (`2026-12-16-cook-salmon-in-a-pan`) le lundi 14/12. Prochain jour libre : mercredi 16/12.
+- `data/queue` ne contient plus de sujet cuisine : les deux épisodes ont été écrits ce jour (un agent par épisode : script, plan, annotations, schéma `SalmonPan` / `EggPot`). Restent en file : poêle en fonte (à allonger), sujets tech, jardin, nœuds.
+- Quota Gemini du 07/12 : environ 63 images par fenêtre de 5 h (« Limite atteinte. Réinitialisation : HH:MM »), bien moins que les 220 à 275 de novembre. Un épisode demande 80 images : lancer UN lot à la fois, dans l'ordre de priorité (deux lots en parallèle = deux épisodes incomplets). Deux épisodes = trois fenêtres (9 h, 13 h 14, 18 h 14).
+- Boucle Gemini : bouton « Télécharger l'image en taille réelle » (`button[aria-label*="taille réelle"]`), état dans `ctx.__wkst.loops.<nom>` ; suivre l'avancement avec `device_bash` (`ls` du dossier) plutôt qu'avec Playwright, dont chaque réponse liste tous les téléchargements.
+- Contrôle : `python3 scripts/tools/qc.py <out de l'épisode> <build de l'épisode> <sortie>` écrit les planches (60 premières secondes, une image par encart / schéma / étiquette NEXT, Shorts). L'aperçu `preview` est écrasé à chaque fois : garder le clone local du premier rendu si on relance `only=long` (les Shorts et les SRT viennent du premier rendu, `only=long` ne produit ni `qc.json` ni Shorts).
+- Schémas : ne pas placer de légende sur le trajet d'un objet animé (la cuillère croisait « Then lower the eggs in gently ») ; le titre des notes ne doit pas répéter la légende du dessin.
+- Images : Gemini dessine volontiers un filet entier ou change de poêle ; écrire « one small rectangular portion-size fillet, about the size of a hand » et « shiny stainless steel skillet » dans chaque prompt de gros plan.
+- Scripts : la fin dit « we publish new how-tos every week » et « See you in the next one » (plus « every single day » ni « See you tomorrow »).
+- Non fait : les 8 Shorts autonomes « Stop… / Don't… » par semaine (pas de format dans le dépôt), la « vidéo associée » des Shorts dans Studio, le relevé du taux de clic à J+2.

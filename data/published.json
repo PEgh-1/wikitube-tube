@@ -1,453 +1,493 @@
 [
- {
-  "episodeId": "2026-11-04-unclog-a-toilet",
-  "title": "How to Unclog a Toilet Fast (With or Without a Plunger)",
-  "long": {
-   "videoId": "hzF08Ben-PU",
-   "publishAt": "2026-11-17T16:30:00.000Z",
-   "url": "https://youtu.be/hzF08Ben-PU"
+  {
+    "episodeId": "2026-11-04-unclog-a-toilet",
+    "title": "How to Unclog a Toilet Fast (With or Without a Plunger)",
+    "long": {
+      "videoId": "hzF08Ben-PU",
+      "publishAt": "2026-11-17T16:30:00.000Z",
+      "url": "https://youtu.be/hzF08Ben-PU"
+    },
+    "uploadedAt": "2026-11-17T10:07:49.112Z",
+    "replacedShort": {
+      "videoId": "dez54fZNTrY",
+      "publishAt": "2026-11-17T17:00:00.000Z",
+      "url": "https://youtube.com/shorts/dez54fZNTrY",
+      "deleted": true
+    },
+    "short": {
+      "videoId": "7OnFztUXQEc",
+      "publishAt": "2026-11-17T17:00:00.000Z",
+      "url": "https://youtube.com/shorts/7OnFztUXQEc"
+    }
   },
-  "uploadedAt": "2026-11-17T10:07:49.112Z",
-  "replacedShort": {
-   "videoId": "dez54fZNTrY",
-   "publishAt": "2026-11-17T17:00:00.000Z",
-   "url": "https://youtube.com/shorts/dez54fZNTrY",
-   "deleted": true
+  {
+    "episodeId": "2026-11-23-cook-rice-on-the-stove",
+    "title": "How to Cook Perfect Rice on the Stove Every Time (Fluffy, Never Mushy)",
+    "long": {
+      "videoId": "NOhP95QolFY",
+      "publishAt": "2026-11-18T16:30:00.000Z",
+      "url": "https://youtu.be/NOhP95QolFY"
+    },
+    "uploadedAt": "2026-11-17T10:07:52.658Z",
+    "replacedShort": {
+      "videoId": "AqYdlFo1EQw",
+      "publishAt": "2026-11-18T17:00:00.000Z",
+      "url": "https://youtube.com/shorts/AqYdlFo1EQw",
+      "deleted": true
+    },
+    "short": {
+      "videoId": "7reLz5eko0Y",
+      "publishAt": "2026-11-18T17:00:00.000Z",
+      "url": "https://youtube.com/shorts/7reLz5eko0Y"
+    },
+    "short2": {
+      "videoId": "FGh_oIoyPbc",
+      "publishAt": "2026-11-18T11:30:00.000Z",
+      "url": "https://youtube.com/shorts/FGh_oIoyPbc"
+    }
   },
-  "short": {
-   "videoId": "7OnFztUXQEc",
-   "publishAt": "2026-11-17T17:00:00.000Z",
-   "url": "https://youtube.com/shorts/7OnFztUXQEc"
+  {
+    "episodeId": "2026-11-24-clean-washing-machine",
+    "title": "How to Deep Clean a Washing Machine and Get Rid of the Smell for Good",
+    "long": {
+      "videoId": "7pjOrMjN5Tw",
+      "publishAt": "2026-11-19T16:30:00.000Z",
+      "url": "https://youtu.be/7pjOrMjN5Tw"
+    },
+    "uploadedAt": "2026-11-17T10:07:56.105Z",
+    "replacedShort": {
+      "videoId": "wV1ZnNIer98",
+      "publishAt": "2026-11-19T17:00:00.000Z",
+      "url": "https://youtube.com/shorts/wV1ZnNIer98",
+      "deleted": true
+    },
+    "short": {
+      "videoId": "0yE-5jLij8Q",
+      "publishAt": "2026-11-19T17:00:00.000Z",
+      "url": "https://youtube.com/shorts/0yE-5jLij8Q"
+    }
+  },
+  {
+    "episodeId": "2026-11-22-cook-steak-in-a-pan",
+    "title": "How to Cook the Perfect Steak in a Pan Every Time (Juicy, With a Deep Brown Crust)",
+    "long": {
+      "videoId": "9OuMPtvsZ_M",
+      "publishAt": "2026-11-20T16:30:00.000Z",
+      "url": "https://youtu.be/9OuMPtvsZ_M"
+    },
+    "uploadedAt": "2026-11-20T08:57:42.197Z",
+    "replacedShort": {
+      "videoId": "YHAj_uGHLmw",
+      "publishAt": "2026-11-20T17:00:00.000Z",
+      "url": "https://youtube.com/shorts/YHAj_uGHLmw",
+      "deleted": true
+    },
+    "short": {
+      "videoId": "tq77ZqmKNzo",
+      "publishAt": "2026-11-20T17:00:00.000Z",
+      "url": "https://youtube.com/shorts/tq77ZqmKNzo"
+    }
+  },
+  {
+    "episodeId": "2026-11-28-remove-toilet-ring-hard-water",
+    "title": "How to Remove a Toilet Bowl Ring for Good (Hard Water Stains, No Harsh Scrubbing)",
+    "long": {
+      "videoId": "tK0R8pIWO_o",
+      "publishAt": "2026-11-21T16:30:00.000Z",
+      "url": "https://youtu.be/tK0R8pIWO_o"
+    },
+    "uploadedAt": "2026-11-20T08:57:46.553Z",
+    "replacedShort": {
+      "videoId": "xUZ8dWAIPhw",
+      "publishAt": "2026-11-21T17:00:00.000Z",
+      "url": "https://youtube.com/shorts/xUZ8dWAIPhw",
+      "deleted": true
+    },
+    "short": {
+      "videoId": "Umb07PiaQGA",
+      "publishAt": "2026-11-21T17:00:00.000Z",
+      "url": "https://youtube.com/shorts/Umb07PiaQGA"
+    }
+  },
+  {
+    "episodeId": "2026-11-29-clean-glass-stovetop",
+    "title": "How to Clean a Glass Stovetop Without Scratching It (Even Burnt-On Stains)",
+    "long": {
+      "videoId": "sAvgg2Eysb8",
+      "publishAt": "2026-11-22T16:30:00.000Z",
+      "url": "https://youtu.be/sAvgg2Eysb8"
+    },
+    "short": {
+      "videoId": "_URlYgJvnzw",
+      "publishAt": "2026-11-22T17:00:00.000Z",
+      "url": "https://youtube.com/shorts/_URlYgJvnzw"
+    },
+    "uploadedAt": "2026-11-21T21:35:24.799Z",
+    "short2": {
+      "videoId": "oTpYWTD27Jc",
+      "publishAt": "2026-11-22T11:30:00.000Z",
+      "url": "https://youtube.com/shorts/oTpYWTD27Jc"
+    }
+  },
+  {
+    "episodeId": "2026-12-07-cook-chicken-breast-juicy",
+    "title": "How to Cook Chicken Breast in a Pan Without Drying It Out (Juicy Every Time)",
+    "uploadedAt": "2026-11-22T16:52:26.157Z",
+    "replaced": {
+      "long": {
+        "videoId": "tVrneiHFliU",
+        "publishAt": "2026-11-23T16:30:00.000Z",
+        "url": "https://youtu.be/tVrneiHFliU",
+        "deleted": true
+      },
+      "short": {
+        "videoId": "p_SDJmwiu6s",
+        "publishAt": "2026-11-23T17:00:00.000Z",
+        "url": "https://youtube.com/shorts/p_SDJmwiu6s",
+        "deleted": true
+      },
+      "short2": {
+        "videoId": "gYkhLhVKYlI",
+        "publishAt": "2026-11-23T11:30:00.000Z",
+        "url": "https://youtube.com/shorts/gYkhLhVKYlI",
+        "deleted": true
+      },
+      "deleted": true
+    },
+    "long": {
+      "videoId": "24zxsUJklVc",
+      "publishAt": "2026-11-23T16:30:00.000Z",
+      "url": "https://youtu.be/24zxsUJklVc"
+    },
+    "short": {
+      "videoId": "hlWyUxOaPY0",
+      "publishAt": "2026-11-23T17:00:00.000Z",
+      "url": "https://youtube.com/shorts/hlWyUxOaPY0"
+    },
+    "short2": {
+      "videoId": "A95jqQMjqv4",
+      "publishAt": "2026-11-23T11:30:00.000Z",
+      "url": "https://youtube.com/shorts/A95jqQMjqv4"
+    }
+  },
+  {
+    "episodeId": "2026-12-01-clean-between-oven-door-glass",
+    "title": "How to Clean Between the Glass on Your Oven Door (With Just a Screwdriver)",
+    "long": {
+      "videoId": "DENwW7sEoSk",
+      "publishAt": "2026-11-25T16:30:00.000Z",
+      "url": "https://youtu.be/DENwW7sEoSk"
+    },
+    "short": {
+      "videoId": "F9LtVgzOzwY",
+      "publishAt": "2026-11-25T17:00:00.000Z",
+      "url": "https://youtube.com/shorts/F9LtVgzOzwY"
+    },
+    "uploadedAt": "2026-11-25T09:45:20.065Z",
+    "short2": {
+      "videoId": "GQL9y0bELWY",
+      "publishAt": "2026-11-25T11:30:00.000Z",
+      "url": "https://youtube.com/shorts/GQL9y0bELWY"
+    }
+  },
+  {
+    "episodeId": "2026-12-12-clean-dryer-vent",
+    "title": "How to Clean Your Dryer Vent (You Won't Believe How Much Lint Comes Out)",
+    "long": {
+      "videoId": "s6quXIRNj28",
+      "publishAt": "2026-11-26T16:30:00.000Z",
+      "url": "https://youtu.be/s6quXIRNj28"
+    },
+    "short": {
+      "videoId": "-HHCSGV2T7Q",
+      "publishAt": "2026-11-26T17:00:00.000Z",
+      "url": "https://youtube.com/shorts/-HHCSGV2T7Q"
+    },
+    "uploadedAt": "2026-11-25T10:32:31.192Z",
+    "short2": {
+      "videoId": "KMosdQH6d7Y",
+      "publishAt": "2026-11-26T11:30:00.000Z",
+      "url": "https://youtube.com/shorts/KMosdQH6d7Y"
+    }
+  },
+  {
+    "episodeId": "2026-12-10-whiten-yellowed-white-clothes",
+    "title": "How to Whiten Yellowed White Clothes (Don't Throw That Shirt Away)",
+    "long": {
+      "videoId": "6fQNPGhFs6A",
+      "publishAt": "2026-11-27T16:30:00.000Z",
+      "url": "https://youtu.be/6fQNPGhFs6A"
+    },
+    "short": {
+      "videoId": "KWx7nRSDWj0",
+      "publishAt": "2026-11-27T17:00:00.000Z",
+      "url": "https://youtube.com/shorts/KWx7nRSDWj0"
+    },
+    "uploadedAt": "2026-11-25T11:02:32.459Z",
+    "short2": {
+      "videoId": "PQ7-RsoANBM",
+      "publishAt": "2026-11-27T11:30:00.000Z",
+      "url": "https://youtube.com/shorts/PQ7-RsoANBM"
+    }
+  },
+  {
+    "episodeId": "2026-12-05-remove-grease-kitchen-cabinets",
+    "title": "How to Clean Greasy Kitchen Cabinets the Easy Way (Don't Scrub, Do This Instead)",
+    "long": {
+      "videoId": "PmfSauyCfBo",
+      "publishAt": "2026-11-28T16:30:00.000Z",
+      "url": "https://youtu.be/PmfSauyCfBo"
+    },
+    "short": {
+      "videoId": "G6qaMZtG3Gk",
+      "publishAt": "2026-11-28T17:00:00.000Z",
+      "url": "https://youtube.com/shorts/G6qaMZtG3Gk"
+    },
+    "uploadedAt": "2026-11-25T11:43:21.066Z",
+    "short2": {
+      "videoId": "50F8zK5alv8",
+      "publishAt": "2026-11-28T11:30:00.000Z",
+      "url": "https://youtube.com/shorts/50F8zK5alv8"
+    }
+  },
+  {
+    "episodeId": "2026-12-14-get-rid-of-ants-naturally",
+    "title": "How to Get Rid of Ants in Your House (Without Spraying Chemicals Near Food)",
+    "long": {
+      "videoId": "lS4RfaCKq_I",
+      "publishAt": "2026-11-29T16:30:00.000Z",
+      "url": "https://youtu.be/lS4RfaCKq_I"
+    },
+    "short": {
+      "videoId": "oz-etBTWjGk",
+      "publishAt": "2026-11-29T17:00:00.000Z",
+      "url": "https://youtube.com/shorts/oz-etBTWjGk"
+    },
+    "uploadedAt": "2026-11-25T11:57:57.187Z",
+    "short2": {
+      "videoId": "sLTi21FIIg4",
+      "publishAt": "2026-11-29T11:30:00.000Z",
+      "url": "https://youtube.com/shorts/sLTi21FIIg4"
+    }
+  },
+  {
+    "episodeId": "2026-12-15-clean-windows-without-streaks",
+    "title": "How to Clean Windows Without Streaks (It's Your Method, Not the Cleaner)",
+    "long": {
+      "videoId": "6wX2v_NJL-Y",
+      "publishAt": "2026-11-30T16:30:00.000Z",
+      "url": "https://youtu.be/6wX2v_NJL-Y"
+    },
+    "short": {
+      "videoId": "J3V8MfO_Vi8",
+      "publishAt": "2026-11-30T17:00:00.000Z",
+      "url": "https://youtube.com/shorts/J3V8MfO_Vi8"
+    },
+    "uploadedAt": "2026-11-26T10:12:06.846Z",
+    "short2": {
+      "videoId": "dReUInoZYks",
+      "publishAt": "2026-11-30T11:30:00.000Z",
+      "url": "https://youtube.com/shorts/dReUInoZYks"
+    }
+  },
+  {
+    "episodeId": "2026-12-08-cook-pasta-properly",
+    "title": "How to Cook Pasta Properly (Never Rinse It, Do This Instead)",
+    "long": {
+      "videoId": "jebWeSOP28A",
+      "publishAt": "2026-12-01T16:30:00.000Z",
+      "url": "https://youtu.be/jebWeSOP28A"
+    },
+    "short": {
+      "videoId": "_I8Tf2X3zeQ",
+      "publishAt": "2026-12-01T17:00:00.000Z",
+      "url": "https://youtube.com/shorts/_I8Tf2X3zeQ"
+    },
+    "uploadedAt": "2026-11-26T10:25:05.708Z",
+    "short2": {
+      "videoId": "XrvEwN2TgmA",
+      "publishAt": "2026-12-01T11:30:00.000Z",
+      "url": "https://youtube.com/shorts/XrvEwN2TgmA"
+    }
+  },
+  {
+    "episodeId": "2026-12-11-clean-silver-jewelry-at-home",
+    "title": "How to Clean Silver Jewelry at Home (Don't Use Toothpaste)",
+    "long": {
+      "videoId": "_sx4LYFnLR0",
+      "publishAt": "2026-12-02T16:30:00.000Z",
+      "url": "https://youtu.be/_sx4LYFnLR0"
+    },
+    "short": {
+      "videoId": "2-Ek7t8RwvM",
+      "publishAt": "2026-12-02T17:00:00.000Z",
+      "url": "https://youtube.com/shorts/2-Ek7t8RwvM"
+    },
+    "uploadedAt": "2026-11-26T10:44:24.968Z",
+    "short2": {
+      "videoId": "NgUJdXKhn-w",
+      "publishAt": "2026-12-02T11:30:00.000Z",
+      "url": "https://youtube.com/shorts/NgUJdXKhn-w"
+    }
+  },
+  {
+    "episodeId": "2026-11-21-clean-macbook-screen-keyboard",
+    "title": "How to Clean a MacBook Screen and Keyboard (Never Spray It, Do This)",
+    "long": {
+      "videoId": "c5ooNQ1dVZE",
+      "publishAt": "2026-12-03T16:30:00.000Z",
+      "url": "https://youtu.be/c5ooNQ1dVZE"
+    },
+    "short": {
+      "videoId": "WNBc89CO5Gg",
+      "publishAt": "2026-12-03T17:00:00.000Z",
+      "url": "https://youtube.com/shorts/WNBc89CO5Gg"
+    },
+    "uploadedAt": "2026-11-27T09:47:07.855Z",
+    "short2": {
+      "videoId": "LuTU0zdIrTk",
+      "publishAt": "2026-12-03T11:30:00.000Z",
+      "url": "https://youtube.com/shorts/LuTU0zdIrTk"
+    }
+  },
+  {
+    "episodeId": "2026-11-18-fix-a-zipper",
+    "title": "How to Fix a Zipper That Splits (All You Need Is a Pair of Pliers)",
+    "long": {
+      "videoId": "d4Q6CnwCnM8",
+      "publishAt": "2026-12-04T16:30:00.000Z",
+      "url": "https://youtu.be/d4Q6CnwCnM8"
+    },
+    "short": {
+      "videoId": "59LuDy0PjN0",
+      "publishAt": "2026-12-04T17:00:00.000Z",
+      "url": "https://youtube.com/shorts/59LuDy0PjN0"
+    },
+    "uploadedAt": "2026-11-27T14:05:18.861Z",
+    "short2": {
+      "videoId": "Ff-vz94n_U8",
+      "publishAt": "2026-12-04T11:30:00.000Z",
+      "url": "https://youtube.com/shorts/Ff-vz94n_U8"
+    }
+  },
+  {
+    "episodeId": "2026-12-13-kitchen-tricks-wish-you-knew",
+    "title": "8 Kitchen Tricks You'll Wish You Knew Earlier (Peel Garlic in Seconds)",
+    "long": {
+      "videoId": "jYT75oOJovE",
+      "publishAt": "2026-12-05T16:30:00.000Z",
+      "url": "https://youtu.be/jYT75oOJovE"
+    },
+    "short": {
+      "videoId": "332A0ESe0Lw",
+      "publishAt": "2026-12-05T17:00:00.000Z",
+      "url": "https://youtube.com/shorts/332A0ESe0Lw"
+    },
+    "uploadedAt": "2026-11-27T14:39:37.947Z",
+    "short2": {
+      "videoId": "R5zMyqyuk3M",
+      "publishAt": "2026-12-05T11:30:00.000Z",
+      "url": "https://youtube.com/shorts/R5zMyqyuk3M"
+    }
+  },
+  {
+    "episodeId": "2026-12-02-learn-to-cook-basics",
+    "title": "Learn to Cook: 8 Kitchen Basics Every Beginner Should Know",
+    "long": {
+      "videoId": "wZkt-DcHkvU",
+      "publishAt": "2026-12-06T16:30:00.000Z",
+      "url": "https://youtu.be/wZkt-DcHkvU"
+    },
+    "short": {
+      "videoId": "SX6PEztF4ew",
+      "publishAt": "2026-12-06T17:00:00.000Z",
+      "url": "https://youtube.com/shorts/SX6PEztF4ew"
+    },
+    "uploadedAt": "2026-12-03T10:00:17.544Z",
+    "short2": {
+      "videoId": "kiu7eLLtRss",
+      "publishAt": "2026-12-06T11:30:00.000Z",
+      "url": "https://youtube.com/shorts/kiu7eLLtRss"
+    }
+  },
+  {
+    "episodeId": "2026-11-26-clean-inside-windshield",
+    "title": "How to Clean the Inside of Your Windshield (The Mistake Everyone Makes)",
+    "long": {
+      "videoId": "poqeeG4bb-Q",
+      "publishAt": "2026-12-07T16:30:00.000Z",
+      "url": "https://youtu.be/poqeeG4bb-Q"
+    },
+    "short": {
+      "videoId": "4nDBRZF0d58",
+      "publishAt": "2026-12-07T17:00:00.000Z",
+      "url": "https://youtube.com/shorts/4nDBRZF0d58"
+    },
+    "uploadedAt": "2026-12-03T10:58:11.847Z",
+    "short2": {
+      "videoId": "pzUZMXmVzh4",
+      "publishAt": "2026-12-07T11:30:00.000Z",
+      "url": "https://youtube.com/shorts/pzUZMXmVzh4"
+    }
+  },
+  {
+    "episodeId": "2026-12-03-clean-airpods-case-ear-tips",
+    "title": "How to Clean AirPods (Fix Muffled Sound Without Damaging Them)",
+    "long": {
+      "videoId": "kWqeLdD3KZI",
+      "publishAt": "2026-12-09T16:30:00.000Z",
+      "url": "https://youtu.be/kWqeLdD3KZI"
+    },
+    "short": {
+      "videoId": "8AiWgwrxWuA",
+      "publishAt": "2026-12-09T17:00:00.000Z",
+      "url": "https://youtube.com/shorts/8AiWgwrxWuA"
+    },
+    "uploadedAt": "2026-12-03T11:22:03.576Z",
+    "short2": {
+      "videoId": "ShCGfinuoVo",
+      "publishAt": "2026-12-09T11:30:00.000Z",
+      "url": "https://youtube.com/shorts/ShCGfinuoVo"
+    }
+  },
+  {
+    "episodeId": "2026-12-17-boil-eggs-easy-to-peel",
+    "title": "How to Boil Eggs Perfectly Every Time (The Shell Slips Right Off)",
+    "long": {
+      "videoId": "lKVZozXzKBQ",
+      "publishAt": "2026-12-11T16:30:00.000Z",
+      "url": "https://youtu.be/lKVZozXzKBQ"
+    },
+    "short": {
+      "videoId": "XAX1K7B2r2E",
+      "publishAt": "2026-12-11T17:00:00.000Z",
+      "url": "https://youtube.com/shorts/XAX1K7B2r2E"
+    },
+    "uploadedAt": "2026-12-07T18:41:33.501Z",
+    "short2": {
+      "videoId": "2abXvd2f10g",
+      "publishAt": "2026-12-11T11:30:00.000Z",
+      "url": "https://youtube.com/shorts/2abXvd2f10g"
+    }
+  },
+  {
+    "episodeId": "2026-12-16-cook-salmon-in-a-pan",
+    "title": "How to Cook Salmon in a Pan (The 10-Second Trick for Crispy Skin)",
+    "long": {
+      "videoId": "SuXikOcGGMw",
+      "publishAt": "2026-12-14T16:30:00.000Z",
+      "url": "https://youtu.be/SuXikOcGGMw"
+    },
+    "short": {
+      "videoId": "BPnlPxs9aHE",
+      "publishAt": "2026-12-14T17:00:00.000Z",
+      "url": "https://youtube.com/shorts/BPnlPxs9aHE"
+    },
+    "uploadedAt": "2026-12-07T18:41:35.769Z",
+    "short2": {
+      "videoId": "nT415lOO_Ok",
+      "publishAt": "2026-12-14T11:30:00.000Z",
+      "url": "https://youtube.com/shorts/nT415lOO_Ok"
+    }
   }
- },
- {
-  "episodeId": "2026-11-23-cook-rice-on-the-stove",
-  "title": "How to Cook Perfect Rice on the Stove Every Time (Fluffy, Never Mushy)",
-  "long": {
-   "videoId": "NOhP95QolFY",
-   "publishAt": "2026-11-18T16:30:00.000Z",
-   "url": "https://youtu.be/NOhP95QolFY"
-  },
-  "uploadedAt": "2026-11-17T10:07:52.658Z",
-  "replacedShort": {
-   "videoId": "AqYdlFo1EQw",
-   "publishAt": "2026-11-18T17:00:00.000Z",
-   "url": "https://youtube.com/shorts/AqYdlFo1EQw",
-   "deleted": true
-  },
-  "short": {
-   "videoId": "7reLz5eko0Y",
-   "publishAt": "2026-11-18T17:00:00.000Z",
-   "url": "https://youtube.com/shorts/7reLz5eko0Y"
-  },
-  "short2": {
-   "videoId": "FGh_oIoyPbc",
-   "publishAt": "2026-11-18T11:30:00.000Z",
-   "url": "https://youtube.com/shorts/FGh_oIoyPbc"
-  }
- },
- {
-  "episodeId": "2026-11-24-clean-washing-machine",
-  "title": "How to Deep Clean a Washing Machine and Get Rid of the Smell for Good",
-  "long": {
-   "videoId": "7pjOrMjN5Tw",
-   "publishAt": "2026-11-19T16:30:00.000Z",
-   "url": "https://youtu.be/7pjOrMjN5Tw"
-  },
-  "uploadedAt": "2026-11-17T10:07:56.105Z",
-  "replacedShort": {
-   "videoId": "wV1ZnNIer98",
-   "publishAt": "2026-11-19T17:00:00.000Z",
-   "url": "https://youtube.com/shorts/wV1ZnNIer98",
-   "deleted": true
-  },
-  "short": {
-   "videoId": "0yE-5jLij8Q",
-   "publishAt": "2026-11-19T17:00:00.000Z",
-   "url": "https://youtube.com/shorts/0yE-5jLij8Q"
-  }
- },
- {
-  "episodeId": "2026-11-22-cook-steak-in-a-pan",
-  "title": "How to Cook the Perfect Steak in a Pan Every Time (Juicy, With a Deep Brown Crust)",
-  "long": {
-   "videoId": "9OuMPtvsZ_M",
-   "publishAt": "2026-11-20T16:30:00.000Z",
-   "url": "https://youtu.be/9OuMPtvsZ_M"
-  },
-  "uploadedAt": "2026-11-20T08:57:42.197Z",
-  "replacedShort": {
-   "videoId": "YHAj_uGHLmw",
-   "publishAt": "2026-11-20T17:00:00.000Z",
-   "url": "https://youtube.com/shorts/YHAj_uGHLmw",
-   "deleted": true
-  },
-  "short": {
-   "videoId": "tq77ZqmKNzo",
-   "publishAt": "2026-11-20T17:00:00.000Z",
-   "url": "https://youtube.com/shorts/tq77ZqmKNzo"
-  }
- },
- {
-  "episodeId": "2026-11-28-remove-toilet-ring-hard-water",
-  "title": "How to Remove a Toilet Bowl Ring for Good (Hard Water Stains, No Harsh Scrubbing)",
-  "long": {
-   "videoId": "tK0R8pIWO_o",
-   "publishAt": "2026-11-21T16:30:00.000Z",
-   "url": "https://youtu.be/tK0R8pIWO_o"
-  },
-  "uploadedAt": "2026-11-20T08:57:46.553Z",
-  "replacedShort": {
-   "videoId": "xUZ8dWAIPhw",
-   "publishAt": "2026-11-21T17:00:00.000Z",
-   "url": "https://youtube.com/shorts/xUZ8dWAIPhw",
-   "deleted": true
-  },
-  "short": {
-   "videoId": "Umb07PiaQGA",
-   "publishAt": "2026-11-21T17:00:00.000Z",
-   "url": "https://youtube.com/shorts/Umb07PiaQGA"
-  }
- },
- {
-  "episodeId": "2026-11-29-clean-glass-stovetop",
-  "title": "How to Clean a Glass Stovetop Without Scratching It (Even Burnt-On Stains)",
-  "long": {
-   "videoId": "sAvgg2Eysb8",
-   "publishAt": "2026-11-22T16:30:00.000Z",
-   "url": "https://youtu.be/sAvgg2Eysb8"
-  },
-  "short": {
-   "videoId": "_URlYgJvnzw",
-   "publishAt": "2026-11-22T17:00:00.000Z",
-   "url": "https://youtube.com/shorts/_URlYgJvnzw"
-  },
-  "uploadedAt": "2026-11-21T21:35:24.799Z",
-  "short2": {
-   "videoId": "oTpYWTD27Jc",
-   "publishAt": "2026-11-22T11:30:00.000Z",
-   "url": "https://youtube.com/shorts/oTpYWTD27Jc"
-  }
- },
- {
-  "episodeId": "2026-12-07-cook-chicken-breast-juicy",
-  "title": "How to Cook Chicken Breast in a Pan Without Drying It Out (Juicy Every Time)",
-  "uploadedAt": "2026-11-22T16:52:26.157Z",
-  "replaced": {
-   "long": {
-    "videoId": "tVrneiHFliU",
-    "publishAt": "2026-11-23T16:30:00.000Z",
-    "url": "https://youtu.be/tVrneiHFliU",
-    "deleted": true
-   },
-   "short": {
-    "videoId": "p_SDJmwiu6s",
-    "publishAt": "2026-11-23T17:00:00.000Z",
-    "url": "https://youtube.com/shorts/p_SDJmwiu6s",
-    "deleted": true
-   },
-   "short2": {
-    "videoId": "gYkhLhVKYlI",
-    "publishAt": "2026-11-23T11:30:00.000Z",
-    "url": "https://youtube.com/shorts/gYkhLhVKYlI",
-    "deleted": true
-   },
-   "deleted": true
-  },
-  "long": {
-   "videoId": "24zxsUJklVc",
-   "publishAt": "2026-11-23T16:30:00.000Z",
-   "url": "https://youtu.be/24zxsUJklVc"
-  },
-  "short": {
-   "videoId": "hlWyUxOaPY0",
-   "publishAt": "2026-11-23T17:00:00.000Z",
-   "url": "https://youtube.com/shorts/hlWyUxOaPY0"
-  },
-  "short2": {
-   "videoId": "A95jqQMjqv4",
-   "publishAt": "2026-11-23T11:30:00.000Z",
-   "url": "https://youtube.com/shorts/A95jqQMjqv4"
-  }
- },
- {
-  "episodeId": "2026-12-01-clean-between-oven-door-glass",
-  "title": "How to Clean Between the Glass on Your Oven Door (With Just a Screwdriver)",
-  "long": {
-   "videoId": "DENwW7sEoSk",
-   "publishAt": "2026-11-25T16:30:00.000Z",
-   "url": "https://youtu.be/DENwW7sEoSk"
-  },
-  "short": {
-   "videoId": "F9LtVgzOzwY",
-   "publishAt": "2026-11-25T17:00:00.000Z",
-   "url": "https://youtube.com/shorts/F9LtVgzOzwY"
-  },
-  "uploadedAt": "2026-11-25T09:45:20.065Z",
-  "short2": {
-   "videoId": "GQL9y0bELWY",
-   "publishAt": "2026-11-25T11:30:00.000Z",
-   "url": "https://youtube.com/shorts/GQL9y0bELWY"
-  }
- },
- {
-  "episodeId": "2026-12-12-clean-dryer-vent",
-  "title": "How to Clean Your Dryer Vent (You Won't Believe How Much Lint Comes Out)",
-  "long": {
-   "videoId": "s6quXIRNj28",
-   "publishAt": "2026-11-26T16:30:00.000Z",
-   "url": "https://youtu.be/s6quXIRNj28"
-  },
-  "short": {
-   "videoId": "-HHCSGV2T7Q",
-   "publishAt": "2026-11-26T17:00:00.000Z",
-   "url": "https://youtube.com/shorts/-HHCSGV2T7Q"
-  },
-  "uploadedAt": "2026-11-25T10:32:31.192Z",
-  "short2": {
-   "videoId": "KMosdQH6d7Y",
-   "publishAt": "2026-11-26T11:30:00.000Z",
-   "url": "https://youtube.com/shorts/KMosdQH6d7Y"
-  }
- },
- {
-  "episodeId": "2026-12-10-whiten-yellowed-white-clothes",
-  "title": "How to Whiten Yellowed White Clothes (Don't Throw That Shirt Away)",
-  "long": {
-   "videoId": "6fQNPGhFs6A",
-   "publishAt": "2026-11-27T16:30:00.000Z",
-   "url": "https://youtu.be/6fQNPGhFs6A"
-  },
-  "short": {
-   "videoId": "KWx7nRSDWj0",
-   "publishAt": "2026-11-27T17:00:00.000Z",
-   "url": "https://youtube.com/shorts/KWx7nRSDWj0"
-  },
-  "uploadedAt": "2026-11-25T11:02:32.459Z",
-  "short2": {
-   "videoId": "PQ7-RsoANBM",
-   "publishAt": "2026-11-27T11:30:00.000Z",
-   "url": "https://youtube.com/shorts/PQ7-RsoANBM"
-  }
- },
- {
-  "episodeId": "2026-12-05-remove-grease-kitchen-cabinets",
-  "title": "How to Clean Greasy Kitchen Cabinets the Easy Way (Don't Scrub, Do This Instead)",
-  "long": {
-   "videoId": "PmfSauyCfBo",
-   "publishAt": "2026-11-28T16:30:00.000Z",
-   "url": "https://youtu.be/PmfSauyCfBo"
-  },
-  "short": {
-   "videoId": "G6qaMZtG3Gk",
-   "publishAt": "2026-11-28T17:00:00.000Z",
-   "url": "https://youtube.com/shorts/G6qaMZtG3Gk"
-  },
-  "uploadedAt": "2026-11-25T11:43:21.066Z",
-  "short2": {
-   "videoId": "50F8zK5alv8",
-   "publishAt": "2026-11-28T11:30:00.000Z",
-   "url": "https://youtube.com/shorts/50F8zK5alv8"
-  }
- },
- {
-  "episodeId": "2026-12-14-get-rid-of-ants-naturally",
-  "title": "How to Get Rid of Ants in Your House (Without Spraying Chemicals Near Food)",
-  "long": {
-   "videoId": "lS4RfaCKq_I",
-   "publishAt": "2026-11-29T16:30:00.000Z",
-   "url": "https://youtu.be/lS4RfaCKq_I"
-  },
-  "short": {
-   "videoId": "oz-etBTWjGk",
-   "publishAt": "2026-11-29T17:00:00.000Z",
-   "url": "https://youtube.com/shorts/oz-etBTWjGk"
-  },
-  "uploadedAt": "2026-11-25T11:57:57.187Z",
-  "short2": {
-   "videoId": "sLTi21FIIg4",
-   "publishAt": "2026-11-29T11:30:00.000Z",
-   "url": "https://youtube.com/shorts/sLTi21FIIg4"
-  }
- },
- {
-  "episodeId": "2026-12-15-clean-windows-without-streaks",
-  "title": "How to Clean Windows Without Streaks (It's Your Method, Not the Cleaner)",
-  "long": {
-   "videoId": "6wX2v_NJL-Y",
-   "publishAt": "2026-11-30T16:30:00.000Z",
-   "url": "https://youtu.be/6wX2v_NJL-Y"
-  },
-  "short": {
-   "videoId": "J3V8MfO_Vi8",
-   "publishAt": "2026-11-30T17:00:00.000Z",
-   "url": "https://youtube.com/shorts/J3V8MfO_Vi8"
-  },
-  "uploadedAt": "2026-11-26T10:12:06.846Z",
-  "short2": {
-   "videoId": "dReUInoZYks",
-   "publishAt": "2026-11-30T11:30:00.000Z",
-   "url": "https://youtube.com/shorts/dReUInoZYks"
-  }
- },
- {
-  "episodeId": "2026-12-08-cook-pasta-properly",
-  "title": "How to Cook Pasta Properly (Never Rinse It, Do This Instead)",
-  "long": {
-   "videoId": "jebWeSOP28A",
-   "publishAt": "2026-12-01T16:30:00.000Z",
-   "url": "https://youtu.be/jebWeSOP28A"
-  },
-  "short": {
-   "videoId": "_I8Tf2X3zeQ",
-   "publishAt": "2026-12-01T17:00:00.000Z",
-   "url": "https://youtube.com/shorts/_I8Tf2X3zeQ"
-  },
-  "uploadedAt": "2026-11-26T10:25:05.708Z",
-  "short2": {
-   "videoId": "XrvEwN2TgmA",
-   "publishAt": "2026-12-01T11:30:00.000Z",
-   "url": "https://youtube.com/shorts/XrvEwN2TgmA"
-  }
- },
- {
-  "episodeId": "2026-12-11-clean-silver-jewelry-at-home",
-  "title": "How to Clean Silver Jewelry at Home (Don't Use Toothpaste)",
-  "long": {
-   "videoId": "_sx4LYFnLR0",
-   "publishAt": "2026-12-02T16:30:00.000Z",
-   "url": "https://youtu.be/_sx4LYFnLR0"
-  },
-  "short": {
-   "videoId": "2-Ek7t8RwvM",
-   "publishAt": "2026-12-02T17:00:00.000Z",
-   "url": "https://youtube.com/shorts/2-Ek7t8RwvM"
-  },
-  "uploadedAt": "2026-11-26T10:44:24.968Z",
-  "short2": {
-   "videoId": "NgUJdXKhn-w",
-   "publishAt": "2026-12-02T11:30:00.000Z",
-   "url": "https://youtube.com/shorts/NgUJdXKhn-w"
-  }
- },
- {
-  "episodeId": "2026-11-21-clean-macbook-screen-keyboard",
-  "title": "How to Clean a MacBook Screen and Keyboard (Never Spray It, Do This)",
-  "long": {
-   "videoId": "c5ooNQ1dVZE",
-   "publishAt": "2026-12-03T16:30:00.000Z",
-   "url": "https://youtu.be/c5ooNQ1dVZE"
-  },
-  "short": {
-   "videoId": "WNBc89CO5Gg",
-   "publishAt": "2026-12-03T17:00:00.000Z",
-   "url": "https://youtube.com/shorts/WNBc89CO5Gg"
-  },
-  "uploadedAt": "2026-11-27T09:47:07.855Z",
-  "short2": {
-   "videoId": "LuTU0zdIrTk",
-   "publishAt": "2026-12-03T11:30:00.000Z",
-   "url": "https://youtube.com/shorts/LuTU0zdIrTk"
-  }
- },
- {
-  "episodeId": "2026-11-18-fix-a-zipper",
-  "title": "How to Fix a Zipper That Splits (All You Need Is a Pair of Pliers)",
-  "long": {
-   "videoId": "d4Q6CnwCnM8",
-   "publishAt": "2026-12-04T16:30:00.000Z",
-   "url": "https://youtu.be/d4Q6CnwCnM8"
-  },
-  "short": {
-   "videoId": "59LuDy0PjN0",
-   "publishAt": "2026-12-04T17:00:00.000Z",
-   "url": "https://youtube.com/shorts/59LuDy0PjN0"
-  },
-  "uploadedAt": "2026-11-27T14:05:18.861Z",
-  "short2": {
-   "videoId": "Ff-vz94n_U8",
-   "publishAt": "2026-12-04T11:30:00.000Z",
-   "url": "https://youtube.com/shorts/Ff-vz94n_U8"
-  }
- },
- {
-  "episodeId": "2026-12-13-kitchen-tricks-wish-you-knew",
-  "title": "8 Kitchen Tricks You'll Wish You Knew Earlier (Peel Garlic in Seconds)",
-  "long": {
-   "videoId": "jYT75oOJovE",
-   "publishAt": "2026-12-05T16:30:00.000Z",
-   "url": "https://youtu.be/jYT75oOJovE"
-  },
-  "short": {
-   "videoId": "332A0ESe0Lw",
-   "publishAt": "2026-12-05T17:00:00.000Z",
-   "url": "https://youtube.com/shorts/332A0ESe0Lw"
-  },
-  "uploadedAt": "2026-11-27T14:39:37.947Z",
-  "short2": {
-   "videoId": "R5zMyqyuk3M",
-   "publishAt": "2026-12-05T11:30:00.000Z",
-   "url": "https://youtube.com/shorts/R5zMyqyuk3M"
-  }
- },
- {
-  "episodeId": "2026-12-02-learn-to-cook-basics",
-  "title": "Learn to Cook: 8 Kitchen Basics Every Beginner Should Know",
-  "long": {
-   "videoId": "wZkt-DcHkvU",
-   "publishAt": "2026-12-06T16:30:00.000Z",
-   "url": "https://youtu.be/wZkt-DcHkvU"
-  },
-  "short": {
-   "videoId": "SX6PEztF4ew",
-   "publishAt": "2026-12-06T17:00:00.000Z",
-   "url": "https://youtube.com/shorts/SX6PEztF4ew"
-  },
-  "uploadedAt": "2026-12-03T10:00:17.544Z",
-  "short2": {
-   "videoId": "kiu7eLLtRss",
-   "publishAt": "2026-12-06T11:30:00.000Z",
-   "url": "https://youtube.com/shorts/kiu7eLLtRss"
-  }
- },
- {
-  "episodeId": "2026-11-26-clean-inside-windshield",
-  "title": "How to Clean the Inside of Your Windshield (The Mistake Everyone Makes)",
-  "long": {
-   "videoId": "poqeeG4bb-Q",
-   "publishAt": "2026-12-07T16:30:00.000Z",
-   "url": "https://youtu.be/poqeeG4bb-Q"
-  },
-  "short": {
-   "videoId": "4nDBRZF0d58",
-   "publishAt": "2026-12-07T17:00:00.000Z",
-   "url": "https://youtube.com/shorts/4nDBRZF0d58"
-  },
-  "uploadedAt": "2026-12-03T10:58:11.847Z",
-  "short2": {
-   "videoId": "pzUZMXmVzh4",
-   "publishAt": "2026-12-07T11:30:00.000Z",
-   "url": "https://youtube.com/shorts/pzUZMXmVzh4"
-  }
- },
- {
-  "episodeId": "2026-12-03-clean-airpods-case-ear-tips",
-  "title": "How to Clean AirPods (Fix Muffled Sound Without Damaging Them)",
-  "long": {
-   "videoId": "kWqeLdD3KZI",
-   "publishAt": "2026-12-09T16:30:00.000Z",
-   "url": "https://youtu.be/kWqeLdD3KZI"
-  },
-  "short": {
-   "videoId": "8AiWgwrxWuA",
-   "publishAt": "2026-12-09T17:00:00.000Z",
-   "url": "https://youtube.com/shorts/8AiWgwrxWuA"
-  },
-  "uploadedAt": "2026-12-03T11:22:03.576Z",
-  "short2": {
-   "videoId": "ShCGfinuoVo",
-   "publishAt": "2026-12-09T11:30:00.000Z",
-   "url": "https://youtube.com/shorts/ShCGfinuoVo"
-  }
- }
 ]

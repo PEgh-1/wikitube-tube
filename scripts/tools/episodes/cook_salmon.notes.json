@@ -1,0 +1,374 @@
+{
+ "extras": {
+  "intro": {
+   "pose": "chef",
+   "diagram": "salmon-pan",
+   "title": "What makes crisp skin",
+   "mode": "dry",
+   "chips": [
+    {
+     "on": "dry",
+     "label": "Dry skin",
+     "sub": "wet skin only steams",
+     "mode": "dry"
+    },
+    {
+     "on": "hot",
+     "label": "A hot pan",
+     "sub": "the oil shimmers",
+     "mode": "press"
+    },
+    {
+     "on": "patience",
+     "label": "Patience",
+     "sub": "mostly on the skin side",
+     "mode": "skin"
+    },
+    {
+     "on": "flip",
+     "label": "A single flip",
+     "sub": "then a short finish",
+     "mode": "flip"
+    },
+    {
+     "on": "thickest",
+     "label": "145°F / 63°C",
+     "sub": "in the thickest part",
+     "mode": "temp"
+    }
+   ],
+   "gags": []
+  },
+  "step-1": {
+   "ticks": [],
+   "facts": [
+    {
+     "shot": 2,
+     "on": "inch",
+     "kind": "measure",
+     "big": "1 inch",
+     "small": "2.5 cm thick, both fillets",
+     "dur": 4.0
+    },
+    {
+     "shot": 5,
+     "on": "plate",
+     "kind": "timer",
+     "big": "15 min",
+     "small": "at room temperature",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 7,
+     "on": "rinse",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Rinsing the fish: it splashes germs around.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [],
+   "diagrams": []
+  },
+  "step-2": {
+   "ticks": [
+    {
+     "shot": 1,
+     "on": "dry",
+     "label": "Paper towels"
+    }
+   ],
+   "facts": [],
+   "cards": [],
+   "gags": [
+    {
+     "shot": 5,
+     "on": "towel",
+     "pose": "wet",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": [
+    {
+     "shot": 4,
+     "on": "steams",
+     "name": "salmon-pan",
+     "mode": "dry",
+     "title": "Why wet skin stays soft",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-3": {
+   "ticks": [],
+   "facts": [
+    {
+     "shot": 1,
+     "on": "skillet",
+     "kind": "timer",
+     "big": "2 min",
+     "small": "preheat, medium-high heat",
+     "dur": 4.0
+    },
+    {
+     "shot": 3,
+     "on": "tablespoon",
+     "kind": "measure",
+     "big": "1 tbsp",
+     "small": "neutral oil",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 6,
+     "on": "pulls",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Salting early: the skin gets wet again.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 7,
+     "on": "smoke",
+     "pose": "panic",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": []
+  },
+  "step-4": {
+   "ticks": [
+    {
+     "shot": 1,
+     "on": "skin",
+     "label": "Skin side down"
+    }
+   ],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 7,
+     "on": "move",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Moving the fish: the skin tears off.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [],
+   "diagrams": [
+    {
+     "shot": 4,
+     "on": "press",
+     "name": "salmon-pan",
+     "mode": "press",
+     "title": "Why you press",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-5": {
+   "ticks": [],
+   "facts": [
+    {
+     "shot": 1,
+     "on": "skin",
+     "kind": "timer",
+     "big": "4–6 min",
+     "small": "skin side down, by thickness",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 6,
+     "on": "protects",
+     "kind": "why",
+     "title": "Why it works",
+     "text": "The skin shields the flesh from harsh heat.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 8,
+     "on": "never",
+     "pose": "no",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": [
+    {
+     "shot": 4,
+     "on": "flesh",
+     "name": "salmon-pan",
+     "mode": "skin",
+     "title": "Watch the color climb",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-6": {
+   "ticks": [],
+   "facts": [
+    {
+     "shot": 3,
+     "on": "flesh",
+     "kind": "timer",
+     "big": "1–2 min",
+     "small": "flesh side, to finish",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 7,
+     "on": "albumin",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Too hot or too long: more white albumin.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [],
+   "diagrams": [
+    {
+     "shot": 1,
+     "on": "spatula",
+     "name": "salmon-pan",
+     "mode": "flip",
+     "title": "One flip only",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-7": {
+   "ticks": [],
+   "facts": [
+    {
+     "shot": 2,
+     "on": "fish",
+     "kind": "measure",
+     "big": "145°F",
+     "small": "63°C, in the thickest part",
+     "dur": 4.0
+    },
+    {
+     "shot": 7,
+     "on": "rest",
+     "kind": "timer",
+     "big": "2–3 min",
+     "small": "rest, skin side up",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 9,
+     "on": "sauce",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Sauce over the skin: it turns soft again.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [],
+   "diagrams": [
+    {
+     "shot": 1,
+     "on": "thermometer",
+     "name": "salmon-pan",
+     "mode": "temp",
+     "title": "Where to measure",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-8": {
+   "ticks": [],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 2,
+     "on": "sticks",
+     "kind": "why",
+     "title": "Why it works",
+     "text": "The skin lets go by itself once it is crisp.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [],
+   "diagrams": []
+  },
+  "step-9": {
+   "ticks": [],
+   "facts": [
+    {
+     "shot": 3,
+     "on": "butter",
+     "kind": "timer",
+     "big": "30 sec",
+     "small": "butter, garlic and lemon",
+     "dur": 4.0
+    }
+   ],
+   "cards": [],
+   "gags": [
+    {
+     "shot": 6,
+     "on": "skinless",
+     "pose": "thumbs",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": []
+  },
+  "step-10": {
+   "ticks": [],
+   "facts": [
+    {
+     "shot": 2,
+     "on": "sealed",
+     "kind": "timer",
+     "big": "2 hours",
+     "small": "into the fridge after cooking",
+     "dur": 4.0
+    },
+    {
+     "shot": 3,
+     "on": "within",
+     "kind": "timer",
+     "big": "3–4 days",
+     "small": "eat them within",
+     "dur": 4.0
+    }
+   ],
+   "cards": [],
+   "gags": [
+    {
+     "shot": 4,
+     "on": "flake",
+     "pose": "idea",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": []
+  }
+ },
+ "shots": {},
+ "short": [
+  "4-1",
+  "4-4",
+  "6-1"
+ ]
+}

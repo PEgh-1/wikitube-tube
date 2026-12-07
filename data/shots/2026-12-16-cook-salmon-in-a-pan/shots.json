@@ -1,0 +1,808 @@
+{
+  "episodeId": "2026-12-16-cook-salmon-in-a-pan",
+  "version": 3,
+  "source": "gemini-web (navigateur, sans API)",
+  "style": "Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+  "hero": {
+    "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: two pan-seared salmon fillets with golden brown, crisp skin facing up in a stainless steel skillet, a hand lifting one fillet with a flat metal spatula to show the moist pink flesh on its side, a lemon half beside the pan, three-quarter view. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+    "file": "hero.jpg"
+  },
+  "youneed": {
+    "prompt": "Flat lay photographed from directly above on a butcher-block wooden surface, items neatly arranged with clear space between them: two raw skin-on salmon fillets with bright orange flesh on a white plate, an empty stainless steel skillet, a plain glass bottle of pale golden cooking oil with no label, a flat metal spatula, a plain white roll of paper towels and a small bowl of salt. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+    "file": "youneed.jpg",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  "mistakesSubtitle": "that dry out a good fillet",
+  "mistakes": [
+    {
+      "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: a raw salmon fillet covered in visible water droplets being lowered by hand into a stainless steel skillet on a burner that is turned off, no sizzle, no steam, the oil lying flat and still, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+      "file": "mistake-1.jpg",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: a flat metal spatula prying up a salmon fillet too early in a stainless steel skillet, the pale skin torn and half of it left stuck to the bottom of the pan, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+      "file": "mistake-2.jpg",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: a fork breaking apart an overcooked salmon fillet on a white plate, the flesh pale, dry and chalky, thick white patches of cooked protein on its surface, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+      "file": "mistake-3.jpg",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "shots": {
+    "step-1": [
+      {
+        "text": "Step one. Start with two skin-on salmon fillets of about the same size.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: two raw skin-on salmon fillets of the same size lying side by side on a white plate, bright orange flesh up, a hand setting the plate down on the counter. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-1.jpg"
+      },
+      {
+        "text": "Look for pieces about one inch thick, or two and a half centimeters, so they cook at the same speed.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: close-up side view of a hand holding one raw salmon fillet between thumb and index finger to show how thick it is, the second fillet of the same thickness on the plate behind. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-2.jpg"
+      },
+      {
+        "text": "Thin tail pieces dry out before the skin turns crisp.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: a thin, tapered raw salmon tail piece lying next to a thick, even raw salmon fillet on a wooden cutting board, a finger pointing at the thin tail piece. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-3.jpg"
+      },
+      {
+        "text": "Run a finger along the flesh to feel for pin bones, and pull any out with clean tweezers.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: close-up of a hand pulling a fine white pin bone out of the orange flesh of a raw salmon fillet with small metal tweezers, a fingertip of the other hand resting on the flesh. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-4.jpg"
+      },
+      {
+        "text": "Then leave the fillets on a plate at room temperature for about fifteen minutes.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: two raw skin-on salmon fillets resting on a white plate on the wooden counter, away from the stove, a hand placing a small round mechanical kitchen timer with a plain blank face beside the plate. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-5.jpg"
+      },
+      {
+        "text": "A fridge-cold fillet cooks unevenly, with a dry outside and a cool center.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: a hand taking a white plate with two raw salmon fillets out of an open refrigerator, a light cold mist around the plate. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-6.jpg"
+      },
+      {
+        "text": "Don't rinse the fish.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: a raw salmon fillet held in one hand next to a kitchen sink with the tap turned off and dry, the other hand raised flat in a stop gesture. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-7.jpg"
+      },
+      {
+        "text": "Water splashes germs around the sink, and wet skin never crisps.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: close-up of water splashing off a raw salmon fillet held under a running kitchen tap, droplets flying onto the edge of the sink and the counter around it. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-8.jpg"
+      }
+    ],
+    "step-2": [
+      {
+        "text": "Step two. Dry the fillets very well with paper towels, on every side.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: hands patting a raw salmon fillet dry with a folded white paper towel on a wooden cutting board, the second fillet waiting beside it. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-1.jpg"
+      },
+      {
+        "text": "Press firmly on the skin, because that is where the water hides.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: close-up of a hand pressing a white paper towel firmly onto the silver skin of a raw salmon fillet turned skin side up on a cutting board. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-2.jpg"
+      },
+      {
+        "text": "Water is the enemy of crisp skin.",
+        "prompt": "Macro close-up of the silver skin of a raw salmon fillet covered in small glistening water droplets. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-3.jpg"
+      },
+      {
+        "text": "A wet fillet steams in the pan instead of searing, and the skin turns soft and sticks.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: a raw salmon fillet lying skin side down in a stainless steel skillet surrounded by a cloud of white steam and small pools of bubbling water, the skin pale and limp at the edge, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-4.jpg"
+      },
+      {
+        "text": "If the towel comes away damp, use a fresh one and go again.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: a hand holding up a damp, crumpled white paper towel while the other hand tears a fresh sheet from a plain white roll, two raw salmon fillets on the cutting board below. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-5.jpg"
+      },
+      {
+        "text": "The skin should feel dry and slightly tacky under your finger.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: close-up of a fingertip touching the dry, matte silver skin of a raw salmon fillet turned skin side up on a cutting board. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-6.jpg"
+      },
+      {
+        "text": "For even crisper skin, scrape the back of a knife across it to push out hidden moisture, then wipe once more.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: close-up of the back edge of a kitchen knife being dragged flat across the silver skin of a raw salmon fillet, a thin line of moisture collecting in front of the blade. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-7.jpg"
+      },
+      {
+        "text": "Now the fish is ready for heat and salt.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: two dry raw salmon fillets, skin side up, on a cutting board beside the gas range, an empty stainless steel skillet on the burner and a small bowl of salt beside the board. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-8.jpg"
+      }
+    ],
+    "step-3": [
+      {
+        "text": "Step three. Set a heavy skillet over medium-high heat, and let it warm for about two minutes.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: a hand turning the knob of the gas range, an empty stainless steel skillet sitting over a medium blue gas flame. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-1.jpg"
+      },
+      {
+        "text": "Stainless steel or cast iron gives the crispest skin.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: a stainless steel skillet and a black cast iron skillet side by side on the gas range, seen from above, a hand resting on the handle of the stainless steel skillet. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-2.jpg"
+      },
+      {
+        "text": "Add one tablespoon of a neutral oil, such as canola or sunflower.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: a hand pouring a tablespoon of pale golden oil from a metal measuring spoon into a hot stainless steel skillet on the gas range. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-3.jpg"
+      },
+      {
+        "text": "Wait until the oil shimmers and flows like water.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: close-up of a thin layer of oil shimmering with fine ripples as it flows across the bottom of a tilted stainless steel skillet over a blue gas flame. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-4.jpg"
+      },
+      {
+        "text": "Only now, season both sides of the fish with salt.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: fingers sprinkling salt from above onto two raw salmon fillets on a cutting board right next to the gas range, a skillet of shimmering oil on the burner behind. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-5.jpg"
+      },
+      {
+        "text": "Salt pulls water to the surface, so salting too early makes the skin wet again.",
+        "prompt": "Macro close-up of the silver skin of a raw salmon fillet sprinkled with salt crystals, tiny beads of moisture forming around the crystals. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-6.jpg"
+      },
+      {
+        "text": "If the oil starts to smoke, the pan is too hot, so lift it off the burner.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: a hand lifting a stainless steel skillet a little above the gas burner, thin wisps of grey smoke rising from the oil in the pan. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-7.jpg"
+      },
+      {
+        "text": "A pan that is not hot enough is the main reason salmon sticks.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: a spatula trying to lift a salmon fillet whose pale skin is glued to the bottom of a stainless steel skillet with flat, still oil, no sizzle, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-8.jpg"
+      }
+    ],
+    "step-4": [
+      {
+        "text": "Step four. Lay each fillet in the pan skin side down, lowering it away from you so the hot oil cannot splash your hand.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: a hand lowering a raw salmon fillet, silver skin side down, into a stainless steel skillet of shimmering oil, the far end of the fillet touching the pan last, tilted away from the cook. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-1.jpg"
+      },
+      {
+        "text": "You should hear a steady sizzle right away.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: close-up of a salmon fillet lying skin side down in a stainless steel skillet, raw orange flesh on top, small lively oil bubbles sizzling all around its edge. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-2.jpg"
+      },
+      {
+        "text": "As the skin hits the heat, it shrinks, and the fillet curls up at the edges.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: low side view close-up of a salmon fillet skin side down in a stainless steel skillet, both ends of the fillet curling upward off the pan, a gap visible under its edges. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-3.jpg"
+      },
+      {
+        "text": "So press gently on top of each fillet with a flat spatula for about ten seconds.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: a hand pressing a flat metal spatula gently down on top of a salmon fillet lying skin side down in a stainless steel skillet, oil sizzling around it. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-4.jpg"
+      },
+      {
+        "text": "This keeps the whole skin flat against the pan, so it browns evenly.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: low side view close-up of a salmon fillet held completely flat against the bottom of a stainless steel skillet by a flat metal spatula, no gap under the skin. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-5.jpg"
+      },
+      {
+        "text": "Then let go, and leave space between the fillets.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: seen from above, two salmon fillets skin side down in a stainless steel skillet with clear space between them, raw orange flesh on top, a hand lifting the spatula away. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-6.jpg"
+      },
+      {
+        "text": "Do not move them, because the skin releases by itself once it is crisp.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: two salmon fillets cooking undisturbed skin side down in a stainless steel skillet on the gas range, a hand resting the spatula on a small plate on the counter beside the range. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-7.jpg"
+      },
+      {
+        "text": "Next comes the part where patience pays.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: two salmon fillets skin side down in a stainless steel skillet over a blue gas flame, the lowest edge of the flesh just starting to turn pale pink, hands resting on the counter, waiting. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-8.jpg"
+      }
+    ],
+    "step-5": [
+      {
+        "text": "Step five. Leave the salmon skin side down for most of the cooking, about four to six minutes depending on thickness.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: two salmon fillets cooking skin side down in a stainless steel skillet, raw orange flesh on top, a small round mechanical kitchen timer with a plain blank face on the counter beside the range. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-1.jpg"
+      },
+      {
+        "text": "Keep the heat at medium-high, or turn it down a little if the oil smokes.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: a hand turning the knob of the gas range down slightly, two salmon fillets cooking skin side down in a stainless steel skillet above a blue flame. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-2.jpg"
+      },
+      {
+        "text": "Watch the side of the fillet.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: low side view close-up of a salmon fillet cooking skin side down in a stainless steel skillet, the camera level with the side of the fillet. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-3.jpg"
+      },
+      {
+        "text": "The flesh turns from dark, glossy orange to pale, opaque pink, and that color slowly climbs upward.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: low side view close-up of a salmon fillet skin side down in a skillet, the lower half of its side pale opaque pink and the upper half still dark glossy orange, a clear line between the two colors. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-4.jpg"
+      },
+      {
+        "text": "When it has climbed about three quarters of the way up, the fish is ready to flip.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: low side view close-up of a salmon fillet skin side down in a skillet, almost all of its side pale opaque pink, only a thin dark orange band left at the very top, a spatula held ready beside it. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-5.jpg"
+      },
+      {
+        "text": "The skin protects the flesh from the harsh heat, so the inside stays moist.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: close-up of a salmon fillet skin side down in a stainless steel skillet, the browned crisp edge of the skin visible against the pan, the top of the flesh still glossy and moist. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-6.jpg"
+      },
+      {
+        "text": "If the fillet still sticks when you nudge it, give it another minute.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: the corner of a flat metal spatula gently nudging the edge of a salmon fillet cooking skin side down in a stainless steel skillet, the fillet not moving, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-7.jpg"
+      },
+      {
+        "text": "Never force it.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: a hand holding a flat metal spatula still in the air above two salmon fillets cooking skin side down in a stainless steel skillet. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-8.jpg"
+      }
+    ],
+    "step-6": [
+      {
+        "text": "Step six. Slide a thin spatula under the skin and turn each fillet over, just once.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: a thin flat metal spatula sliding under a salmon fillet and turning it over in a stainless steel skillet, the golden skin coming into view. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-1.jpg"
+      },
+      {
+        "text": "The skin should be golden brown and crisp.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: close-up of two flipped salmon fillets in a stainless steel skillet, golden brown, crisp, blistered skin facing up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-2.jpg"
+      },
+      {
+        "text": "Now cook the flesh side for only one to two minutes.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: two salmon fillets, golden crisp skin side up, cooking flesh side down in a stainless steel skillet over a blue gas flame, a small round mechanical kitchen timer with a plain blank face on the counter. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-3.jpg"
+      },
+      {
+        "text": "That short finish is enough, because most of the cooking is already done.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: side view close-up of a flipped salmon fillet, crisp golden skin on top, its side pale opaque pink from top to bottom, cooking flesh side down in a skillet. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-4.jpg"
+      },
+      {
+        "text": "If you like, add a small knob of butter, and spoon it over the fish as it foams.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: a hand tilting a stainless steel skillet and spooning foaming golden butter over two salmon fillets with crisp golden skin facing up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-5.jpg"
+      },
+      {
+        "text": "You may see white beads on the surface.",
+        "prompt": "Macro close-up of the pale pink side of a cooked salmon fillet in a skillet, small white beads of cooked protein on the surface of the flesh. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-6.jpg"
+      },
+      {
+        "text": "That is albumin, a harmless protein, and more of it appears when salmon cooks too hot or too long.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: close-up of a cooked salmon fillet in a stainless steel skillet with several soft white patches of cooked protein along its side, a fingertip pointing at one of them. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-7.jpg"
+      },
+      {
+        "text": "Take the pan off the heat.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: a hand moving a stainless steel skillet with two salmon fillets, golden skin side up, from the lit burner onto an unlit burner of the gas range. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-8.jpg"
+      },
+      {
+        "text": "Now check that the fish is cooked through.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: two cooked salmon fillets with golden crisp skin facing up in a stainless steel skillet off the heat, a hand holding an instant-read probe thermometer with a plain blank display beside the pan. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-9.jpg"
+      }
+    ],
+    "step-7": [
+      {
+        "text": "Step seven. Push an instant-read thermometer into the thickest part of a fillet, from the side.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: a hand pushing the metal probe of an instant-read thermometer with a plain blank display sideways into the thickest part of a cooked salmon fillet with golden skin on top, in a stainless steel skillet. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-1.jpg"
+      },
+      {
+        "text": "The USDA recommends cooking fish to 145 degrees Fahrenheit, or 63 degrees Celsius.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: close-up of the thin metal probe of an instant-read thermometer with a plain blank display inserted into the center of the side of a cooked salmon fillet, golden crisp skin on top. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-2.jpg"
+      },
+      {
+        "text": "No thermometer?",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: a cooked salmon fillet with golden crisp skin facing up in a stainless steel skillet, a hand picking up a plain metal fork from the counter beside the range. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-3.jpg"
+      },
+      {
+        "text": "Press the thickest part with a fork.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: the tines of a metal fork pressing gently into the thickest part of a cooked salmon fillet in a skillet, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-4.jpg"
+      },
+      {
+        "text": "Cooked salmon is opaque all the way through, and it flakes easily.",
+        "prompt": "Macro close-up of a metal fork separating large moist flakes of cooked salmon, the flesh opaque pale pink all the way through. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-5.jpg"
+      },
+      {
+        "text": "Move the fillets to a warm plate, skin side up, so the skin stays crisp.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: a flat metal spatula setting a cooked salmon fillet, golden crisp skin facing up, onto a warm white plate, the second fillet already on the plate. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-6.jpg"
+      },
+      {
+        "text": "Let them rest for two to three minutes, and the juices settle back into the flesh.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: two cooked salmon fillets resting on a white plate on the wooden counter, golden crisp skin facing up, a light wisp of steam, hands resting beside the plate. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-7.jpg"
+      },
+      {
+        "text": "Then serve with a squeeze of lemon.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: a hand squeezing a lemon half over the side of a cooked salmon fillet with golden crisp skin on a white plate, green vegetables beside it. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-8.jpg"
+      },
+      {
+        "text": "Never pour sauce over the skin, or it turns soft again.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: a spoon pouring pale yellow butter sauce onto the plate next to a cooked salmon fillet, the golden crisp skin on top left dry and untouched, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-9.jpg"
+      }
+    ],
+    "step-8": [
+      {
+        "text": "Most salmon problems have a simple cause.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: a cooked salmon fillet with torn, patchy skin on a white plate next to a stainless steel skillet with bits of skin stuck to it, a hand holding a spatula above the plate. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-8-1.jpg"
+      },
+      {
+        "text": "If the skin sticks, the pan was not hot enough, or you tried to flip too soon, so wait another minute.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: a flat metal spatula stopped at the edge of a salmon fillet whose skin is still stuck to a stainless steel skillet, the hand holding back and waiting, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-8-2.jpg"
+      },
+      {
+        "text": "If the skin is soft, the fillet was still wet, so dry it harder next time.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: a cooked salmon fillet on a plate turned skin side up, the skin pale, soft and wrinkled, a hand pressing a paper towel on a raw fillet on the cutting board behind. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-8-3.jpg"
+      },
+      {
+        "text": "If the outside burns before the center cooks, lower the heat to medium.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: a hand turning the knob of the gas range down to a smaller flame, a salmon fillet in the skillet with a dark, almost black edge of skin and raw orange flesh on top. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-8-4.jpg"
+      },
+      {
+        "text": "And if lots of white albumin appears, cook a little more gently next time.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: close-up of a cooked salmon fillet in a stainless steel skillet with many white patches of cooked protein along its sides. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-8-5.jpg"
+      }
+    ],
+    "step-9": [
+      {
+        "text": "Once the salmon is resting, the pan is ready for a quick sauce.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: two cooked salmon fillets resting on a white plate, golden skin up, beside the gas range, the empty stainless steel skillet with browned bits still on the burner. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-9-1.jpg"
+      },
+      {
+        "text": "Pour off most of the oil, and lower the heat.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: a hand carefully pouring used oil from a stainless steel skillet into a small heatproof bowl on the counter. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-9-2.jpg"
+      },
+      {
+        "text": "Add a knob of butter, a crushed garlic clove and a squeeze of lemon, and stir for thirty seconds.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: a wooden spoon stirring foaming butter with a crushed garlic clove in a stainless steel skillet, a hand squeezing a lemon half over the pan. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-9-3.jpg"
+      },
+      {
+        "text": "Spoon it around the fish, not over the skin.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: a spoon pouring golden lemon butter sauce onto a white plate around a cooked salmon fillet, the crisp golden skin on top left dry, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-9-4.jpg"
+      },
+      {
+        "text": "You can also rub the flesh side with spices before cooking.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: fingers rubbing a reddish-brown spice mix onto the orange flesh side of a raw salmon fillet on a cutting board, a small bowl of the spice mix beside it. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-9-5.jpg"
+      },
+      {
+        "text": "Skinless fillets work too, but flip them halfway through.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: a spatula turning a skinless salmon fillet in a stainless steel skillet, the seared side golden brown, the edges pale pink. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-9-6.jpg"
+      }
+    ],
+    "step-10": [
+      {
+        "text": "Cooked salmon keeps well if you chill it quickly.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: a cooked salmon fillet on a white plate on the wooden counter, a hand bringing an empty clear glass container with its lid next to the plate. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-10-1.jpg"
+      },
+      {
+        "text": "Put leftovers in a sealed container in the fridge within two hours of cooking.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: a hand placing a closed clear glass container holding a cooked salmon fillet on a shelf inside an open refrigerator. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-10-2.jpg"
+      },
+      {
+        "text": "Eat them within three to four days.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: a hand taking a closed clear glass container holding a cooked salmon fillet out of an open refrigerator, shelves with fresh vegetables behind. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-10-3.jpg"
+      },
+      {
+        "text": "The skin will not stay crisp, so flake the cold fish into a salad, a rice bowl or a sandwich instead.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: a fork flaking cold cooked salmon over a bowl of green salad with rice and cucumber on the wooden counter, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-10-4.jpg"
+      },
+      {
+        "text": "To reheat, warm it gently in a low oven or a covered pan until steaming hot, so it does not dry out.",
+        "prompt": "In a warm home kitchen with a stainless steel gas range, a butcher-block wooden counter and a white tile backsplash: a hand placing a lid on a stainless steel skillet containing a cooked salmon fillet over a very low blue gas flame, light steam escaping under the lid. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dark navy-blue cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-10-5.jpg"
+      }
+    ]
+  },
+  "extras": {
+    "intro": {
+      "pose": "chef",
+      "diagram": "salmon-pan",
+      "title": "What makes crisp skin",
+      "mode": "dry",
+      "chips": [
+        {
+          "on": "dry",
+          "label": "Dry skin",
+          "sub": "wet skin only steams",
+          "mode": "dry"
+        },
+        {
+          "on": "hot",
+          "label": "A hot pan",
+          "sub": "the oil shimmers",
+          "mode": "press"
+        },
+        {
+          "on": "patience",
+          "label": "Patience",
+          "sub": "mostly on the skin side",
+          "mode": "skin"
+        },
+        {
+          "on": "flip",
+          "label": "A single flip",
+          "sub": "then a short finish",
+          "mode": "flip"
+        },
+        {
+          "on": "thickest",
+          "label": "145°F / 63°C",
+          "sub": "in the thickest part",
+          "mode": "temp"
+        }
+      ],
+      "gags": []
+    },
+    "step-1": {
+      "ticks": [],
+      "facts": [
+        {
+          "shot": 2,
+          "on": "inch",
+          "kind": "measure",
+          "big": "1 inch",
+          "small": "2.5 cm thick, both fillets",
+          "dur": 4.0
+        },
+        {
+          "shot": 5,
+          "on": "plate",
+          "kind": "timer",
+          "big": "15 min",
+          "small": "at room temperature",
+          "dur": 4.0
+        }
+      ],
+      "cards": [
+        {
+          "shot": 7,
+          "on": "rinse",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "Rinsing the fish: it splashes germs around.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [],
+      "diagrams": []
+    },
+    "step-2": {
+      "ticks": [
+        {
+          "shot": 1,
+          "on": "dry",
+          "label": "Paper towels"
+        }
+      ],
+      "facts": [],
+      "cards": [],
+      "gags": [
+        {
+          "shot": 5,
+          "on": "towel",
+          "pose": "wet",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": [
+        {
+          "shot": 4,
+          "on": "steams",
+          "name": "salmon-pan",
+          "mode": "dry",
+          "title": "Why wet skin stays soft",
+          "dur": 4.8
+        }
+      ]
+    },
+    "step-3": {
+      "ticks": [],
+      "facts": [
+        {
+          "shot": 1,
+          "on": "skillet",
+          "kind": "timer",
+          "big": "2 min",
+          "small": "preheat, medium-high heat",
+          "dur": 4.0
+        },
+        {
+          "shot": 3,
+          "on": "tablespoon",
+          "kind": "measure",
+          "big": "1 tbsp",
+          "small": "neutral oil",
+          "dur": 4.0
+        }
+      ],
+      "cards": [
+        {
+          "shot": 6,
+          "on": "pulls",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "Salting early: the skin gets wet again.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [
+        {
+          "shot": 7,
+          "on": "smoke",
+          "pose": "panic",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": []
+    },
+    "step-4": {
+      "ticks": [
+        {
+          "shot": 1,
+          "on": "skin",
+          "label": "Skin side down"
+        }
+      ],
+      "facts": [],
+      "cards": [
+        {
+          "shot": 7,
+          "on": "move",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "Moving the fish: the skin tears off.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [],
+      "diagrams": [
+        {
+          "shot": 4,
+          "on": "press",
+          "name": "salmon-pan",
+          "mode": "press",
+          "title": "Why you press",
+          "dur": 4.8
+        }
+      ]
+    },
+    "step-5": {
+      "ticks": [],
+      "facts": [
+        {
+          "shot": 1,
+          "on": "skin",
+          "kind": "timer",
+          "big": "4–6 min",
+          "small": "skin side down, by thickness",
+          "dur": 4.0
+        }
+      ],
+      "cards": [
+        {
+          "shot": 6,
+          "on": "protects",
+          "kind": "why",
+          "title": "Why it works",
+          "text": "The skin shields the flesh from harsh heat.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [
+        {
+          "shot": 8,
+          "on": "never",
+          "pose": "no",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": [
+        {
+          "shot": 4,
+          "on": "flesh",
+          "name": "salmon-pan",
+          "mode": "skin",
+          "title": "Watch the color climb",
+          "dur": 4.8
+        }
+      ]
+    },
+    "step-6": {
+      "ticks": [],
+      "facts": [
+        {
+          "shot": 3,
+          "on": "flesh",
+          "kind": "timer",
+          "big": "1–2 min",
+          "small": "flesh side, to finish",
+          "dur": 4.0
+        }
+      ],
+      "cards": [
+        {
+          "shot": 7,
+          "on": "albumin",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "Too hot or too long: more white albumin.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [],
+      "diagrams": [
+        {
+          "shot": 1,
+          "on": "spatula",
+          "name": "salmon-pan",
+          "mode": "flip",
+          "title": "One flip only",
+          "dur": 4.8
+        }
+      ]
+    },
+    "step-7": {
+      "ticks": [],
+      "facts": [
+        {
+          "shot": 2,
+          "on": "fish",
+          "kind": "measure",
+          "big": "145°F",
+          "small": "63°C, in the thickest part",
+          "dur": 4.0
+        },
+        {
+          "shot": 7,
+          "on": "rest",
+          "kind": "timer",
+          "big": "2–3 min",
+          "small": "rest, skin side up",
+          "dur": 4.0
+        }
+      ],
+      "cards": [
+        {
+          "shot": 9,
+          "on": "sauce",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "Sauce over the skin: it turns soft again.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [],
+      "diagrams": [
+        {
+          "shot": 1,
+          "on": "thermometer",
+          "name": "salmon-pan",
+          "mode": "temp",
+          "title": "Where to measure",
+          "dur": 4.8
+        }
+      ]
+    },
+    "step-8": {
+      "ticks": [],
+      "facts": [],
+      "cards": [
+        {
+          "shot": 2,
+          "on": "sticks",
+          "kind": "why",
+          "title": "Why it works",
+          "text": "The skin lets go by itself once it is crisp.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [],
+      "diagrams": []
+    },
+    "step-9": {
+      "ticks": [],
+      "facts": [
+        {
+          "shot": 3,
+          "on": "butter",
+          "kind": "timer",
+          "big": "30 sec",
+          "small": "butter, garlic and lemon",
+          "dur": 4.0
+        }
+      ],
+      "cards": [],
+      "gags": [
+        {
+          "shot": 6,
+          "on": "skinless",
+          "pose": "thumbs",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": []
+    },
+    "step-10": {
+      "ticks": [],
+      "facts": [
+        {
+          "shot": 2,
+          "on": "sealed",
+          "kind": "timer",
+          "big": "2 hours",
+          "small": "into the fridge after cooking",
+          "dur": 4.0
+        },
+        {
+          "shot": 3,
+          "on": "within",
+          "kind": "timer",
+          "big": "3–4 days",
+          "small": "eat them within",
+          "dur": 4.0
+        }
+      ],
+      "cards": [],
+      "gags": [
+        {
+          "shot": 4,
+          "on": "flake",
+          "pose": "idea",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": []
+    }
+  },
+  "short": [
+    "4-1",
+    "4-4",
+    "6-1"
+  ]
+}

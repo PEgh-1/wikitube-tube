@@ -1,0 +1,239 @@
+{
+  "$schema": "../episode.schema.json",
+  "id": "2026-12-17-boil-eggs-easy-to-peel",
+  "date": "2026-12-17",
+  "slug": "boil-eggs-easy-to-peel",
+  "category": "Kitchen",
+  "title": "How to Boil Eggs Perfectly",
+  "hook": "Boiled eggs sound simple, until the shell rips off half the white and the yolk turns grey-green. Done right, they peel clean, with the yolk you want. Seven steps: boiling water, a timer, and shells that slip off. Stay for step five: the five-minute bath that stops the green ring.",
+  "hookWords": [
+    "Peel clean",
+    "Seven steps",
+    "Slip off",
+    "Green ring"
+  ],
+  "intro": "Perfect boiled eggs come down to control. Start in water that is already boiling, so the timing is the same every time. Cook six minutes for a jammy yolk, or up to twelve for a firm one. Then an ice bath stops the cooking and loosens the shell. Careful: the water and steam are hot.",
+  "youNeed": [
+    "Large eggs",
+    "A medium saucepan",
+    "A slotted spoon",
+    "A timer",
+    "A bowl of ice water"
+  ],
+  "youNeedNarration": "You'll need large eggs, straight from the fridge, a medium saucepan, a slotted spoon, a timer, and a bowl of ice water. Eggs that are a week old peel best.",
+  "heroImageQuery": "halved boiled eggs jammy yolk",
+  "heroImagePrompt": "Halved boiled eggs on a small plate, some with a bright jammy orange center and some with a fully set pale yellow yolk, a cleanly peeled whole egg beside them, soft daylight, shallow depth of field, photorealistic, no text",
+  "steps": [
+    {
+      "title": "Pick the right eggs",
+      "narration": "Step one. Start with large eggs, straight from the fridge. Cold eggs all start at the same temperature, so the timing stays predictable. If you can, use eggs that are a week or two old. Very fresh eggs cling to their shell, and they are harder to peel. Check each egg, and set aside any that are cracked. Choose a medium saucepan that holds the eggs in a single layer. Crowded eggs knock together and cook unevenly. Then fill a bowl with cold water and plenty of ice, and leave it next to the stove.",
+      "tip": "Eggs a week or two old peel best",
+      "mistake": "Using cracked eggs or crowding the pan",
+      "imageQuery": "brown eggs carton kitchen counter",
+      "imagePrompt": "A hand taking a brown egg from a plain grey cardboard carton on an oak counter, a stainless steel saucepan beside it, photorealistic, no text",
+      "media": "photo"
+    },
+    {
+      "title": "Boil the water first",
+      "narration": "Step two. Fill the saucepan with enough water to cover the eggs by about an inch, and keep the eggs out for now. Put the lid on, and bring the water to a full boil over high heat. Starting in boiling water gives you a clear starting point, so the timer means the same on every stove. With a cold start, the time depends on your pan, your burner and the water. The quick heat also sets the white fast, which helps it release from the shell later. You don't need salt or vinegar in the water. It's a popular trick, but it makes little difference to peeling. Now the eggs can go in.",
+      "tip": "Boiling water gives a clear starting point",
+      "mistake": "Starting the eggs in cold water and guessing the time",
+      "imageQuery": "saucepan boiling water stove",
+      "imagePrompt": "A medium stainless steel saucepan of water at a full boil on an induction cooktop, steam rising, brown eggs waiting in a bowl beside it, photorealistic, no text",
+      "media": "photo"
+    },
+    {
+      "title": "Lower the eggs in gently",
+      "narration": "Step three. Turn the heat down a little, so the water is no longer bubbling hard. Place one egg on a slotted spoon, and lower it all the way to the bottom of the pan. Let it roll off gently, and repeat with the others. Never drop eggs in from above. They hit the bottom and crack, and the white leaks out in strings. If one egg does crack slightly, leave it in, because it is still fine to eat. Work quickly, so all the eggs start cooking at about the same time. Keep your hand above the steam, not in it.",
+      "tip": "Use a spoon and go all the way down",
+      "mistake": "Dropping eggs into the pan from above",
+      "imageQuery": "lowering egg spoon boiling water",
+      "imagePrompt": "A slotted spoon lowering a brown egg into a saucepan of simmering water, steam rising, close-up, photorealistic, no text",
+      "media": "photo"
+    },
+    {
+      "title": "Simmer and set a timer",
+      "narration": "Step four. As soon as the last egg is in, start your timer. Adjust the heat to a gentle simmer, with small steady bubbles. A hard boil bounces the eggs around and can crack the shells. For a soft, jammy center, cook the eggs for six to seven minutes. For a fully hard-cooked yolk, cook them for ten to twelve minutes. Times vary a little with the size of the egg, so extra-large eggs need about a minute more. Leave the lid off, so you can watch the bubbles. When the timer rings, don't wait, because the next step matters most.",
+      "tip": "Six to seven minutes jammy, ten to twelve hard",
+      "mistake": "Guessing the time instead of using a timer",
+      "imageQuery": "kitchen timer eggs simmering",
+      "imagePrompt": "Brown eggs simmering gently in a stainless steel saucepan, a small round kitchen timer with a blank face on the counter beside it, photorealistic, no text",
+      "media": "photo"
+    },
+    {
+      "title": "Chill in an ice bath",
+      "narration": "Step five. When the timer rings, lift the eggs out with the slotted spoon, and put them straight into the ice water. Leave them there for at least five minutes. The cold stops the cooking at once, so the yolk stays exactly the way you wanted it. Without it, the heat inside the egg keeps cooking the yolk. That is how you get a grey-green ring around the yolk. The ring is harmless, but it is a sign of overcooking. The cold also firms up the egg and helps it pull away from the shell. Add more ice if it melts.",
+      "tip": "At least five minutes in ice water",
+      "mistake": "Leaving hot eggs to cool on the counter",
+      "imageQuery": "boiled eggs ice bath bowl",
+      "imagePrompt": "A slotted spoon placing a hot brown egg into a glass bowl of water and ice cubes, close-up, photorealistic, no text",
+      "media": "photo"
+    },
+    {
+      "title": "Crack the shell all over",
+      "narration": "Step six. Take a cooled egg, and tap it on the counter, first the wide end, then the pointed end, then the sides. Now roll it gently under your palm, with light pressure, until the shell is covered in fine cracks. You want a web of small cracks, not a few big plates. Don't press hard, or you will dent the white. The small pieces stay attached to the thin membrane underneath, so they come off together in long strips. If you are keeping eggs for later, don't crack them yet. Peel only what you will eat today. Now for the part most people dread.",
+      "tip": "A web of fine cracks, not big plates",
+      "mistake": "Pressing hard and denting the white",
+      "imageQuery": "rolling boiled egg counter cracked shell",
+      "imagePrompt": "A palm gently rolling a boiled brown egg on an oak counter, the shell covered in fine cracks, close-up, photorealistic, no text",
+      "media": "photo"
+    },
+    {
+      "title": "Peel from the wide end",
+      "narration": "Step seven. Start peeling at the wide end of the egg. There is a small air pocket there, so the shell is not stuck to the white. Pinch the shell and the thin membrane underneath together, and lift. Once you are under the membrane, the shell comes away in large pieces. Peel under a thin stream of cold water, or dip the egg back in the bowl. The water slips between the membrane and the white, and helps the shell slide off. Rinse off any small bits, and pat the egg dry. Then cut it in half, add a pinch of salt, and enjoy.",
+      "tip": "Get under the membrane at the wide end",
+      "mistake": "Picking at the shell from the pointed end",
+      "imageQuery": "peeling boiled egg under water",
+      "imagePrompt": "Fingers peeling a boiled brown egg from the wide end under a thin stream of tap water, the shell coming off in one large piece, photorealistic, no text",
+      "media": "photo"
+    }
+  ],
+  "bonus": [
+    {
+      "label": "NOT WORKING?",
+      "title": "Fixing common egg problems",
+      "narration": "Most egg problems have a simple cause. If the shell takes chunks of white with it, the eggs were probably very fresh, or not chilled long enough. Next time, use an older carton and a longer ice bath. If the yolk is too soft, add a minute. If it has a green ring, take off a minute and chill the eggs faster. An egg that cracked in the pan is still good to eat.",
+      "tip": "Torn whites: older eggs, longer ice bath",
+      "imageQuery": "peeled boiled egg torn white",
+      "imagePrompt": "A badly peeled boiled egg with a torn, pitted white next to a smooth, cleanly peeled one on a small plate. Photorealistic photograph for a home how-to video. Bright, clean kitchen, soft daylight. Adult hands, no face visible. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
+    },
+    {
+      "label": "GO FURTHER",
+      "title": "Choose your yolk",
+      "narration": "Once you trust your timer, you can pick the exact yolk you like. Six minutes gives a set white and a soft center that still runs a little. Seven minutes gives a jammy yolk that holds its shape. Ten minutes gives a yolk that is just firm and still creamy. Twelve minutes gives a fully firm, pale yolk for egg salad. Cook one test egg first, cut it open, and adjust the time.",
+      "tip": "Cook one test egg, then adjust",
+      "imageQuery": "halved boiled eggs different yolks",
+      "imagePrompt": "Four halved boiled eggs in a row on a wooden board, from a soft runny orange center to a fully set pale yellow yolk. Photorealistic photograph for a home how-to video. Bright, clean kitchen, soft daylight. Adult hands, no face visible. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
+    },
+    {
+      "label": "KEEP IT FRESH",
+      "title": "Store boiled eggs safely",
+      "narration": "Hard-cooked eggs keep well if you chill them quickly. Put them in the fridge within two hours of cooking. Leave them in the shell if you can, because the shell protects them and keeps out fridge smells. They keep for up to one week. Peeled eggs dry out faster, so keep them in a closed container and eat them soon. Soft eggs with a runny center are best eaten right away.",
+      "tip": "In the shell, in the fridge, up to one week",
+      "imageQuery": "boiled eggs glass container fridge",
+      "imagePrompt": "Unpeeled boiled brown eggs in a clear glass container with a lid on a refrigerator shelf. Photorealistic photograph for a home how-to video. Bright, clean kitchen, soft daylight. Adult hands, no face visible. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
+    }
+  ],
+  "mistakesToAvoid": {
+    "narration": "Here are three mistakes to avoid. First, dropping the eggs into the pan. They crack on the bottom, and the white leaks out. Second, guessing the time. One or two minutes is the difference between a jammy yolk and a dry one. And third, skipping the ice bath. The eggs keep cooking in their own heat, the yolk turns grey-green, and the shell is harder to remove. Fix these three, and boiled eggs stop being a gamble.",
+    "items": [
+      "Dropping the eggs in from above",
+      "Guessing instead of timing",
+      "Skipping the ice bath"
+    ]
+  },
+  "recap": {
+    "narration": "Let's recap. Pick cold eggs that are not too fresh. Boil the water first. Lower the eggs in gently. Simmer, and set a timer. Chill them in an ice bath. Crack the shell all over. And peel from the wide end. Seven steps, about twenty minutes, and eggs that come out the way you planned. Bonus sections cover common problems, yolk timing, and storage.",
+    "items": [
+      "Pick the right eggs",
+      "Boil the water first",
+      "Lower the eggs in gently",
+      "Simmer and set a timer",
+      "Chill in an ice bath",
+      "Crack the shell all over",
+      "Peel from the wide end"
+    ]
+  },
+  "outro": "That's how you boil eggs perfectly, with shells that slip right off. If your next egg peels clean, subscribe to WikiTube, because we publish new how-tos every week. Tell us in the comments how you like your yolk, and what you would like us to explain next. See you in the next one.",
+  "metadata": {
+    "title": "How to Boil Eggs Perfectly (Easy to Peel, No Green Ring)",
+    "description": "How to boil eggs perfectly, with the yolk you want, no green ring and shells that slip off. In this step-by-step video for beginners you'll learn one simple, reliable method for hard-boiled and soft-boiled eggs: pick cold eggs that are not too fresh, boil the water first, lower the eggs in gently with a spoon, simmer and set a timer, chill them in an ice bath, crack the shell all over, and peel from the wide end.\n\nTiming guide: about six to seven minutes for a soft, jammy center, and about ten to twelve minutes for a fully hard-cooked yolk. Times vary a little with the size of the egg, so cook one test egg first and adjust.\n\nYou'll also see why the grey-green ring appears around the yolk (it comes from overcooking and it is harmless), why very fresh eggs are harder to peel, how to fix the most common problems, how to choose your yolk minute by minute, and how to store boiled eggs: in the shell, in the fridge, for up to one week.\n\nYou'll need: large eggs, a medium saucepan, a slotted spoon, a timer, a bowl of ice water.\n\nWikiTube publishes new step-by-step how-to videos every week. Subscribe so you don't miss the next one.",
+    "tags": [
+      "how to boil eggs",
+      "how to boil eggs perfectly",
+      "hard boiled eggs",
+      "soft boiled eggs",
+      "easy peel boiled eggs",
+      "how to peel boiled eggs",
+      "jammy eggs",
+      "boiled egg time",
+      "green ring egg yolk",
+      "cooking for beginners",
+      "how to",
+      "wikitube"
+    ],
+    "thumbnailTitle": "EGGS THAT PEEL CLEAN",
+    "chapters": "auto",
+    "localizations": {
+      "es": {
+        "title": "Cómo cocer huevos perfectos (fáciles de pelar, sin anillo verde)",
+        "description": "Cómo cocer huevos perfectos, con la yema que quieres, sin anillo verde y con cáscaras que salen solas. En este vídeo paso a paso aprenderás un método sencillo para huevos duros y pasados por agua: elegir huevos fríos y no demasiado frescos, hervir el agua primero, bajar los huevos con una cuchara, cocer a fuego suave con temporizador (de seis a siete minutos para una yema cremosa, de diez a doce para un huevo duro), enfriarlos en agua con hielo, agrietar toda la cáscara y pelar desde el extremo ancho.\n\nWikiTube publica nuevos tutoriales paso a paso cada semana. Suscríbete para no perderte el siguiente."
+      },
+      "pt": {
+        "title": "Como cozinhar ovos perfeitos (fáceis de descascar, sem anel verde)",
+        "description": "Como cozinhar ovos perfeitos, com a gema do jeito que você quer, sem anel verde e com cascas que saem facilmente. Neste vídeo passo a passo você aprende um método simples para ovos cozidos duros e moles: escolher ovos gelados e não muito frescos, ferver a água primeiro, colocar os ovos com uma colher, cozinhar em fogo brando com um timer (seis a sete minutos para gema cremosa, dez a doze para gema firme), resfriar em água com gelo, trincar toda a casca e descascar pela ponta mais larga.\n\nA WikiTube publica novos tutoriais passo a passo toda semana. Inscreva-se para não perder o próximo."
+      },
+      "fr": {
+        "title": "Comment cuire des œufs durs parfaits (faciles à écaler, sans cercle vert)",
+        "description": "Comment cuire des œufs parfaits, avec le jaune que vous voulez, sans cercle vert et avec une coquille qui s'enlève toute seule. Dans cette vidéo pas à pas, apprenez une méthode simple pour les œufs durs et mollets : choisir des œufs froids et pas trop frais, faire bouillir l'eau d'abord, déposer les œufs avec une cuillère, cuire à petits frémissements avec un minuteur (six à sept minutes pour un jaune crémeux, dix à douze pour un œuf dur), les refroidir dans un bain d'eau glacée, fissurer toute la coquille et écaler par le gros bout.\n\nWikiTube publie de nouveaux tutoriels pas à pas chaque semaine. Abonnez-vous pour ne pas manquer le prochain."
+      },
+      "de": {
+        "title": "Eier perfekt kochen (leicht zu schälen, ohne grünen Rand)",
+        "description": "Eier perfekt kochen, mit genau dem Eigelb, das du willst, ohne grünen Rand und mit Schalen, die sich leicht lösen. In diesem Video lernst du Schritt für Schritt eine einfache Methode für harte und weiche Eier: kalte, nicht zu frische Eier wählen, das Wasser zuerst zum Kochen bringen, die Eier mit einem Löffel hineinlegen, sanft köcheln lassen und einen Timer stellen (sechs bis sieben Minuten für ein wachsweiches Eigelb, zehn bis zwölf für ein hartes Ei), im Eiswasser abschrecken, die Schale rundum anknacken und am breiten Ende mit dem Schälen beginnen.\n\nWikiTube veröffentlicht jede Woche neue Schritt-für-Schritt-Anleitungen. Abonniere den Kanal, um die nächste nicht zu verpassen."
+      },
+      "hi": {
+        "title": "अंडे सही तरीके से कैसे उबालें (आसानी से छिलें, हरा घेरा नहीं)",
+        "description": "अंडे सही तरीके से कैसे उबालें, मनचाही जर्दी के साथ, बिना हरे घेरे के और ऐसे छिलके के साथ जो आसानी से उतर जाए। इस स्टेप-बाय-स्टेप वीडियो में सीखें एक आसान तरीका: ठंडे और कुछ दिन पुराने अंडे चुनें, पहले पानी उबालें, चम्मच से अंडे धीरे से डालें, धीमी आंच पर टाइमर लगाकर पकाएं (नरम जर्दी के लिए छह से सात मिनट, पूरी तरह पके अंडे के लिए दस से बारह मिनट), बर्फ के पानी में ठंडा करें, पूरे छिलके पर दरारें डालें और चौड़े सिरे से छीलें।\n\nWikiTube हर हफ्ते नए स्टेप-बाय-स्टेप ट्यूटोरियल प्रकाशित करता है। अगला वीडियो न छूटे, इसलिए सब्सक्राइब करें।"
+      },
+      "it": {
+        "title": "Come cuocere le uova sode perfette (facili da sgusciare, senza anello verde)",
+        "description": "Come cuocere le uova alla perfezione, con il tuorlo che vuoi, senza anello verde e con un guscio che viene via da solo. In questo video passo passo scopri un metodo semplice per uova sode e uova dal cuore morbido: scegliere uova fredde e non troppo fresche, far bollire prima l'acqua, immergere le uova con un cucchiaio, cuocere a fuoco dolce con un timer (da sei a sette minuti per un tuorlo cremoso, da dieci a dodici per un uovo sodo), raffreddarle in acqua e ghiaccio, incrinare tutto il guscio e sgusciare partendo dal lato più largo.\n\nWikiTube pubblica nuovi tutorial passo passo ogni settimana. Iscriviti per non perdere il prossimo."
+      },
+      "ja": {
+        "title": "ゆで卵の完璧な作り方（つるんとむける・黄身が緑にならない）",
+        "description": "好みの黄身に仕上がり、黄身のまわりが緑色にならず、殻がつるんとむけるゆで卵の作り方を紹介します。このステップ解説では、固ゆでにも半熟にも使えるシンプルな方法を学べます。冷蔵庫から出したての、新しすぎない卵を選ぶ、先にお湯を沸かす、スプーンでそっと卵を入れる、弱めの火でタイマーをかけてゆでる（とろっとした黄身は6〜7分、固ゆでは10〜12分）、氷水で冷やす、殻全体にひびを入れる、丸いほうの端からむく。\n\nWikiTubeでは毎週、新しいステップバイステップのハウツー動画を公開しています。次の動画を見逃さないよう、チャンネル登録をお願いします。"
+      },
+      "id": {
+        "title": "Cara Merebus Telur dengan Sempurna (Mudah Dikupas, Tanpa Cincin Hijau)",
+        "description": "Cara merebus telur dengan sempurna, dengan kuning telur sesuai selera, tanpa cincin hijau, dan kulit yang mudah lepas. Dalam video langkah demi langkah ini, Anda akan belajar satu cara sederhana untuk telur rebus matang dan setengah matang: pilih telur dingin yang tidak terlalu segar, didihkan air lebih dulu, masukkan telur perlahan dengan sendok, rebus dengan api kecil sambil memakai timer (enam sampai tujuh menit untuk kuning telur lembut, sepuluh sampai dua belas menit untuk telur matang), dinginkan dalam air es, retakkan seluruh kulitnya, lalu kupas dari ujung yang lebar.\n\nWikiTube menerbitkan tutorial langkah demi langkah baru setiap minggu. Subscribe agar tidak ketinggalan video berikutnya."
+      }
+    }
+  },
+  "short": {
+    "title": "Stop starting your eggs in cold water #shorts",
+    "description": "Boil the water first, time the eggs, then chill them in ice water. Full 7-step guide on the channel. #eggs #cooking #howto",
+    "hook": "Stop starting your eggs in cold water. That's why the timing never works.",
+    "punch": "Boil first",
+    "steps": [
+      {
+        "title": "Boil the water first",
+        "narration": "One. Bring the water to a boil first, then lower in cold eggs with a spoon."
+      },
+      {
+        "title": "Set a timer",
+        "narration": "Two. Simmer six to seven minutes for jammy, ten to twelve for hard."
+      },
+      {
+        "title": "Ice bath",
+        "narration": "Three. Chill in ice water for five minutes, then peel from the wide end."
+      }
+    ],
+    "cta": "Full guide on the channel."
+  },
+  "short2": {
+    "kind": "mistake",
+    "title": "Don't skip the ice bath on boiled eggs #shorts",
+    "description": "Without an ice bath, the heat inside the egg keeps cooking the yolk, and you get a grey-green ring. Put the eggs straight into ice water for at least five minutes. Full 7-step guide on the channel. #eggs #cooking #howto",
+    "headline": "Skipping the ice bath",
+    "hook": "Don't skip the ice bath after boiling eggs.",
+    "shot": "short2-hook.jpg",
+    "beats": [
+      {
+        "label": "Why it fails",
+        "title": "The yolk keeps cooking",
+        "narration": "Without it, the heat inside the egg keeps cooking the yolk, and you get a grey-green ring.",
+        "shot": "5-5"
+      },
+      {
+        "label": "Do this instead",
+        "title": "Five minutes on ice",
+        "narration": "Put the eggs straight into the ice water, and leave them there for at least five minutes.",
+        "shot": "5-1"
+      }
+    ],
+    "cta": "The full seven-step guide is on the channel."
+  }
+}

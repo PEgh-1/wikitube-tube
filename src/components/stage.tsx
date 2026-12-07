@@ -18,6 +18,8 @@ import { CookBasics } from "./diagrams/CookBasics";
 import { WindshieldHaze } from "./diagrams/WindshieldHaze";
 import { EarbudClean } from "./diagrams/EarbudClean";
 import { CastIronPan } from "./diagrams/CastIronPan";
+import { SalmonPan } from "./diagrams/SalmonPan";
+import { EggPot } from "./diagrams/EggPot";
 
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 
@@ -996,6 +998,8 @@ const DIAGRAMS: Record<string, React.FC<{ mode: string; local: number; width?: n
   "windshield-haze": ({ mode, local, width }) => <WindshieldHaze mode={mode} local={local} width={width} />,
   "earbud-clean": ({ mode, local, width }) => <EarbudClean mode={mode} local={local} width={width} />,
   "cast-iron-pan": ({ mode, local, width }) => <CastIronPan mode={mode} local={local} width={width} />,
+  "salmon-pan": ({ mode, local, width }) => <SalmonPan mode={mode} local={local} width={width} />,
+  "egg-pot": ({ mode, local, width }) => <EggPot mode={mode} local={local} width={width} />,
   "house-drain": ({ mode, local, width }) => <HouseDrain mode={mode} local={local} width={width} />,
 };
 

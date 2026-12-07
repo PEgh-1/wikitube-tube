@@ -1,0 +1,239 @@
+{
+  "$schema": "../episode.schema.json",
+  "id": "2026-12-16-cook-salmon-in-a-pan",
+  "date": "2026-12-16",
+  "slug": "cook-salmon-in-a-pan",
+  "category": "Kitchen",
+  "title": "How to Cook Salmon in a Pan",
+  "hook": "Salmon should be simple, so why is it dry, with soggy skin stuck to the pan? Done right, the skin turns crisp and the middle stays moist. Seven steps: a dry fillet, a hot pan, one flip. Stay for step four: the ten-second press that keeps the skin flat.",
+  "hookWords": [
+    "Crisp",
+    "Moist",
+    "Seven steps",
+    "One flip"
+  ],
+  "intro": "Crisp skin is not about a special pan. It comes from four things: dry skin, a hot pan, patience on the skin side, and a single flip. The fish is done at 145 degrees Fahrenheit, or 63 Celsius, in the thickest part. Hot oil can spit, so lay the fish away from you.",
+  "youNeed": [
+    "Two skin-on salmon fillets",
+    "A heavy skillet",
+    "Neutral cooking oil",
+    "A flat spatula",
+    "Paper towels and salt"
+  ],
+  "youNeedNarration": "You'll need two skin-on salmon fillets, a heavy skillet, a neutral cooking oil, a flat spatula, and paper towels and salt. An instant-read thermometer helps, but a fork works too.",
+  "heroImageQuery": "pan seared salmon crispy skin skillet",
+  "heroImagePrompt": "Two pan-seared salmon fillets with golden, crisp skin facing up in a stainless steel skillet, a lemon half beside them, warm kitchen light, shallow depth of field, photorealistic, no text",
+  "steps": [
+    {
+      "title": "Pick even, skin-on fillets",
+      "narration": "Step one. Start with two skin-on salmon fillets of about the same size. Look for pieces about one inch thick, or two and a half centimeters, so they cook at the same speed. Thin tail pieces dry out before the skin turns crisp. Run a finger along the flesh to feel for pin bones, and pull any out with clean tweezers. Then leave the fillets on a plate at room temperature for about fifteen minutes. A fridge-cold fillet cooks unevenly, with a dry outside and a cool center. Don't rinse the fish. Water splashes germs around the sink, and wet skin never crisps.",
+      "tip": "Same thickness means same cooking time",
+      "mistake": "Cooking thin tail pieces with thick ones",
+      "imageQuery": "raw salmon fillets skin on plate",
+      "imagePrompt": "Two raw skin-on salmon fillets of the same size on a white plate on a wooden counter, bright orange flesh, photorealistic, no text",
+      "media": "photo"
+    },
+    {
+      "title": "Pat the skin dry",
+      "narration": "Step two. Dry the fillets very well with paper towels, on every side. Press firmly on the skin, because that is where the water hides. Water is the enemy of crisp skin. A wet fillet steams in the pan instead of searing, and the skin turns soft and sticks. If the towel comes away damp, use a fresh one and go again. The skin should feel dry and slightly tacky under your finger. For even crisper skin, scrape the back of a knife across it to push out hidden moisture, then wipe once more. Now the fish is ready for heat and salt.",
+      "tip": "Dry skin sears, wet skin steams",
+      "mistake": "Putting a damp fillet in the pan",
+      "imageQuery": "patting salmon dry paper towel",
+      "imagePrompt": "Hands pressing a paper towel onto the silver skin of a raw salmon fillet on a cutting board, close-up, photorealistic, no text",
+      "media": "photo"
+    },
+    {
+      "title": "Heat the pan, then salt",
+      "narration": "Step three. Set a heavy skillet over medium-high heat, and let it warm for about two minutes. Stainless steel or cast iron gives the crispest skin. Add one tablespoon of a neutral oil, such as canola or sunflower. Wait until the oil shimmers and flows like water. Only now, season both sides of the fish with salt. Salt pulls water to the surface, so salting too early makes the skin wet again. If the oil starts to smoke, the pan is too hot, so lift it off the burner. A pan that is not hot enough is the main reason salmon sticks.",
+      "tip": "Wait for the oil to shimmer",
+      "mistake": "Salting the fish long before cooking",
+      "imageQuery": "oil shimmering stainless skillet",
+      "imagePrompt": "A stainless steel skillet on a gas burner with a thin layer of shimmering oil, a hand sprinkling salt on raw salmon fillets beside it, photorealistic, no text",
+      "media": "photo"
+    },
+    {
+      "title": "Skin side down, and press",
+      "narration": "Step four. Lay each fillet in the pan skin side down, lowering it away from you so the hot oil cannot splash your hand. You should hear a steady sizzle right away. As the skin hits the heat, it shrinks, and the fillet curls up at the edges. So press gently on top of each fillet with a flat spatula for about ten seconds. This keeps the whole skin flat against the pan, so it browns evenly. Then let go, and leave space between the fillets. Do not move them, because the skin releases by itself once it is crisp. Next comes the part where patience pays.",
+      "tip": "Press for ten seconds so the skin stays flat",
+      "mistake": "Letting the fillet curl away from the pan",
+      "imageQuery": "spatula pressing salmon fillet pan",
+      "imagePrompt": "A flat metal spatula pressing down on a salmon fillet lying skin side down in a stainless steel skillet, oil sizzling, close-up, photorealistic, no text",
+      "media": "photo"
+    },
+    {
+      "title": "Cook mostly on the skin",
+      "narration": "Step five. Leave the salmon skin side down for most of the cooking, about four to six minutes depending on thickness. Keep the heat at medium-high, or turn it down a little if the oil smokes. Watch the side of the fillet. The flesh turns from dark, glossy orange to pale, opaque pink, and that color slowly climbs upward. When it has climbed about three quarters of the way up, the fish is ready to flip. The skin protects the flesh from the harsh heat, so the inside stays moist. If the fillet still sticks when you nudge it, give it another minute. Never force it.",
+      "tip": "Watch the color climb up the side",
+      "mistake": "Flipping before the skin releases",
+      "imageQuery": "salmon cooking skin side down pan",
+      "imagePrompt": "Side view of a salmon fillet cooking skin side down in a stainless steel skillet, the lower part of the flesh pale pink and the top still dark orange, photorealistic, no text",
+      "media": "photo"
+    },
+    {
+      "title": "Flip once and finish",
+      "narration": "Step six. Slide a thin spatula under the skin and turn each fillet over, just once. The skin should be golden brown and crisp. Now cook the flesh side for only one to two minutes. That short finish is enough, because most of the cooking is already done. If you like, add a small knob of butter, and spoon it over the fish as it foams. You may see white beads on the surface. That is albumin, a harmless protein, and more of it appears when salmon cooks too hot or too long. Take the pan off the heat. Now check that the fish is cooked through.",
+      "tip": "One flip, then one to two minutes",
+      "mistake": "Flipping the fillet again and again",
+      "imageQuery": "flipped salmon crispy skin pan",
+      "imagePrompt": "A spatula turning a salmon fillet in a stainless steel skillet, showing golden brown crisp skin on top, photorealistic, no text",
+      "media": "photo"
+    },
+    {
+      "title": "Check, rest and serve",
+      "narration": "Step seven. Push an instant-read thermometer into the thickest part of a fillet, from the side. The USDA recommends cooking fish to 145 degrees Fahrenheit, or 63 degrees Celsius. No thermometer? Press the thickest part with a fork. Cooked salmon is opaque all the way through, and it flakes easily. Move the fillets to a warm plate, skin side up, so the skin stays crisp. Let them rest for two to three minutes, and the juices settle back into the flesh. Then serve with a squeeze of lemon. Never pour sauce over the skin, or it turns soft again.",
+      "tip": "145°F (63°C) in the thickest part",
+      "mistake": "Pouring sauce over the crisp skin",
+      "imageQuery": "salmon fillet thermometer plate lemon",
+      "imagePrompt": "A cooked salmon fillet with crisp golden skin facing up on a white plate with a lemon wedge, a fork flaking the opaque pink flesh, photorealistic, no text",
+      "media": "photo"
+    }
+  ],
+  "bonus": [
+    {
+      "label": "NOT WORKING?",
+      "title": "Fix stuck skin and dry salmon",
+      "narration": "Most salmon problems have a simple cause. If the skin sticks, the pan was not hot enough, or you tried to flip too soon, so wait another minute. If the skin is soft, the fillet was still wet, so dry it harder next time. If the outside burns before the center cooks, lower the heat to medium. And if lots of white albumin appears, cook a little more gently next time.",
+      "tip": "Stuck skin usually needs one more minute",
+      "imageQuery": "salmon skin stuck to pan spatula",
+      "imagePrompt": "A spatula lifting a salmon fillet whose skin is partly stuck to a stainless steel skillet, close-up. Photorealistic photograph for a home how-to video. Warm kitchen, soft daylight. Adult hands, no face visible. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
+    },
+    {
+      "label": "GO FURTHER",
+      "title": "Add a quick pan sauce",
+      "narration": "Once the salmon is resting, the pan is ready for a quick sauce. Pour off most of the oil, and lower the heat. Add a knob of butter, a crushed garlic clove and a squeeze of lemon, and stir for thirty seconds. Spoon it around the fish, not over the skin. You can also rub the flesh side with spices before cooking. Skinless fillets work too, but flip them halfway through.",
+      "tip": "Sauce around the fish, not on the skin",
+      "imageQuery": "lemon butter garlic sauce skillet",
+      "imagePrompt": "Foaming butter with a crushed garlic clove and a lemon half in a stainless steel skillet, a spoon stirring, close-up. Photorealistic photograph for a home how-to video. Warm kitchen, soft daylight. Adult hands, no face visible. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
+    },
+    {
+      "label": "KEEP IT FRESH",
+      "title": "Store leftover salmon safely",
+      "narration": "Cooked salmon keeps well if you chill it quickly. Put leftovers in a sealed container in the fridge within two hours of cooking. Eat them within three to four days. The skin will not stay crisp, so flake the cold fish into a salad, a rice bowl or a sandwich instead. To reheat, warm it gently in a low oven or a covered pan until steaming hot, so it does not dry out.",
+      "tip": "Fridge within 2 hours, eat within 3 to 4 days",
+      "imageQuery": "cooked salmon glass container fridge",
+      "imagePrompt": "A cooked salmon fillet in a clear glass container with a lid on a refrigerator shelf. Photorealistic photograph for a home how-to video. Warm kitchen, soft daylight. Adult hands, no face visible. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
+    }
+  ],
+  "mistakesToAvoid": {
+    "narration": "Here are three mistakes to avoid. First, a wet fillet in a pan that is not hot yet. That is what makes the skin soft and stuck. Second, moving the fish or flipping it too soon. Let the skin release by itself, and flip only once. And third, overcooking. Salmon dries out fast, so check it early and take it off the heat on time.",
+    "items": [
+      "A wet fillet in a lukewarm pan",
+      "Moving or flipping it too soon",
+      "Cooking it until it's dry"
+    ]
+  },
+  "recap": {
+    "narration": "Let's recap. Pick even, skin-on fillets. Pat the skin dry. Heat the pan, then salt. Lay the fish skin side down, and press. Cook mostly on the skin. Flip once and finish. Check, rest and serve. Seven steps, about ten minutes at the stove, and salmon with crisp skin and a moist center.",
+    "items": [
+      "Pick even, skin-on fillets",
+      "Pat the skin dry",
+      "Heat the pan, then salt",
+      "Skin side down, and press",
+      "Cook mostly on the skin",
+      "Flip once and finish",
+      "Check, rest and serve"
+    ]
+  },
+  "outro": "That's how you cook salmon in a pan, with crisp skin and a moist center. If this helped, subscribe to WikiTube, because we publish new how-tos every week. Tell us in the comments what you serve with your salmon, and what we should explain next. See you in the next one.",
+  "metadata": {
+    "title": "How to Cook Salmon in a Pan (Crispy Skin, Never Dry)",
+    "description": "How to cook salmon in a pan with crispy skin and a moist center, step by step, even if you have never cooked fish before. In this video you'll learn how to pick even, skin-on fillets, pat the skin completely dry, heat the pan until the oil shimmers and salt just before cooking, lay the fish skin side down and press it with a spatula for about ten seconds so the skin stays flat, cook it mostly on the skin side for four to six minutes while the color climbs up the side, flip it once and finish for one to two minutes, then check it, rest it and serve it.\n\nYou'll also see what the white stuff on cooked salmon is (albumin, a harmless protein), how to tell when salmon is done with or without a thermometer (the USDA recommends 145°F / 63°C in the thickest part, or flesh that is opaque and flakes easily with a fork), how to fix skin that sticks, how to make a quick lemon butter pan sauce, and how to store leftovers safely.\n\nYou'll need: two skin-on salmon fillets, a heavy skillet, neutral cooking oil, a flat spatula, paper towels and salt.\n\nWikiTube publishes new step-by-step how-to videos every week. Subscribe so you don't miss the next one.",
+    "tags": [
+      "how to cook salmon in a pan",
+      "pan seared salmon",
+      "crispy skin salmon",
+      "how to cook salmon",
+      "salmon fillet recipe",
+      "pan fried salmon",
+      "how to tell when salmon is done",
+      "white stuff on salmon",
+      "salmon for beginners",
+      "easy dinner",
+      "how to",
+      "wikitube"
+    ],
+    "thumbnailTitle": "CRISPY SKIN SALMON",
+    "chapters": "auto",
+    "localizations": {
+      "es": {
+        "title": "Cómo cocinar salmón a la sartén (piel crujiente, nunca seco)",
+        "description": "Cómo cocinar salmón a la sartén con la piel crujiente y el centro jugoso, paso a paso. En este vídeo aprenderás a elegir filetes con piel del mismo grosor, secar bien la piel, calentar la sartén hasta que el aceite brille y salar justo antes de cocinar, poner el pescado con la piel hacia abajo y presionarlo unos diez segundos con la espátula, cocinarlo casi todo el tiempo por el lado de la piel, darle la vuelta una sola vez y comprobar el punto: 63 °C (145 °F) en la parte más gruesa, o carne opaca que se separa fácilmente con un tenedor.\n\nWikiTube publica nuevos tutoriales paso a paso cada semana. Suscríbete para no perderte el siguiente."
+      },
+      "pt": {
+        "title": "Como fazer salmão na frigideira (pele crocante, nunca seco)",
+        "description": "Como fazer salmão na frigideira com a pele crocante e o centro suculento, passo a passo. Neste vídeo você aprende a escolher filés com pele da mesma espessura, secar bem a pele, aquecer a frigideira até o óleo brilhar e salgar só na hora de cozinhar, colocar o peixe com a pele para baixo e pressionar por cerca de dez segundos com a espátula, cozinhar quase o tempo todo do lado da pele, virar uma única vez e conferir o ponto: 63 °C (145 °F) na parte mais grossa, ou carne opaca que se solta facilmente com um garfo.\n\nA WikiTube publica novos tutoriais passo a passo toda semana. Inscreva-se para não perder o próximo."
+      },
+      "fr": {
+        "title": "Comment cuire le saumon à la poêle (peau croustillante, jamais sec)",
+        "description": "Comment cuire le saumon à la poêle avec une peau croustillante et un cœur moelleux, étape par étape. Dans cette vidéo, apprenez à choisir des pavés avec la peau de même épaisseur, à bien sécher la peau, à chauffer la poêle jusqu'à ce que l'huile ondule et à saler juste avant la cuisson, à poser le poisson côté peau et à l'appuyer une dizaine de secondes avec la spatule, à le cuire presque entièrement côté peau, à ne le retourner qu'une seule fois et à vérifier la cuisson : 63 °C (145 °F) au plus épais, ou une chair opaque qui se détache facilement à la fourchette.\n\nWikiTube publie de nouveaux tutoriels pas à pas chaque semaine. Abonnez-vous pour ne pas manquer le prochain."
+      },
+      "de": {
+        "title": "Lachs in der Pfanne braten (knusprige Haut, nie trocken)",
+        "description": "Lachs in der Pfanne braten, mit knuspriger Haut und saftigem Kern, Schritt für Schritt. In diesem Video lernst du, gleich dicke Filets mit Haut auszuwählen, die Haut gründlich trocken zu tupfen, die Pfanne zu erhitzen, bis das Öl schimmert, und erst kurz vor dem Braten zu salzen, den Fisch mit der Hautseite nach unten einzulegen und etwa zehn Sekunden mit dem Pfannenwender anzudrücken, ihn fast die ganze Zeit auf der Hautseite zu braten, nur einmal zu wenden und den Gargrad zu prüfen: 63 °C (145 °F) an der dicksten Stelle oder undurchsichtiges Fleisch, das sich mit der Gabel leicht teilen lässt.\n\nWikiTube veröffentlicht jede Woche neue Schritt-für-Schritt-Anleitungen. Abonniere den Kanal, um die nächste nicht zu verpassen."
+      },
+      "hi": {
+        "title": "पैन में सैल्मन कैसे पकाएं (कुरकुरी त्वचा, कभी सूखा नहीं)",
+        "description": "पैन में सैल्मन कैसे पकाएं, कुरकुरी त्वचा और नरम, रसीले बीच के साथ, स्टेप-बाय-स्टेप। इस वीडियो में सीखें: एक जैसी मोटाई वाले त्वचा सहित फ़िले चुनना, त्वचा को अच्छी तरह सुखाना, पैन को तब तक गरम करना जब तक तेल चमकने न लगे और पकाने से ठीक पहले नमक लगाना, मछली को त्वचा वाली तरफ़ से नीचे रखकर स्पैचुला से लगभग दस सेकंड दबाना, ज़्यादातर समय त्वचा वाली तरफ़ पकाना, सिर्फ़ एक बार पलटना और जाँचना कि मछली पक गई है: सबसे मोटे हिस्से में 63 °C (145 °F), या अपारदर्शी मांस जो काँटे से आसानी से अलग हो जाए।\n\nWikiTube हर हफ़्ते नए स्टेप-बाय-स्टेप ट्यूटोरियल प्रकाशित करता है। अगला वीडियो न छूटे, इसलिए सब्सक्राइब करें।"
+      },
+      "it": {
+        "title": "Come cuocere il salmone in padella (pelle croccante, mai asciutto)",
+        "description": "Come cuocere il salmone in padella con la pelle croccante e il cuore morbido, passo dopo passo. In questo video impari a scegliere filetti con la pelle dello stesso spessore, ad asciugare bene la pelle, a scaldare la padella finché l'olio brilla e a salare solo poco prima della cottura, a mettere il pesce dal lato della pelle e a premerlo per circa dieci secondi con la spatola, a cuocerlo quasi sempre dal lato della pelle, a girarlo una sola volta e a controllare la cottura: 63 °C (145 °F) nel punto più spesso, oppure una polpa opaca che si sfalda facilmente con la forchetta.\n\nWikiTube pubblica nuovi tutorial passo passo ogni settimana. Iscriviti per non perdere il prossimo."
+      },
+      "ja": {
+        "title": "フライパンで焼くサーモン（皮はパリッと、中はしっとり）",
+        "description": "フライパンでサーモンを焼く方法を、手順ごとに解説します。皮はパリッと、中はしっとり仕上がります。厚みのそろった皮つきの切り身を選ぶ、皮の水気をしっかり拭き取る、油がゆらめくまでフライパンを熱し、焼く直前に塩をふる、皮を下にして入れ、フライ返しで約10秒押さえる、ほとんどの時間を皮の面で焼く、返すのは一度だけ、最後に火の通りを確認する（いちばん厚い部分で63℃、または身が不透明になりフォークで簡単にほぐれる状態）。\n\nWikiTubeでは毎週、新しいステップバイステップのハウツー動画を公開しています。次の動画を見逃さないよう、チャンネル登録をお願いします。"
+      },
+      "id": {
+        "title": "Cara Memasak Salmon di Wajan (Kulit Renyah, Tidak Kering)",
+        "description": "Cara memasak salmon di wajan dengan kulit renyah dan bagian tengah yang lembap, langkah demi langkah. Dalam video ini Anda akan belajar memilih fillet berkulit dengan ketebalan yang sama, mengeringkan kulit dengan baik, memanaskan wajan sampai minyak berkilau dan memberi garam tepat sebelum memasak, meletakkan ikan dengan sisi kulit di bawah dan menekannya sekitar sepuluh detik dengan spatula, memasaknya hampir sepanjang waktu di sisi kulit, membaliknya satu kali saja, lalu memeriksa kematangannya: 63 °C (145 °F) di bagian paling tebal, atau daging yang buram dan mudah terlepas dengan garpu.\n\nWikiTube menerbitkan tutorial langkah demi langkah baru setiap minggu. Subscribe agar tidak ketinggalan video berikutnya."
+      }
+    }
+  },
+  "short": {
+    "title": "Stop flipping your salmon #shorts",
+    "description": "Salmon only needs one flip: cook it mostly on the skin side, then finish for a minute or two. Full 7-step guide on the channel. #salmon #cooking #howto",
+    "hook": "Stop flipping your salmon. It only needs one turn.",
+    "punch": "One flip only",
+    "steps": [
+      {
+        "title": "Skin side down",
+        "narration": "One. Pat the skin dry, then lay it skin side down in hot, shimmering oil."
+      },
+      {
+        "title": "Press, then wait",
+        "narration": "Two. Press for ten seconds, then leave it alone for four to six minutes."
+      },
+      {
+        "title": "Flip just once",
+        "narration": "Three. Flip once, and finish the flesh side for one to two minutes."
+      }
+    ],
+    "cta": "Full guide on the channel."
+  },
+  "short2": {
+    "kind": "mistake",
+    "title": "Don't put wet salmon in the pan #shorts",
+    "description": "A wet fillet steams in the pan instead of searing, and the skin turns soft and sticks. Dry it very well with paper towels first. Full 7-step guide on the channel. #salmon #cooking #howto",
+    "headline": "Wet salmon in the pan",
+    "hook": "Don't put wet salmon in the pan.",
+    "shot": "short2-hook.jpg",
+    "beats": [
+      {
+        "label": "Why it fails",
+        "title": "It steams, not sears",
+        "narration": "A wet fillet steams in the pan instead of searing, and the skin turns soft and sticks.",
+        "shot": "2-4"
+      },
+      {
+        "label": "Do this instead",
+        "title": "Pat the skin dry",
+        "narration": "Dry the fillets very well with paper towels, and press firmly on the skin.",
+        "shot": "2-1"
+      }
+    ],
+    "cta": "The full seven-step guide is on the channel."
+  }
+}

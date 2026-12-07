@@ -1,0 +1,151 @@
+{
+ "extras": {
+  "intro": {
+   "pose": "chef",
+   "diagram": "egg-pot",
+   "title": "What makes a perfect boiled egg",
+   "mode": "boil",
+   "chips": [
+    {"on": "boiling", "label": "Boiling water first", "sub": "same timing every time", "mode": "boil"},
+    {"on": "six", "label": "Six minutes", "sub": "a jammy yolk", "mode": "timer"},
+    {"on": "twelve", "label": "Up to twelve", "sub": "a firm yolk", "mode": "timer"},
+    {"on": "ice", "label": "Ice bath", "sub": "stops the cooking", "mode": "ice"},
+    {"on": "shell", "label": "Loose shell", "sub": "easier to peel", "mode": "peel"}
+   ],
+   "gags": []
+  },
+  "step-1": {
+   "ticks": [
+    {"shot": 8, "on": "bowl", "label": "Ice bath ready"}
+   ],
+   "facts": [],
+   "cards": [
+    {"shot": 4, "on": "fresh", "kind": "avoid", "title": "Avoid", "text": "Very fresh eggs: they are harder to peel.", "dur": 4.4}
+   ],
+   "gags": [
+    {"shot": 7, "on": "Crowded", "pose": "no", "side": "left", "dur": 2.8}
+   ],
+   "diagrams": []
+  },
+  "step-2": {
+   "ticks": [],
+   "facts": [
+    {"shot": 1, "on": "cover", "kind": "measure", "big": "1 inch", "small": "of water above the eggs", "dur": 4.0}
+   ],
+   "cards": [
+    {"shot": 5, "on": "heat", "kind": "why", "title": "Why it works", "text": "A hot start helps the white release later.", "dur": 4.4}
+   ],
+   "gags": [
+    {"shot": 6, "on": "salt", "pose": "no", "side": "left", "dur": 2.8}
+   ],
+   "diagrams": [
+    {"shot": 3, "on": "boiling", "name": "egg-pot", "mode": "boil", "title": "Why boil the water first", "dur": 4.8}
+   ]
+  },
+  "step-3": {
+   "ticks": [
+    {"shot": 2, "on": "slotted", "label": "Slotted spoon"}
+   ],
+   "facts": [],
+   "cards": [
+    {"shot": 4, "on": "drop", "kind": "avoid", "title": "Avoid", "text": "Dropping eggs in: they crack on the bottom.", "dur": 4.4}
+   ],
+   "gags": [
+    {"shot": 5, "on": "bottom", "pose": "panic", "side": "left", "dur": 2.8}
+   ],
+   "diagrams": []
+  },
+  "step-4": {
+   "ticks": [],
+   "facts": [
+    {"shot": 4, "on": "jammy", "kind": "timer", "big": "6–7 min", "small": "soft, jammy center", "dur": 4.0},
+    {"shot": 5, "on": "fully", "kind": "timer", "big": "10–12 min", "small": "fully hard-cooked yolk", "dur": 4.0}
+   ],
+   "cards": [
+    {"shot": 3, "on": "boil", "kind": "avoid", "title": "Avoid", "text": "A hard boil: it can crack the shells.", "dur": 4.4}
+   ],
+   "gags": [],
+   "diagrams": [
+    {"shot": 6, "on": "vary", "name": "egg-pot", "mode": "timer", "title": "The timer decides the yolk", "dur": 4.8}
+   ]
+  },
+  "step-5": {
+   "ticks": [],
+   "facts": [
+    {"shot": 2, "on": "there", "kind": "timer", "big": "5 min +", "small": "in ice water, at least", "dur": 4.0}
+   ],
+   "cards": [
+    {"shot": 7, "on": "firms", "kind": "why", "title": "Why it works", "text": "A cold egg pulls away from its shell.", "dur": 4.4}
+   ],
+   "gags": [],
+   "diagrams": [
+    {"shot": 3, "on": "cold", "name": "egg-pot", "mode": "ice", "title": "The ice bath stops the cooking", "dur": 4.8},
+    {"shot": 5, "on": "how", "name": "egg-pot", "mode": "ring", "title": "Where the green ring comes from", "dur": 4.8}
+   ]
+  },
+  "step-6": {
+   "ticks": [
+    {"shot": 2, "on": "roll", "label": "Light pressure"}
+   ],
+   "facts": [],
+   "cards": [
+    {"shot": 4, "on": "press", "kind": "avoid", "title": "Avoid", "text": "Pressing hard: you dent the white.", "dur": 4.4},
+    {"shot": 5, "on": "pieces", "kind": "why", "title": "Why it works", "text": "Shell and membrane come off in long strips.", "dur": 4.4}
+   ],
+   "gags": [],
+   "diagrams": []
+  },
+  "step-7": {
+   "ticks": [],
+   "facts": [],
+   "cards": [
+    {"shot": 6, "on": "water", "kind": "why", "title": "Why it works", "text": "Water slips between membrane and white.", "dur": 4.4}
+   ],
+   "gags": [
+    {"shot": 8, "on": "half", "pose": "chef", "side": "left", "dur": 2.8}
+   ],
+   "diagrams": [
+    {"shot": 2, "on": "air", "name": "egg-pot", "mode": "peel", "title": "Start at the air pocket", "dur": 4.8}
+   ]
+  },
+  "step-8": {
+   "ticks": [],
+   "facts": [],
+   "cards": [
+    {"shot": 3, "on": "older", "kind": "why", "title": "Why it works", "text": "Older eggs and a longer chill peel cleaner.", "dur": 4.4}
+   ],
+   "gags": [],
+   "diagrams": []
+  },
+  "step-9": {
+   "ticks": [],
+   "facts": [
+    {"shot": 2, "on": "Six", "kind": "timer", "big": "6 min", "small": "soft center, still runs a little", "dur": 4.0},
+    {"shot": 5, "on": "Twelve", "kind": "timer", "big": "12 min", "small": "fully firm, pale yolk", "dur": 4.0}
+   ],
+   "cards": [],
+   "gags": [
+    {"shot": 6, "on": "test", "pose": "idea", "side": "left", "dur": 2.8}
+   ],
+   "diagrams": []
+  },
+  "step-10": {
+   "ticks": [],
+   "facts": [
+    {"shot": 2, "on": "fridge", "kind": "timer", "big": "2 hours", "small": "into the fridge after cooking", "dur": 4.0},
+    {"shot": 4, "on": "keep", "kind": "timer", "big": "1 week", "small": "in the fridge, at most", "dur": 4.0}
+   ],
+   "cards": [],
+   "gags": [
+    {"shot": 6, "on": "runny", "pose": "thumbs", "side": "left", "dur": 2.8}
+   ],
+   "diagrams": []
+  }
+ },
+ "shots": {},
+ "short": [
+  "3-2",
+  "4-4",
+  "5-1"
+ ]
+}

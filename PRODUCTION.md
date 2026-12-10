@@ -104,3 +104,9 @@ Objectif : première étape avant 0 min 55 (elle arrivait à 1 min 36). `data/br
 - Non fait : les 8 Shorts autonomes « Stop… / Don't… » par semaine (pas de format dans le dépôt), la « vidéo associée » des Shorts dans Studio, le relevé du taux de clic à J+2.
 - Piège `release-assets` (07/12) : avec le clone partiel du §9, vérifier AVANT de pousser que `git ls-tree --name-only HEAD | wc -l` compte bien tous les épisodes. Si l'index est vide au moment du commit, le commit retire tous les autres dossiers de la pointe de la branche et la mise en ligne échoue (`ENOENT …/build`). Réparation sans rien renvoyer : `(git ls-tree <dernier bon commit>; git ls-tree HEAD) | sort -k4 -u | git mktree --missing`, puis `git commit-tree <arbre> -p HEAD -p <dernier bon commit>` (les deux parents sont nécessaires, sinon git renvoie 3 Go) et pousser ce commit.
 - Le workflow de mise en ligne ne se relance que par une modification de `publish/queue.json`.
+
+## 13. Passage du 10/12/2026
+- Programmé : chou (`2026-12-18-cook-cabbage`, « How to Cook Cabbage 3 Easy Ways (No Mush, No Smell) », vidIQ 93 contre 87 et 89) le mercredi 16/12. Sujet tiré du Doc « sujets à faible concurrence » (45 400 recherches, concurrence 20). Prochain jour libre : vendredi 18/12. Candidats cuisine du même Doc : cook fish (70 500 / 30), sweet potatoes in air fryer (19 500 / 14), quinoa (22 500 / 35, en hausse), sirloin steak (25 200 / 29).
+- Dossier `wikitube-shots` : pas connecté au départ de la tâche planifiée, la demande d'accès (`device_request_folder_access`) a été accordée automatiquement.
+- Gemini du 10/12 : 65 images avant « Limite atteinte » (réinitialisation 1 h plus tard), puis 21 de plus sans blocage. Deux onglets en parallèle ; une réponse « I seem to be encountering an error » bloque l'onglet jusqu'au délai : la boucle doit la détecter et relancer tout de suite.
+- Les appels `sleep` lancés en parallèle dans une même réponse s'exécutent en même temps (ils ne s'additionnent pas).

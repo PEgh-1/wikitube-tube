@@ -1,0 +1,345 @@
+{
+  "kind": "short",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "totalSec": 16.733333333333334,
+  "durationInFrames": 502,
+  "scenes": [
+    {
+      "type": "short2-hook",
+      "kind": "mistake",
+      "title": "Crowded cabbage",
+      "image": {
+        "key": "short2-hook.jpg",
+        "kind": "photo",
+        "width": 1080,
+        "height": 1920,
+        "provider": "gemini-web",
+        "file": "assets/2026-12-18-cook-cabbage/images/short2-hook.jpg",
+        "focus": null
+      },
+      "start": 0,
+      "duration": 2.433333333333333,
+      "segments": [
+        {
+          "id": "short2-hook",
+          "file": "assets/2026-12-18-cook-cabbage/audio/short2-hook.mp3",
+          "at": 0,
+          "duration": 2.089796,
+          "words": [
+            {
+              "w": "Don't",
+              "s": 0,
+              "e": 0.255
+            },
+            {
+              "w": "crowd",
+              "s": 0.302,
+              "e": 0.58
+            },
+            {
+              "w": "your",
+              "s": 0.615,
+              "e": 0.731
+            },
+            {
+              "w": "cabbage",
+              "s": 0.778,
+              "e": 1.207
+            },
+            {
+              "w": "in",
+              "s": 1.242,
+              "e": 1.3
+            },
+            {
+              "w": "the",
+              "s": 1.347,
+              "e": 1.416
+            },
+            {
+              "w": "pan.",
+              "s": 1.451,
+              "e": 2.09
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "short2-beat",
+      "kind": "mistake",
+      "index": 1,
+      "total": 2,
+      "label": "Why it fails",
+      "title": "It steams, not browns",
+      "image": {
+        "key": "step-4",
+        "query": "sauteed cabbage skillet golden",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a wide shiny stainless steel skillet crammed with a high mountain of pale cabbage ribbons, steam rising, no browning at all, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dusty-rose pink cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "assets/2026-12-18-cook-cabbage/images/step-4-8.jpg",
+        "kind": "photo",
+        "width": 1920,
+        "height": 1080,
+        "provider": "gemini-web",
+        "credit": null,
+        "text": "A crowded pan steams the cabbage instead of browning it.",
+        "wordStart": 78,
+        "focus": null,
+        "notes": null,
+        "fx": null,
+        "punchOn": null,
+        "compareFile": null,
+        "compareLabels": null
+      },
+      "start": 2.433333333333333,
+      "duration": 3.8,
+      "segments": [
+        {
+          "id": "short2-beat-1",
+          "file": "assets/2026-12-18-cook-cabbage/audio/short2-beat-1.mp3",
+          "at": 2.433333333333333,
+          "duration": 3.436553,
+          "words": [
+            {
+              "w": "A",
+              "s": 0,
+              "e": 0.081
+            },
+            {
+              "w": "crowded",
+              "s": 0.151,
+              "e": 0.522
+            },
+            {
+              "w": "pan",
+              "s": 0.569,
+              "e": 0.917
+            },
+            {
+              "w": "steams",
+              "s": 1.033,
+              "e": 1.463
+            },
+            {
+              "w": "the",
+              "s": 1.532,
+              "e": 1.602
+            },
+            {
+              "w": "cabbage",
+              "s": 1.637,
+              "e": 2.078
+            },
+            {
+              "w": "instead",
+              "s": 2.124,
+              "e": 2.496
+            },
+            {
+              "w": "of",
+              "s": 2.531,
+              "e": 2.577
+            },
+            {
+              "w": "browning",
+              "s": 2.647,
+              "e": 3.042
+            },
+            {
+              "w": "it.",
+              "s": 3.088,
+              "e": 3.436
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "short2-beat",
+      "kind": "mistake",
+      "index": 2,
+      "total": 2,
+      "label": "Do this instead",
+      "title": "Two batches, wide pan",
+      "image": {
+        "key": "step-4",
+        "query": "sauteed cabbage skillet golden",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: close-up of green cabbage ribbons in a shiny stainless steel skillet with golden brown patches at the edges, a wooden spoon resting on the rim of the pan. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dusty-rose pink cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "assets/2026-12-18-cook-cabbage/images/step-4-5.jpg",
+        "kind": "photo",
+        "width": 1920,
+        "height": 1080,
+        "provider": "gemini-web",
+        "credit": null,
+        "text": "Leave it alone for a minute or two, then stir, so it can brown at the edges.",
+        "wordStart": 42,
+        "focus": null,
+        "notes": null,
+        "fx": null,
+        "punchOn": null,
+        "compareFile": null,
+        "compareLabels": null
+      },
+      "start": 6.233333333333333,
+      "duration": 6.766666666666667,
+      "segments": [
+        {
+          "id": "short2-beat-2",
+          "file": "assets/2026-12-18-cook-cabbage/audio/short2-beat-2.mp3",
+          "at": 6.233333333333333,
+          "duration": 6.408707,
+          "words": [
+            {
+              "w": "Use",
+              "s": 0,
+              "e": 0.232
+            },
+            {
+              "w": "a",
+              "s": 0.255,
+              "e": 0.29
+            },
+            {
+              "w": "wide",
+              "s": 0.348,
+              "e": 0.65
+            },
+            {
+              "w": "skillet,",
+              "s": 0.685,
+              "e": 1.243
+            },
+            {
+              "w": "add",
+              "s": 1.521,
+              "e": 1.811
+            },
+            {
+              "w": "the",
+              "s": 1.846,
+              "e": 1.916
+            },
+            {
+              "w": "cabbage",
+              "s": 1.962,
+              "e": 2.38
+            },
+            {
+              "w": "in",
+              "s": 2.427,
+              "e": 2.508
+            },
+            {
+              "w": "two",
+              "s": 2.578,
+              "e": 2.752
+            },
+            {
+              "w": "batches,",
+              "s": 2.822,
+              "e": 3.448
+            },
+            {
+              "w": "and",
+              "s": 3.727,
+              "e": 3.901
+            },
+            {
+              "w": "leave",
+              "s": 3.994,
+              "e": 4.192
+            },
+            {
+              "w": "it",
+              "s": 4.226,
+              "e": 4.284
+            },
+            {
+              "w": "alone",
+              "s": 4.319,
+              "e": 4.714
+            },
+            {
+              "w": "until",
+              "s": 4.772,
+              "e": 5.062
+            },
+            {
+              "w": "the",
+              "s": 5.12,
+              "e": 5.19
+            },
+            {
+              "w": "edges",
+              "s": 5.283,
+              "e": 5.631
+            },
+            {
+              "w": "brown.",
+              "s": 5.701,
+              "e": 6.409
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "short-cta",
+      "start": 13,
+      "duration": 3.7333333333333334,
+      "segments": [
+        {
+          "id": "short2-cta",
+          "file": "assets/2026-12-18-cook-cabbage/audio/short2-cta.mp3",
+          "at": 13,
+          "duration": 2.739955,
+          "words": [
+            {
+              "w": "The",
+              "s": 0,
+              "e": 0.116
+            },
+            {
+              "w": "full",
+              "s": 0.197,
+              "e": 0.453
+            },
+            {
+              "w": "seven-step",
+              "s": 0.546,
+              "e": 1.137
+            },
+            {
+              "w": "guide",
+              "s": 1.207,
+              "e": 1.59
+            },
+            {
+              "w": "is",
+              "s": 1.637,
+              "e": 1.753
+            },
+            {
+              "w": "on",
+              "s": 1.822,
+              "e": 1.938
+            },
+            {
+              "w": "the",
+              "s": 1.996,
+              "e": 2.066
+            },
+            {
+              "w": "channel.",
+              "s": 2.101,
+              "e": 2.739
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "chapters": []
+}

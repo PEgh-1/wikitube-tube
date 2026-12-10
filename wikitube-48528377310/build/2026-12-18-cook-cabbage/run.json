@@ -1,0 +1,42 @@
+{
+  "startedAt": "2026-12-10T10:46:48.860Z",
+  "mock": false,
+  "skipUpload": true,
+  "steps": [
+    {
+      "id": "generate",
+      "status": "ok",
+      "seconds": 0
+    },
+    {
+      "id": "tts",
+      "status": "ok",
+      "seconds": 0
+    },
+    {
+      "id": "images",
+      "status": "ok",
+      "seconds": 0
+    },
+    {
+      "id": "render",
+      "status": "ok",
+      "seconds": 1134
+    },
+    {
+      "id": "srt",
+      "status": "skipped"
+    },
+    {
+      "id": "qc",
+      "status": "skipped"
+    },
+    {
+      "id": "upload",
+      "status": "skipped"
+    }
+  ],
+  "ok": true,
+  "finishedAt": "2026-12-10T11:05:43.128Z",
+  "episodeId": "2026-12-18-cook-cabbage"
+}

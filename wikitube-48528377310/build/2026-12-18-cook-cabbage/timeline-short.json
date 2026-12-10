@@ -1,0 +1,464 @@
+{
+  "kind": "short",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "totalSec": 27,
+  "durationInFrames": 810,
+  "scenes": [
+    {
+      "type": "short-hook",
+      "title": "How to Cook Cabbage",
+      "punch": "Roast it",
+      "image": {
+        "key": "hero",
+        "query": "roasted cabbage wedge golden edges",
+        "prompt": "A white plate with a roasted green cabbage wedge with deep golden brown crisp edges beside a small pile of golden sautéed cabbage ribbons and a lemon wedge, a fork lifting a piece, soft daylight, shallow depth of field, photorealistic, no text",
+        "file": "assets/2026-12-18-cook-cabbage/images/hero.jpg",
+        "kind": "photo",
+        "width": 1920,
+        "height": 1080,
+        "provider": "gemini-web",
+        "credit": null
+      },
+      "start": 0,
+      "duration": 5,
+      "segments": [
+        {
+          "id": "short-hook",
+          "file": "assets/2026-12-18-cook-cabbage/audio/short-hook.mp3",
+          "at": 0,
+          "duration": 4.643991,
+          "words": [
+            {
+              "w": "Stop",
+              "s": 0,
+              "e": 0.36
+            },
+            {
+              "w": "boiling",
+              "s": 0.476,
+              "e": 0.906
+            },
+            {
+              "w": "your",
+              "s": 0.964,
+              "e": 1.08
+            },
+            {
+              "w": "cabbage",
+              "s": 1.138,
+              "e": 1.556
+            },
+            {
+              "w": "for",
+              "s": 1.59,
+              "e": 1.73
+            },
+            {
+              "w": "ages.",
+              "s": 1.799,
+              "e": 2.415
+            },
+            {
+              "w": "That's",
+              "s": 2.856,
+              "e": 3.123
+            },
+            {
+              "w": "where",
+              "s": 3.158,
+              "e": 3.309
+            },
+            {
+              "w": "the",
+              "s": 3.332,
+              "e": 3.402
+            },
+            {
+              "w": "smell",
+              "s": 3.46,
+              "e": 3.715
+            },
+            {
+              "w": "comes",
+              "s": 3.785,
+              "e": 4.029
+            },
+            {
+              "w": "from.",
+              "s": 4.087,
+              "e": 4.644
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "short-step",
+      "index": 1,
+      "total": 3,
+      "title": "Wedges, core on",
+      "image": {
+        "key": "step-3",
+        "query": "roasted cabbage wedges baking sheet",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a silicone brush brushing golden oil onto the cut face of a green cabbage wedge on a baking sheet, a small bowl of coarse salt and a pepper mill beside it. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dusty-rose pink cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "assets/2026-12-18-cook-cabbage/images/step-3-2.jpg",
+        "kind": "photo",
+        "width": 1920,
+        "height": 1080,
+        "provider": "gemini-web",
+        "credit": null,
+        "text": "Brush the cut sides of each wedge with oil, and sprinkle on salt and pepper.",
+        "wordStart": 12,
+        "focus": null,
+        "notes": null,
+        "fx": null,
+        "punchOn": null,
+        "compareFile": null,
+        "compareLabels": null
+      },
+      "start": 5,
+      "duration": 7.966666666666667,
+      "segments": [
+        {
+          "id": "short-step-1",
+          "file": "assets/2026-12-18-cook-cabbage/audio/short-step-1.mp3",
+          "at": 5,
+          "duration": 7.616145,
+          "words": [
+            {
+              "w": "One.",
+              "s": 0,
+              "e": 0.395
+            },
+            {
+              "w": "Cut",
+              "s": 0.836,
+              "e": 1.056
+            },
+            {
+              "w": "wedges",
+              "s": 1.126,
+              "e": 1.498
+            },
+            {
+              "w": "with",
+              "s": 1.556,
+              "e": 1.707
+            },
+            {
+              "w": "the",
+              "s": 1.765,
+              "e": 1.834
+            },
+            {
+              "w": "core",
+              "s": 1.881,
+              "e": 2.136
+            },
+            {
+              "w": "on,",
+              "s": 2.194,
+              "e": 2.543
+            },
+            {
+              "w": "brush",
+              "s": 2.868,
+              "e": 3.158
+            },
+            {
+              "w": "them",
+              "s": 3.216,
+              "e": 3.367
+            },
+            {
+              "w": "with",
+              "s": 3.413,
+              "e": 3.564
+            },
+            {
+              "w": "oil,",
+              "s": 3.622,
+              "e": 4.052
+            },
+            {
+              "w": "and",
+              "s": 4.435,
+              "e": 4.597
+            },
+            {
+              "w": "roast",
+              "s": 4.714,
+              "e": 5.05
+            },
+            {
+              "w": "at",
+              "s": 5.12,
+              "e": 5.236
+            },
+            {
+              "w": "425",
+              "s": 5.329,
+              "e": 6.281
+            },
+            {
+              "w": "degrees",
+              "s": 6.327,
+              "e": 6.699
+            },
+            {
+              "w": "Fahrenheit.",
+              "s": 6.769,
+              "e": 7.616
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "short-step",
+      "index": 2,
+      "total": 3,
+      "title": "Brown edges",
+      "image": {
+        "key": "step-3",
+        "query": "roasted cabbage wedges baking sheet",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a small knife sliding easily into the core of a roasted cabbage wedge with deep brown crisp edges, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dusty-rose pink cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "assets/2026-12-18-cook-cabbage/images/step-3-5.jpg",
+        "kind": "photo",
+        "width": 1920,
+        "height": 1080,
+        "provider": "gemini-web",
+        "credit": null,
+        "text": "They are ready when the edges are deep brown, and a knife slides into the core with no effort.",
+        "wordStart": 54,
+        "focus": null,
+        "notes": null,
+        "fx": null,
+        "punchOn": null,
+        "compareFile": null,
+        "compareLabels": null
+      },
+      "start": 12.966666666666667,
+      "duration": 5.7,
+      "segments": [
+        {
+          "id": "short-step-2",
+          "file": "assets/2026-12-18-cook-cabbage/audio/short-step-2.mp3",
+          "at": 12.966666666666667,
+          "duration": 5.34059,
+          "words": [
+            {
+              "w": "Two.",
+              "s": 0,
+              "e": 0.499
+            },
+            {
+              "w": "Roast",
+              "s": 1.01,
+              "e": 1.358
+            },
+            {
+              "w": "twenty-five",
+              "s": 1.416,
+              "e": 2.043
+            },
+            {
+              "w": "to",
+              "s": 2.09,
+              "e": 2.159
+            },
+            {
+              "w": "thirty",
+              "s": 2.229,
+              "e": 2.496
+            },
+            {
+              "w": "minutes,",
+              "s": 2.554,
+              "e": 3.077
+            },
+            {
+              "w": "until",
+              "s": 3.251,
+              "e": 3.518
+            },
+            {
+              "w": "the",
+              "s": 3.564,
+              "e": 3.634
+            },
+            {
+              "w": "edges",
+              "s": 3.715,
+              "e": 4.075
+            },
+            {
+              "w": "are",
+              "s": 4.156,
+              "e": 4.319
+            },
+            {
+              "w": "deep",
+              "s": 4.377,
+              "e": 4.597
+            },
+            {
+              "w": "brown.",
+              "s": 4.679,
+              "e": 5.341
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "short-step",
+      "index": 3,
+      "total": 3,
+      "title": "Or boil briefly",
+      "image": {
+        "key": "step-6",
+        "query": "boiling cabbage pot timer",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a slotted spoon lifting bright green tender cabbage out of boiling water, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a dusty-rose pink cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "assets/2026-12-18-cook-cabbage/images/step-6-4.jpg",
+        "kind": "photo",
+        "width": 1920,
+        "height": 1080,
+        "provider": "gemini-web",
+        "credit": null,
+        "text": "Cook for just three to five minutes, until it is tender but still bright green.",
+        "wordStart": 45,
+        "focus": null,
+        "notes": null,
+        "fx": null,
+        "punchOn": null,
+        "compareFile": null,
+        "compareLabels": null
+      },
+      "start": 18.666666666666668,
+      "duration": 5.8,
+      "segments": [
+        {
+          "id": "short-step-3",
+          "file": "assets/2026-12-18-cook-cabbage/audio/short-step-3.mp3",
+          "at": 18.666666666666668,
+          "duration": 5.433469,
+          "words": [
+            {
+              "w": "Three.",
+              "s": 0,
+              "e": 0.522
+            },
+            {
+              "w": "Or",
+              "s": 0.848,
+              "e": 1.034
+            },
+            {
+              "w": "boil",
+              "s": 1.103,
+              "e": 1.428
+            },
+            {
+              "w": "chopped",
+              "s": 1.51,
+              "e": 1.835
+            },
+            {
+              "w": "cabbage",
+              "s": 1.881,
+              "e": 2.346
+            },
+            {
+              "w": "for",
+              "s": 2.392,
+              "e": 2.531
+            },
+            {
+              "w": "just",
+              "s": 2.601,
+              "e": 2.845
+            },
+            {
+              "w": "three",
+              "s": 2.914,
+              "e": 3.182
+            },
+            {
+              "w": "to",
+              "s": 3.216,
+              "e": 3.263
+            },
+            {
+              "w": "five",
+              "s": 3.332,
+              "e": 3.623
+            },
+            {
+              "w": "minutes,",
+              "s": 3.669,
+              "e": 4.192
+            },
+            {
+              "w": "then",
+              "s": 4.435,
+              "e": 4.656
+            },
+            {
+              "w": "drain",
+              "s": 4.726,
+              "e": 4.981
+            },
+            {
+              "w": "it.",
+              "s": 5.039,
+              "e": 5.434
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "short-cta",
+      "start": 24.466666666666665,
+      "duration": 2.533333333333333,
+      "segments": [
+        {
+          "id": "short-cta",
+          "file": "assets/2026-12-18-cook-cabbage/audio/short-cta.mp3",
+          "at": 24.466666666666665,
+          "duration": 1.532517,
+          "words": [
+            {
+              "w": "Full",
+              "s": 0,
+              "e": 0.244
+            },
+            {
+              "w": "guide",
+              "s": 0.302,
+              "e": 0.627
+            },
+            {
+              "w": "on",
+              "s": 0.662,
+              "e": 0.743
+            },
+            {
+              "w": "the",
+              "s": 0.789,
+              "e": 0.859
+            },
+            {
+              "w": "channel.",
+              "s": 0.894,
+              "e": 1.533
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

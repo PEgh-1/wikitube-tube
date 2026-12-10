@@ -1,0 +1,241 @@
+{
+  "$schema": "../episode.schema.json",
+  "id": "2026-12-18-cook-cabbage",
+  "date": "2026-12-18",
+  "slug": "cook-cabbage",
+  "category": "Kitchen",
+  "title": "How to Cook Cabbage",
+  "hook": "Cabbage sounds easy, until it turns grey, mushy and smells awful. Done right, it is sweet and tender, with golden edges. Seven steps: a hot oven, a hot pan, and one quick boil. Stay for step six: the timer that stops the sulfur smell.",
+  "hookWords": [
+    "Golden edges",
+    "Seven steps",
+    "Hot oven",
+    "Sulfur smell"
+  ],
+  "intro": "Good cabbage is about heat and timing. Cut wedges with the core attached, so the leaves hold together. Roast them hot, until the edges brown. Or sauté thin ribbons in a wide pan. Boil it briefly, or it turns mushy. Careful: the knife is sharp, and the oven and steam are hot.",
+  "youNeed": [
+    "A head of green cabbage",
+    "A sharp knife",
+    "A baking sheet",
+    "A wide skillet",
+    "A large pot",
+    "Oil, salt and a lemon"
+  ],
+  "youNeedNarration": "You'll need a head of green cabbage, a sharp knife, a baking sheet, a wide skillet, a large pot, and oil, salt and a lemon. Butter is a nice extra.",
+  "heroImageQuery": "roasted cabbage wedge golden edges",
+  "heroImagePrompt": "A white plate with a roasted green cabbage wedge with deep golden brown crisp edges beside a small pile of golden sautéed cabbage ribbons and a lemon wedge, a fork lifting a piece, soft daylight, shallow depth of field, photorealistic, no text",
+  "steps": [
+    {
+      "title": "Pick a heavy head",
+      "narration": "Step one. Choose a head of green cabbage that feels heavy for its size. The leaves should be tight, crisp and bright, with no brown spots or slimy patches. A light, loose head has already dried out. Pull off the loose outer leaves, and throw them away. Don't wash the whole head yet. Rinse only the part you are about to cook, so the rest stays dry in the fridge. Set out a large, sharp knife and a cutting board that won't slide. One medium head makes plenty for a family. Now to cut it the right way.",
+      "tip": "Heavy, tight head, no brown spots",
+      "mistake": "Buying a light, loose head",
+      "imageQuery": "green cabbage head heavy tight leaves",
+      "imagePrompt": "One head of green cabbage on a marble counter, tight crisp leaves, photorealistic, no text",
+      "media": "photo"
+    },
+    {
+      "title": "Cut it, keep the core",
+      "narration": "Step two. Stand the cabbage on its base, and cut it straight down through the middle. Cut each half again, so you have four wedges. Leave the core on every wedge, because it holds the leaves together while they cook. That is the shape for roasting. For the skillet, cut the core out of a wedge with a small angled cut, lay it flat, and slice it into thin ribbons. Thin ribbons cook fast and evenly. Now you have two shapes: wedges for the oven, and ribbons for the pan. Keep your fingertips curled under, away from the blade. Let's start with the oven.",
+      "tip": "Four wedges, core left on",
+      "mistake": "Cutting out the core before roasting",
+      "imageQuery": "cutting cabbage into wedges core",
+      "imagePrompt": "A large chef's knife cutting a head of green cabbage into wedges on a wooden board, photorealistic, no text",
+      "media": "photo"
+    },
+    {
+      "title": "Roast the wedges",
+      "narration": "Step three. Heat the oven to 425 degrees Fahrenheit, or 220 Celsius. Brush the cut sides of each wedge with oil, and sprinkle on salt and pepper. Lay the wedges cut side down on a baking sheet, with a little space between them. Roast for twenty-five to thirty minutes, and turn them over halfway. They are ready when the edges are deep brown, and a knife slides into the core with no effort. Crowded wedges steam, and they turn soft instead of crisp. A few loose leaves may fall off, and they turn into crispy bits. Use oven gloves, because the tray is very hot. Now for the pan.",
+      "tip": "425°F, 25 to 30 minutes, turn once",
+      "mistake": "Crowding the baking sheet",
+      "imageQuery": "roasted cabbage wedges baking sheet",
+      "imagePrompt": "Roasted green cabbage wedges with deep brown edges on a baking sheet, photorealistic, no text",
+      "media": "photo"
+    },
+    {
+      "title": "Sauté the ribbons",
+      "narration": "Step four. Set a wide skillet over medium-high heat, and add two spoonfuls of oil. When the oil shimmers, add the sliced cabbage. It fills the pan at first, so add it in two batches if you need to. Sprinkle on salt. Leave it alone for a minute or two, then stir, so it can brown at the edges. Keep stirring every minute or so. Sauté for eight to ten minutes, until it is soft, with golden edges. A crowded pan steams the cabbage instead of browning it. Next, a trick that makes it silky.",
+      "tip": "Hot oil, thin ribbons, golden edges",
+      "mistake": "Piling it all into a small pan",
+      "imageQuery": "sauteed cabbage skillet golden",
+      "imagePrompt": "Sliced green cabbage sautéing in a stainless steel skillet with golden edges, photorealistic, no text",
+      "media": "photo"
+    },
+    {
+      "title": "Add a splash and cover",
+      "narration": "Step five. For softer, silkier cabbage, add a splash of water or broth, about a quarter cup, once the edges have browned. Turn the heat down to medium, and put a lid on the pan. Cook for three to four minutes. The steam softens the thick ribs, while the browned edges keep their flavor. Lift the lid, and stir. If the pan looks dry, add a spoonful more water. When the ribs bend easily, the cabbage is done. Taste a piece, and add a pinch more salt if it needs it. Keep your face back when you lift the lid, because the steam is hot.",
+      "tip": "A quarter cup, lid on, 3 to 4 minutes",
+      "mistake": "Leaning over the pan when you lift the lid",
+      "imageQuery": "braised cabbage skillet lid steam",
+      "imagePrompt": "A skillet of cabbage with a glass lid and rising steam, photorealistic, no text",
+      "media": "photo"
+    },
+    {
+      "title": "Boil it briefly",
+      "narration": "Step six. Now the quick boil, for cabbage to use in soups or as a simple side. Fill a large pot with water, add a big pinch of salt, and bring it to a full boil. Add chopped cabbage, and start the timer at once. Cook for just three to five minutes, until it is tender but still bright green. Then drain it right away in a colander. Cabbage boiled for fifteen minutes or more turns grey and mushy, and it gives off a strong sulfur smell. That smell comes from cooking it too long, not from the cabbage itself. One last step to finish.",
+      "tip": "Boil 3 to 5 minutes, drain right away",
+      "mistake": "Boiling it for fifteen minutes or more",
+      "imageQuery": "boiling cabbage pot timer",
+      "imagePrompt": "Chopped green cabbage in a pot of boiling water, photorealistic, no text",
+      "media": "photo"
+    },
+    {
+      "title": "Season at the end",
+      "narration": "Step seven. Season the cabbage at the end, while it is hot. Stir in a spoonful of butter or a drizzle of oil, a squeeze of lemon juice, and a pinch of salt and pepper. The lemon brightens the flavor, and balances the sweetness. A splash of vinegar works too, if you have no lemon. Toss everything well, so each piece gets coated. Taste a piece, and adjust. Garlic, caraway seeds or crispy bacon bits are good extras. Serve it right away. Cabbage keeps getting softer as it sits, so don't leave it waiting in the pan.",
+      "tip": "Butter, lemon, salt and pepper, taste",
+      "mistake": "Leaving it to sit in the pan",
+      "imageQuery": "seasoned cabbage plate lemon butter",
+      "imagePrompt": "A plate of cooked green cabbage with a lemon wedge and butter, photorealistic, no text",
+      "media": "photo"
+    }
+  ],
+  "bonus": [
+    {
+      "label": "NOT WORKING?",
+      "title": "Fixing common cabbage problems",
+      "narration": "Most cabbage problems come down to time and heat. If it is mushy, cook it for less time, and use higher heat. If it smells strong, it cooked too long, so shorten the time next round. If it tastes flat, add salt and a squeeze of lemon. If the center of a wedge is still hard, roast it five minutes longer, or cut thinner wedges. If a wedge falls apart, the core was cut out, so leave it on next time.",
+      "tip": "Mushy or smelly: less time, more heat",
+      "imageQuery": "mushy overcooked cabbage problem",
+      "imagePrompt": "A pale, soft, overcooked pile of green cabbage beside a golden roasted wedge on a plate. Photorealistic photograph for a home how-to video. Bright, clean kitchen, soft daylight. Adult hands, no face visible. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
+    },
+    {
+      "label": "GO FURTHER",
+      "title": "Pick your favorite way",
+      "narration": "One head of cabbage gives you three different dishes. Roasted wedges are crisp and sweet, and they make a handsome side for dinner. Sautéed ribbons are quick, and they go well with noodles or sausage. Boiled cabbage is soft and plain, and it fits soups and stews. Try one method this week, then try another. Keep the one your family likes best.",
+      "tip": "Roast, sauté or boil: try all three",
+      "imageQuery": "three ways cooked cabbage plates",
+      "imagePrompt": "Three small plates side by side on a wooden board: a roasted cabbage wedge, sautéed golden cabbage ribbons, and plain boiled cabbage. Photorealistic photograph for a home how-to video. Bright, clean kitchen, soft daylight. Adult hands, no face visible. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
+    },
+    {
+      "label": "KEEP IT FRESH",
+      "title": "Store cabbage safely",
+      "narration": "A whole head keeps well in the fridge for a couple of weeks. Don't wash it until you are ready to cook, because extra water makes it spoil faster. Once it is cut, wrap the cut side tightly, and use it within a few days. Leftover cooked cabbage goes into an airtight container in the fridge, and it keeps for three to four days. To warm it up, use a hot skillet, so the edges crisp again.",
+      "tip": "Cooked cabbage keeps 3 to 4 days",
+      "imageQuery": "cabbage storage fridge airtight",
+      "imagePrompt": "Half a head of green cabbage wrapped tightly in plastic wrap on a refrigerator shelf, beside a glass container of cooked cabbage. Photorealistic photograph for a home how-to video. Bright, clean kitchen, soft daylight. Adult hands, no face visible. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
+    }
+  ],
+  "mistakesToAvoid": {
+    "narration": "Here are three mistakes to avoid. First, overcooking it. Cabbage that cooks too long goes grey and mushy, and it smells strongly of sulfur. Second, crowding the pan or the tray. The cabbage steams instead of browning, and it turns soft and pale. And third, cutting out the core before roasting. The wedges fall apart into loose leaves. Fix these three, and cabbage becomes a side people ask for.",
+    "items": [
+      "Overcooking it",
+      "Crowding the pan or tray",
+      "Cutting out the core before roasting"
+    ]
+  },
+  "recap": {
+    "narration": "Let's recap. Pick a heavy head. Cut it, and keep the core for wedges. Roast the wedges. Sauté the ribbons. Add a splash, and cover. Boil it briefly, with a timer. And season at the end. Seven steps, about forty minutes, and three ways to enjoy cabbage. Bonus sections cover common problems, choosing your method, and storage.",
+    "items": [
+      "Pick a heavy head",
+      "Cut it, keep the core",
+      "Roast the wedges",
+      "Sauté the ribbons",
+      "Add a splash and cover",
+      "Boil it briefly",
+      "Season at the end"
+    ]
+  },
+  "outro": "That's how you cook cabbage so it comes out sweet, tender and never mushy. If your next cabbage turns out golden, subscribe to WikiTube, because we publish new how-tos every week. Tell us in the comments which way you like it best, and what you would like us to explain next. See you in the next one.",
+  "metadata": {
+    "title": "How to Cook Cabbage 3 Easy Ways (No Mush, No Smell)",
+    "description": "How to cook cabbage so it comes out sweet and tender, never grey, mushy or smelly. In this step-by-step video for beginners you'll learn three simple ways to cook a head of green cabbage: roasted in wedges, sautéed in a wide skillet, and boiled briefly. You'll see how to pick a heavy head, how to cut it into four wedges and keep the core so the leaves hold together, how to slice thin ribbons for the pan, how to add a splash of water and cover the pan, and how to season at the end with butter, lemon, salt and pepper.\n\nTiming guide: roast the wedges at 425°F (220°C) for twenty-five to thirty minutes, turning them halfway. Sauté sliced cabbage for eight to ten minutes over medium-high heat. Boil chopped cabbage for just three to five minutes, then drain it right away.\n\nYou'll also learn why overcooked cabbage turns grey and gives off a strong sulfur smell, why crowding the pan or the tray makes cabbage steam instead of brown, how to fix the most common problems, how to choose between roasting, sautéing and boiling, and how to store a whole head, cut cabbage and leftovers.\n\nYou'll need: a head of green cabbage, a sharp knife, a baking sheet, a wide skillet, a large pot, oil, salt and a lemon. Butter is a nice extra.\n\nWikiTube publishes new step-by-step how-to videos every week. Subscribe so you don't miss the next one.",
+    "tags": [
+      "how to cook cabbage",
+      "how to cook green cabbage",
+      "roasted cabbage",
+      "sauteed cabbage",
+      "how to boil cabbage",
+      "how to roast cabbage wedges",
+      "cabbage recipe",
+      "how to cook cabbage without the smell",
+      "cabbage for beginners",
+      "easy side dish",
+      "cooking for beginners",
+      "how to",
+      "wikitube"
+    ],
+    "thumbnailTitle": "NEVER MUSHY CABBAGE",
+    "chapters": "auto",
+    "localizations": {
+      "es": {
+        "title": "Cómo cocinar repollo (tierno y dulce, sin olor ni textura blanda)",
+        "description": "Cómo cocinar repollo para que quede dulce y tierno, nunca gris, blando ni con mal olor. En este vídeo paso a paso aprenderás tres formas sencillas de cocinar un repollo verde: asado en cuñas, salteado en una sartén ancha y hervido muy poco tiempo. Verás cómo elegir una cabeza pesada, cortarla en cuatro cuñas dejando el troncho para que las hojas no se separen, cortar tiras finas para la sartén, añadir un chorrito de agua y tapar, y sazonar al final con mantequilla, limón, sal y pimienta.\n\nTiempos: cuñas al horno a 220 °C (425 °F) de 25 a 30 minutos, salteado de 8 a 10 minutos y hervido de 3 a 5 minutos. Además verás por qué el repollo demasiado cocido se pone gris y huele fuerte, y cómo guardarlo.\n\nWikiTube publica nuevos tutoriales paso a paso cada semana. Suscríbete para no perderte el siguiente."
+      },
+      "pt": {
+        "title": "Como cozinhar repolho (macio e doce, sem cheiro forte nem textura mole)",
+        "description": "Como cozinhar repolho para que fique doce e macio, nunca cinza, mole ou com cheiro ruim. Neste vídeo passo a passo você aprende três jeitos simples de cozinhar um repolho verde: assado em fatias grossas, refogado em uma frigideira larga e fervido por pouco tempo. Você vai ver como escolher uma cabeça pesada, cortá-la em quatro pedaços mantendo o miolo para as folhas não se soltarem, fatiar tiras finas para a frigideira, acrescentar um pouco de água e tampar, e temperar no final com manteiga, limão, sal e pimenta.\n\nTempos: fatias no forno a 220 °C (425 °F) por 25 a 30 minutos, refogado por 8 a 10 minutos e fervido por 3 a 5 minutos. Você também vê por que o repolho cozido demais fica cinza e cheira forte, e como guardá-lo.\n\nA WikiTube publica novos tutoriais passo a passo toda semana. Inscreva-se para não perder o próximo."
+      },
+      "fr": {
+        "title": "Comment cuire du chou (tendre et doux, sans odeur ni mollesse)",
+        "description": "Comment cuire du chou pour qu'il reste doux et tendre, jamais gris, mou ni malodorant. Dans cette vidéo pas à pas, apprenez trois façons simples de cuire un chou vert : rôti en quartiers, sauté dans une grande poêle et bouilli très brièvement. Vous verrez comment choisir une tête bien lourde, la couper en quatre quartiers en gardant le trognon pour que les feuilles tiennent ensemble, émincer de fines lanières pour la poêle, ajouter un peu d'eau et couvrir, puis assaisonner à la fin avec du beurre, du citron, du sel et du poivre.\n\nTemps de cuisson : quartiers au four à 220 °C (425 °F) pendant 25 à 30 minutes, sauté pendant 8 à 10 minutes, bouilli pendant 3 à 5 minutes. Vous verrez aussi pourquoi un chou trop cuit devient gris et sent fort, et comment le conserver.\n\nWikiTube publie de nouveaux tutoriels pas à pas chaque semaine. Abonnez-vous pour ne pas manquer le prochain."
+      },
+      "de": {
+        "title": "Kohl kochen (zart und süß, ohne Geruch und ohne Matsch)",
+        "description": "So gelingt Weißkohl und grüner Kohl: süß und zart, nie grau, matschig oder streng riechend. In diesem Video lernst du Schritt für Schritt drei einfache Wege, einen grünen Kohlkopf zuzubereiten: im Ofen geröstete Viertel, in einer großen Pfanne angebraten und nur kurz gekocht. Du siehst, wie du einen schweren Kopf auswählst, ihn in vier Spalten schneidest und den Strunk dranlässt, damit die Blätter zusammenhalten, dünne Streifen für die Pfanne schneidest, einen Schuss Wasser zugibst und abdeckst und zum Schluss mit Butter, Zitrone, Salz und Pfeffer abschmeckst.\n\nZeiten: Kohlspalten bei 220 °C (425 °F) 25 bis 30 Minuten im Ofen, in der Pfanne 8 bis 10 Minuten, im Topf nur 3 bis 5 Minuten. Außerdem erfährst du, warum zu lang gekochter Kohl grau wird und stark riecht und wie du ihn aufbewahrst.\n\nWikiTube veröffentlicht jede Woche neue Schritt-für-Schritt-Anleitungen. Abonniere den Kanal, um die nächste nicht zu verpassen."
+      },
+      "hi": {
+        "title": "पत्तागोभी कैसे पकाएं (मुलायम और मीठी, बिना गंध और बिना गलने के)",
+        "description": "पत्तागोभी कैसे पकाएं ताकि वह मीठी और मुलायम बने, कभी भूरी-सलेटी, गली हुई या बदबूदार न हो। इस स्टेप-बाय-स्टेप वीडियो में हरी पत्तागोभी पकाने के तीन आसान तरीके सीखें: ओवन में भूनी हुई फांकें, चौड़े पैन में सौते और थोड़ी देर उबालना। आप देखेंगे कि भारी गोभी कैसे चुनें, उसे चार फांकों में कैसे काटें और डंठल कैसे रखें ताकि पत्ते साथ रहें, पैन के लिए पतली पट्टियां कैसे काटें, थोड़ा पानी डालकर ढकना और अंत में मक्खन, नींबू, नमक और काली मिर्च से स्वाद देना।\n\nसमय: ओवन में 220 °C (425 °F) पर 25 से 30 मिनट, पैन में 8 से 10 मिनट और उबालने में सिर्फ 3 से 5 मिनट। यह भी जानें कि ज्यादा पकी गोभी क्यों सलेटी हो जाती है और तेज गंध देती है, और उसे कैसे रखें।\n\nWikiTube हर हफ्ते नए स्टेप-बाय-स्टेप ट्यूटोरियल प्रकाशित करता है। अगला वीडियो न छूटे, इसलिए सब्सक्राइब करें।"
+      },
+      "it": {
+        "title": "Come cuocere il cavolo (tenero e dolce, senza odore e senza ammollarsi)",
+        "description": "Come cuocere il cavolo perché resti dolce e tenero, mai grigio, molle o maleodorante. In questo video passo passo scopri tre modi semplici per cuocere un cavolo verde: arrosto a spicchi, saltato in una padella larga e lessato per pochissimo tempo. Vedrai come scegliere una testa pesante, tagliarla in quattro spicchi lasciando il torsolo perché le foglie restino unite, affettare strisce sottili per la padella, aggiungere un goccio d'acqua e coprire, e condire alla fine con burro, limone, sale e pepe.\n\nTempi: spicchi in forno a 220 °C (425 °F) per 25-30 minuti, saltato per 8-10 minuti, lessato per 3-5 minuti. Scoprirai anche perché il cavolo troppo cotto diventa grigio e ha un odore forte, e come conservarlo.\n\nWikiTube pubblica nuovi tutorial passo passo ogni settimana. Iscriviti per non perdere il prossimo."
+      },
+      "ja": {
+        "title": "キャベツの上手な加熱のしかた（甘くやわらかく、においも水っぽさもなし）",
+        "description": "キャベツを甘くやわらかく仕上げ、灰色になったりべちゃっとしたり、いやなにおいが出たりしない加熱のしかたを紹介します。このステップ解説では、緑のキャベツを使った3つの簡単な方法を学べます。くし形に切ってオーブンで焼く、広いフライパンで炒める、短時間だけゆでる。重い玉の選び方、芯を残して4つのくし形に切って葉がばらけないようにするコツ、フライパン用の細切り、少量の水を加えてふたをする方法、最後にバター、レモン、塩、こしょうで味を調える方法を見ていきます。\n\n加熱時間の目安：オーブンは220℃（425°F）で25〜30分、炒めるのは8〜10分、ゆでるのは3〜5分。加熱しすぎたキャベツがなぜ灰色になって強いにおいを出すのか、保存のしかたも紹介します。\n\nWikiTubeでは毎週、新しいステップバイステップのハウツー動画を公開しています。次の動画を見逃さないよう、チャンネル登録をお願いします。"
+      },
+      "id": {
+        "title": "Cara Memasak Kubis (Manis dan Empuk, Tanpa Bau dan Tidak Lembek)",
+        "description": "Cara memasak kubis agar manis dan empuk, tidak abu-abu, lembek, atau bau. Dalam video langkah demi langkah ini, Anda akan belajar tiga cara sederhana memasak kubis hijau: dipanggang dalam potongan baji, ditumis di wajan lebar, dan direbus sebentar saja. Anda akan melihat cara memilih kubis yang berat, memotongnya menjadi empat bagian dengan menyisakan bonggol agar daunnya tidak lepas, mengiris tipis memanjang untuk wajan, menambahkan sedikit air lalu menutup wajan, dan membumbui di akhir dengan mentega, lemon, garam, dan merica.\n\nWaktu memasak: potongan di oven 220 °C (425 °F) selama 25 sampai 30 menit, tumis 8 sampai 10 menit, rebus hanya 3 sampai 5 menit. Anda juga akan tahu mengapa kubis yang terlalu matang berubah abu-abu dan berbau tajam, serta cara menyimpannya.\n\nWikiTube menerbitkan tutorial langkah demi langkah baru setiap minggu. Subscribe agar tidak ketinggalan video berikutnya."
+      }
+    }
+  },
+  "short": {
+    "title": "Stop boiling your cabbage to mush #shorts",
+    "description": "Roast cabbage wedges hot, or boil chopped cabbage for just a few minutes. Long cooking is where the smell comes from. Full 7-step guide on the channel. #cabbage #cooking #howto",
+    "hook": "Stop boiling your cabbage for ages. That's where the smell comes from.",
+    "punch": "Roast it",
+    "steps": [
+      {
+        "title": "Wedges, core on",
+        "narration": "One. Cut wedges with the core on, brush them with oil, and roast at 425 degrees Fahrenheit."
+      },
+      {
+        "title": "Brown edges",
+        "narration": "Two. Roast twenty-five to thirty minutes, until the edges are deep brown."
+      },
+      {
+        "title": "Or boil briefly",
+        "narration": "Three. Or boil chopped cabbage for just three to five minutes, then drain it."
+      }
+    ],
+    "cta": "Full guide on the channel."
+  },
+  "short2": {
+    "kind": "mistake",
+    "title": "Don't crowd your cabbage in the pan #shorts",
+    "description": "A crowded pan steams cabbage instead of browning it. Use a wide skillet, add the cabbage in two batches, and leave it alone until the edges brown. Full 7-step guide on the channel. #cabbage #cooking #howto",
+    "headline": "Crowded cabbage",
+    "hook": "Don't crowd your cabbage in the pan.",
+    "shot": "short2-hook.jpg",
+    "beats": [
+      {
+        "label": "Why it fails",
+        "title": "It steams, not browns",
+        "narration": "A crowded pan steams the cabbage instead of browning it.",
+        "shot": "4-8"
+      },
+      {
+        "label": "Do this instead",
+        "title": "Two batches, wide pan",
+        "narration": "Use a wide skillet, add the cabbage in two batches, and leave it alone until the edges brown.",
+        "shot": "4-5"
+      }
+    ],
+    "cta": "The full seven-step guide is on the channel."
+  }
+}

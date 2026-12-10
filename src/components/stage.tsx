@@ -20,6 +20,7 @@ import { EarbudClean } from "./diagrams/EarbudClean";
 import { CastIronPan } from "./diagrams/CastIronPan";
 import { SalmonPan } from "./diagrams/SalmonPan";
 import { EggPot } from "./diagrams/EggPot";
+import { CabbageCut } from "./diagrams/CabbageCut";
 
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 
@@ -1000,6 +1001,7 @@ const DIAGRAMS: Record<string, React.FC<{ mode: string; local: number; width?: n
   "cast-iron-pan": ({ mode, local, width }) => <CastIronPan mode={mode} local={local} width={width} />,
   "salmon-pan": ({ mode, local, width }) => <SalmonPan mode={mode} local={local} width={width} />,
   "egg-pot": ({ mode, local, width }) => <EggPot mode={mode} local={local} width={width} />,
+  "cabbage-cut": ({ mode, local, width }) => <CabbageCut mode={mode} local={local} width={width} />,
   "house-drain": ({ mode, local, width }) => <HouseDrain mode={mode} local={local} width={width} />,
 };
 

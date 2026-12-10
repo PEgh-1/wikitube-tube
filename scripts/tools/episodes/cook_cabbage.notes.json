@@ -1,0 +1,416 @@
+{
+ "extras": {
+  "intro": {
+   "pose": "chef",
+   "diagram": "cabbage-cut",
+   "title": "What makes great cabbage",
+   "mode": "core",
+   "chips": [
+    {
+     "on": "core",
+     "label": "Keep the core",
+     "sub": "leaves hold together",
+     "mode": "core"
+    },
+    {
+     "on": "roast",
+     "label": "Roast hot",
+     "sub": "crisp, brown edges",
+     "mode": "roast"
+    },
+    {
+     "on": "wide",
+     "label": "A wide pan",
+     "sub": "room to brown",
+     "mode": "pan"
+    },
+    {
+     "on": "boil",
+     "label": "Boil briefly",
+     "sub": "a few minutes only",
+     "mode": "boil"
+    },
+    {
+     "on": "mushy",
+     "label": "Never mushy",
+     "sub": "timing is everything",
+     "mode": "timer"
+    }
+   ],
+   "gags": []
+  },
+  "step-1": {
+   "ticks": [
+    {
+     "shot": 7,
+     "on": "sharp",
+     "label": "Sharp knife"
+    }
+   ],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 3,
+     "on": "light",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Buying a light, loose head: it has dried out.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 5,
+     "on": "wash",
+     "pose": "no",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": []
+  },
+  "step-2": {
+   "ticks": [],
+   "facts": [
+    {
+     "shot": 2,
+     "on": "half",
+     "kind": "measure",
+     "big": "4 wedges",
+     "small": "from one head, core left on",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 6,
+     "on": "Thin",
+     "kind": "why",
+     "title": "Why it works",
+     "text": "Thin pieces cook fast and evenly.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 8,
+     "on": "fingertips",
+     "pose": "point",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": [
+    {
+     "shot": 3,
+     "on": "core",
+     "name": "cabbage-cut",
+     "mode": "core",
+     "title": "Why the wedge keeps its shape",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-3": {
+   "ticks": [
+    {
+     "shot": 3,
+     "on": "wedges",
+     "label": "Cut side down"
+    }
+   ],
+   "facts": [
+    {
+     "shot": 1,
+     "on": "oven",
+     "kind": "measure",
+     "big": "425°F",
+     "small": "220°C, hot oven",
+     "dur": 4.0
+    },
+    {
+     "shot": 4,
+     "on": "thirty",
+     "kind": "timer",
+     "big": "25–30 min",
+     "small": "turn them over halfway",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 6,
+     "on": "Crowded",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Crowding the tray: wedges steam, not crisp.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 8,
+     "on": "gloves",
+     "pose": "panic",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": [
+    {
+     "shot": 5,
+     "on": "deep",
+     "name": "cabbage-cut",
+     "mode": "roast",
+     "title": "From pale to browned",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-4": {
+   "ticks": [
+    {
+     "shot": 2,
+     "on": "shimmers",
+     "label": "Oil shimmers"
+    }
+   ],
+   "facts": [
+    {
+     "shot": 1,
+     "on": "skillet",
+     "kind": "measure",
+     "big": "2 spoons",
+     "small": "of oil, medium-high heat",
+     "dur": 4.0
+    },
+    {
+     "shot": 7,
+     "on": "eight",
+     "kind": "timer",
+     "big": "8–10 min",
+     "small": "until soft, golden edges",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 8,
+     "on": "crowded",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "A crowded pan: it steams, it doesn't brown.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [],
+   "diagrams": [
+    {
+     "shot": 5,
+     "on": "alone",
+     "name": "cabbage-cut",
+     "mode": "pan",
+     "title": "Why you leave it alone",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-5": {
+   "ticks": [],
+   "facts": [
+    {
+     "shot": 1,
+     "on": "splash",
+     "kind": "measure",
+     "big": "¼ cup",
+     "small": "water or broth",
+     "dur": 4.0
+    },
+    {
+     "shot": 3,
+     "on": "three",
+     "kind": "timer",
+     "big": "3–4 min",
+     "small": "lid on, medium heat",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 4,
+     "on": "steam",
+     "kind": "why",
+     "title": "Why it works",
+     "text": "Steam softens the thick ribs.",
+     "dur": 4.4
+    },
+    {
+     "shot": 9,
+     "on": "face",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Leaning over the pan when you lift the lid.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [],
+   "diagrams": []
+  },
+  "step-6": {
+   "ticks": [
+    {
+     "shot": 5,
+     "on": "drain",
+     "label": "Drain at once"
+    }
+   ],
+   "facts": [
+    {
+     "shot": 4,
+     "on": "three",
+     "kind": "timer",
+     "big": "3–5 min",
+     "small": "tender, still bright green",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 7,
+     "on": "smell",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Cooking it too long: that is the smell.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [],
+   "diagrams": [
+    {
+     "shot": 3,
+     "on": "chopped",
+     "name": "cabbage-cut",
+     "mode": "boil",
+     "title": "Why the timer starts now",
+     "dur": 4.8
+    },
+    {
+     "shot": 6,
+     "on": "grey",
+     "name": "cabbage-cut",
+     "mode": "timer",
+     "title": "What the minutes do",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-7": {
+   "ticks": [
+    {
+     "shot": 6,
+     "on": "Taste",
+     "label": "Taste, adjust"
+    }
+   ],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 3,
+     "on": "lemon",
+     "kind": "why",
+     "title": "Why it works",
+     "text": "Lemon brightens the flavor and balances sweetness.",
+     "dur": 4.4
+    },
+    {
+     "shot": 9,
+     "on": "softer",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Leaving it in the pan: it keeps softening.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 8,
+     "on": "Serve",
+     "pose": "thumbs",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": []
+  },
+  "step-8": {
+   "ticks": [],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 6,
+     "on": "falls",
+     "kind": "why",
+     "title": "Why it works",
+     "text": "With the core on, the wedge holds together.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [],
+   "diagrams": []
+  },
+  "step-9": {
+   "ticks": [],
+   "facts": [],
+   "cards": [],
+   "gags": [
+    {
+     "shot": 5,
+     "on": "Try",
+     "pose": "idea",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": []
+  },
+  "step-10": {
+   "ticks": [],
+   "facts": [
+    {
+     "shot": 1,
+     "on": "keeps",
+     "kind": "timer",
+     "big": "2 weeks",
+     "small": "about, whole head in the fridge",
+     "dur": 4.0
+    },
+    {
+     "shot": 4,
+     "on": "airtight",
+     "kind": "timer",
+     "big": "3–4 days",
+     "small": "cooked, in the fridge",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 2,
+     "on": "wash",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Washing it early: extra water spoils it.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [],
+   "diagrams": []
+  }
+ },
+ "shots": {},
+ "short": [
+  "3-2",
+  "3-5",
+  "6-4"
+ ]
+}

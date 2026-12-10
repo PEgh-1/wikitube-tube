@@ -489,5 +489,25 @@
       "publishAt": "2026-12-14T11:30:00.000Z",
       "url": "https://youtube.com/shorts/nT415lOO_Ok"
     }
+  },
+  {
+    "episodeId": "2026-12-18-cook-cabbage",
+    "title": "How to Cook Cabbage 3 Easy Ways (No Mush, No Smell)",
+    "long": {
+      "videoId": "9ldMy4sfXk8",
+      "publishAt": "2026-12-16T16:30:00.000Z",
+      "url": "https://youtu.be/9ldMy4sfXk8"
+    },
+    "short": {
+      "videoId": "x65Jj8SAd2c",
+      "publishAt": "2026-12-16T17:00:00.000Z",
+      "url": "https://youtube.com/shorts/x65Jj8SAd2c"
+    },
+    "uploadedAt": "2026-12-10T11:13:33.763Z",
+    "short2": {
+      "videoId": "2t3i0fAzXh8",
+      "publishAt": "2026-12-16T11:30:00.000Z",
+      "url": "https://youtube.com/shorts/2t3i0fAzXh8"
+    }
   }
 ]

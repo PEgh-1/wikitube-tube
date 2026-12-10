@@ -538,5 +538,36 @@
    ],
    "side": "left"
   }
+ },
+ "2026-12-18-cook-cabbage": {
+  "photo": "thumbs/cabbage.jpg",
+  "position": "50% 50%",
+  "zoom": 1.05,
+  "lines": [
+   {
+    "text": "GOLDEN",
+    "hi": true,
+    "size": 150
+   },
+   {
+    "text": "CABBAGE",
+    "size": 140
+   }
+  ],
+  "badge": "NEVER MUSHY",
+  "mascot": "chef",
+  "layout": "full",
+  "full": {
+   "lines": [
+    {
+     "text": "NEVER"
+    },
+    {
+     "text": "MUSHY",
+     "hi": true
+    }
+   ],
+   "side": "left"
+  }
  }
 }

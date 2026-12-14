@@ -1,0 +1,436 @@
+{
+ "extras": {
+  "intro": {
+   "pose": "chef",
+   "diagram": "quinoa-pot",
+   "title": "What makes fluffy quinoa",
+   "mode": "rinse",
+   "chips": [
+    {
+     "on": "rinse",
+     "label": "Rinse first",
+     "sub": "no bitter coating",
+     "mode": "rinse"
+    },
+    {
+     "on": "toast",
+     "label": "Toast it dry",
+     "sub": "nutty flavor",
+     "mode": "toast"
+    },
+    {
+     "on": "water",
+     "label": "Measure the water",
+     "sub": "two cups per cup",
+     "mode": "ratio"
+    },
+    {
+     "on": "simmer",
+     "label": "Simmer covered",
+     "sub": "the lid stays on",
+     "mode": "simmer"
+    },
+    {
+     "on": "rest",
+     "label": "Let it rest",
+     "sub": "off the heat",
+     "mode": "rest"
+    }
+   ],
+   "gags": []
+  },
+  "step-1": {
+   "ticks": [
+    {
+     "shot": 5,
+     "on": "saucepan",
+     "label": "Small, with a lid"
+    }
+   ],
+   "facts": [
+    {
+     "shot": 1,
+     "on": "cup",
+     "kind": "measure",
+     "big": "1 cup",
+     "small": "dry white quinoa",
+     "dur": 4.0
+    },
+    {
+     "shot": 3,
+     "on": "three",
+     "kind": "measure",
+     "big": "1 → 3 cups",
+     "small": "dry to cooked",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 6,
+     "on": "wide",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "A pot that is too wide: the water boils off.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 7,
+     "on": "Red",
+     "pose": "idea",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": []
+  },
+  "step-2": {
+   "ticks": [
+    {
+     "shot": 1,
+     "on": "Pour",
+     "label": "Fine-mesh strainer"
+    }
+   ],
+   "facts": [
+    {
+     "shot": 3,
+     "on": "about",
+     "kind": "timer",
+     "big": "30 sec",
+     "small": "cold running water",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 2,
+     "on": "tiny",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "A regular colander: tiny grains fall through.",
+     "dur": 4.4
+    },
+    {
+     "shot": 4,
+     "on": "coating",
+     "kind": "why",
+     "title": "Why it works",
+     "text": "Rinsing washes off the bitter coating.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [],
+   "diagrams": [
+    {
+     "shot": 6,
+     "on": "rinsing",
+     "name": "quinoa-pot",
+     "mode": "rinse",
+     "title": "From cloudy to clear",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-3": {
+   "ticks": [
+    {
+     "shot": 4,
+     "on": "Stir",
+     "label": "Keep stirring"
+    }
+   ],
+   "facts": [
+    {
+     "shot": 4,
+     "on": "two",
+     "kind": "timer",
+     "big": "2–3 min",
+     "small": "medium heat, stirring",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 6,
+     "on": "scorch",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Letting it scorch: it tastes burnt.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 8,
+     "on": "Careful",
+     "pose": "panic",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": [
+    {
+     "shot": 2,
+     "on": "empty",
+     "name": "quinoa-pot",
+     "mode": "toast",
+     "title": "What toasting does",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-4": {
+   "ticks": [
+    {
+     "shot": 4,
+     "on": "pinch",
+     "label": "A good pinch"
+    }
+   ],
+   "facts": [
+    {
+     "shot": 1,
+     "on": "two",
+     "kind": "measure",
+     "big": "2 cups",
+     "small": "of water per cup of quinoa",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 6,
+     "on": "toasting",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Pouring fast into a hot pot: it spits.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [],
+   "diagrams": [
+    {
+     "shot": 2,
+     "on": "one",
+     "name": "quinoa-pot",
+     "mode": "ratio",
+     "title": "Water level and grain",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-5": {
+   "ticks": [
+    {
+     "shot": 2,
+     "on": "Stir",
+     "label": "Stir once only"
+    }
+   ],
+   "facts": [
+    {
+     "shot": 3,
+     "on": "fifteen",
+     "kind": "timer",
+     "big": "15 min",
+     "small": "low heat, lid on",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 4,
+     "on": "stir",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Stirring while it simmers: it turns gummy.",
+     "dur": 4.4
+    },
+    {
+     "shot": 7,
+     "on": "tail",
+     "kind": "why",
+     "title": "Why it works",
+     "text": "The tail is the germ ring, a sign it is done.",
+     "dur": 4.4
+    },
+    {
+     "shot": 9,
+     "on": "face",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Leaning over the pot when you lift the lid.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [],
+   "diagrams": [
+    {
+     "shot": 6,
+     "on": "absorbed",
+     "name": "quinoa-pot",
+     "mode": "simmer",
+     "title": "Where the water goes",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-6": {
+   "ticks": [
+    {
+     "shot": 2,
+     "on": "lid",
+     "label": "Lid stays on"
+    }
+   ],
+   "facts": [
+    {
+     "shot": 2,
+     "on": "let",
+     "kind": "timer",
+     "big": "5–10 min",
+     "small": "lid on, off the heat",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 5,
+     "on": "open",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Opening the lid too early: the steam escapes.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 6,
+     "on": "Set",
+     "pose": "point",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": [
+    {
+     "shot": 3,
+     "on": "rest",
+     "name": "quinoa-pot",
+     "mode": "rest",
+     "title": "What the rest does",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-7": {
+   "ticks": [
+    {
+     "shot": 4,
+     "on": "Taste",
+     "label": "Taste, adjust"
+    }
+   ],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 3,
+     "on": "spoon",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Mashing it with a spoon: it turns sticky.",
+     "dur": 4.4
+    },
+    {
+     "shot": 7,
+     "on": "leave",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Leaving it out for more than two hours.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 5,
+     "on": "Serve",
+     "pose": "thumbs",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": [
+    {
+     "shot": 2,
+     "on": "separate",
+     "name": "quinoa-pot",
+     "mode": "fluff",
+     "title": "Why a fork works",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-8": {
+   "ticks": [
+    {
+     "shot": 3,
+     "on": "bitter",
+     "label": "Rinse longer"
+    }
+   ],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 2,
+     "on": "mushy",
+     "kind": "why",
+     "title": "Why it works",
+     "text": "Less water and a rest keep grains separate.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [],
+   "diagrams": []
+  },
+  "step-9": {
+   "ticks": [],
+   "facts": [],
+   "cards": [],
+   "gags": [
+    {
+     "shot": 6,
+     "on": "Try",
+     "pose": "idea",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": []
+  },
+  "step-10": {
+   "ticks": [],
+   "facts": [
+    {
+     "shot": 3,
+     "on": "keeps",
+     "kind": "timer",
+     "big": "3–4 days",
+     "small": "cooked, in the fridge",
+     "dur": 4.0
+    }
+   ],
+   "cards": [],
+   "gags": [],
+   "diagrams": []
+  }
+ },
+ "shots": {},
+ "short": [
+  "2-3",
+  "4-1",
+  "5-3"
+ ]
+}

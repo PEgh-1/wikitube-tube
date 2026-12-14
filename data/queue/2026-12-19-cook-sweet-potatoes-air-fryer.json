@@ -1,0 +1,241 @@
+{
+  "$schema": "../episode.schema.json",
+  "id": "2026-12-19-cook-sweet-potatoes-air-fryer",
+  "date": "2026-12-19",
+  "slug": "cook-sweet-potatoes-air-fryer",
+  "category": "Kitchen",
+  "title": "Air Fryer Sweet Potatoes",
+  "hook": "Air fryer sweet potatoes sound easy, until they come out soggy, limp and burnt at the edges. Done right, they are crispy outside and fluffy inside. Seven steps: cubes, whole potatoes and fries. Stay for step four: the mistake that makes them soggy.",
+  "hookWords": [
+    "Crispy outside",
+    "Seven steps",
+    "Whole potatoes",
+    "Mistake"
+  ],
+  "intro": "Great air fryer sweet potatoes need four habits. Cut even pieces, so they cook together. Pat them dry, then coat them lightly in oil. Give them room, in a single layer. Shake the basket halfway, so every side crisps. Careful: the knife is sharp, and the basket and steam are hot.",
+  "youNeed": [
+    "Orange sweet potatoes",
+    "A sharp knife and board",
+    "A brush and paper towels",
+    "An air fryer",
+    "A mixing bowl and a fork",
+    "Oil, salt and paprika"
+  ],
+  "youNeedNarration": "You'll need orange sweet potatoes, a sharp knife and board, a brush and paper towels, an air fryer, a mixing bowl and a fork, and oil, salt and paprika. Tongs help.",
+  "heroImageQuery": "crispy air fryer sweet potato cubes",
+  "heroImagePrompt": "A white plate of golden crispy orange-fleshed sweet potato cubes with a few fries beside a halved baked sweet potato, a fork lifting one cube, soft daylight, shallow depth of field, photorealistic, no text",
+  "steps": [
+    {
+      "title": "Pick and scrub",
+      "narration": "Step one. Choose firm sweet potatoes with smooth, tight skin and no soft spots. Pick potatoes of a similar size, so they cook at the same pace. Orange-fleshed ones are the classic choice, and they turn sweet and creamy. Skip any with mold, wrinkles or dark, sunken patches. Scrub each potato under cold running water with a vegetable brush. You can leave the skin on, because it is edible and it turns crisp. Cut away any small bad spots with a knife. Dry the potatoes with a towel, so they don't slip when you cut them. Now to cut them evenly.",
+      "tip": "Firm, smooth skin, similar sizes",
+      "mistake": "Buying soft, wrinkled potatoes",
+      "imageQuery": "firm sweet potatoes scrub brush",
+      "imagePrompt": "Firm sweet potatoes with smooth copper skin on a marble counter, photorealistic, no text",
+      "media": "photo"
+    },
+    {
+      "title": "Cut even pieces",
+      "narration": "Step two. Cut a thin slice off one side of each potato, and lay it flat, so it cannot roll. For cubes, slice the potato into planks, then sticks, then cubes about three quarters of an inch, or two centimeters, wide. For wedges, cut the potato in half lengthwise, then into long wedges. For fries, cut sticks about half an inch, or one centimeter, thick. Cut everything the same size, because small pieces burn while big pieces stay hard. Keep your fingertips curled under, away from the blade. Put the cut pieces into a large bowl. Now to dry and season them.",
+      "tip": "Same size, flat side down",
+      "mistake": "Mixing tiny slivers with big chunks",
+      "imageQuery": "cutting sweet potato cubes",
+      "imagePrompt": "A knife cutting a sweet potato into even cubes on a wooden board, photorealistic, no text",
+      "media": "photo"
+    },
+    {
+      "title": "Dry, oil and season",
+      "narration": "Step three. Pat the pieces very dry with a clean towel or paper towels. Water on the surface turns to steam, and steam makes them soft. Put them in a dry bowl, and add about one tablespoon of oil for every pound, or about half a kilo. Toss until every piece has a thin, even shine. Add half a teaspoon of salt, a pinch of pepper, and half a teaspoon of paprika. Garlic powder works too. Toss again, so the spices stick evenly. Don't add sugar or syrup yet, because it burns at high heat. Next, the basket.",
+      "tip": "Dry first, then a thin coat of oil",
+      "mistake": "Oiling pieces that are still wet",
+      "imageQuery": "seasoned sweet potato cubes bowl",
+      "imagePrompt": "Oiled and seasoned sweet potato cubes in a glass bowl, photorealistic, no text",
+      "media": "photo"
+    },
+    {
+      "title": "Preheat, don't crowd",
+      "narration": "Step four. Preheat the air fryer to 400 degrees Fahrenheit, or 200 Celsius, for about three minutes. A hot basket starts crisping the moment the pieces land. Spread the potatoes in a single layer, with small gaps between them. This is the mistake that makes them soggy: a crowded basket traps steam, because hot air cannot reach every side. If your pieces will not fit in one layer, cook two batches. Don't pile them up, even if it saves time. Two batches of crispy pieces beat one batch of soft ones. Slide the drawer back in, and check that it clicks shut. Next, the cooking.",
+      "tip": "400°F, single layer, small gaps",
+      "mistake": "Piling the basket full",
+      "imageQuery": "air fryer basket single layer sweet potato",
+      "imagePrompt": "Sweet potato cubes in a single layer in an air fryer basket, photorealistic, no text",
+      "media": "photo"
+    },
+    {
+      "title": "Cook and shake",
+      "narration": "Step five. Set the timer for twelve to fifteen minutes for cubes, at 400 degrees Fahrenheit, or 200 Celsius. Fries take fifteen to twenty minutes, depending on how thick they are. Halfway through, pull out the drawer carefully, and shake it, or flip the pieces with tongs. This browns the other side, and it frees any pieces that stick together. Return the drawer, and cook until the edges are browned and crisp. Pierce one with a fork. It should slide in easily. If the middle is still firm, add two or three minutes. Let the pieces rest for a minute, because they crisp up as they cool. Now for whole potatoes.",
+      "tip": "12 to 15 minutes, shake halfway",
+      "mistake": "Never shaking the basket",
+      "imageQuery": "air fryer sweet potato cubes crispy golden",
+      "imagePrompt": "Golden crispy sweet potato cubes in an air fryer basket, photorealistic, no text",
+      "media": "photo"
+    },
+    {
+      "title": "Bake them whole",
+      "narration": "Step six. For baked sweet potatoes, choose medium ones that are the same size. Scrub them, dry them well, and prick each one all over with a fork, so steam can escape. Rub a little oil and salt onto the skin. Place them in the basket, with space between them. Cook at 400 degrees Fahrenheit, or 200 Celsius, for thirty-five to forty-five minutes, and turn them over halfway. They are done when a knife slides into the middle with no resistance. Hold them with tongs, because the skin is very hot. Let them rest for five minutes, then slit them open, and watch out for steam. Last, serve them.",
+      "tip": "Prick all over, 35 to 45 minutes",
+      "mistake": "Skipping the fork pricks",
+      "imageQuery": "baked sweet potato air fryer whole",
+      "imagePrompt": "A whole baked sweet potato split open on a plate with steam, photorealistic, no text",
+      "media": "photo"
+    },
+    {
+      "title": "Season and serve",
+      "narration": "Step seven. Serve the potatoes right away, while the edges are crisp. For cubes and fries, add a pinch more salt and a squeeze of lime or lemon while they are hot. A little butter, honey or maple syrup goes well on baked potatoes, once they are cooked. Cinnamon is a sweet option, and chili flakes add some heat. Dip fries in yogurt, or in a sauce you like. Taste one, and adjust the salt. Crispy sweet potatoes soften as they sit, so don't leave them waiting in the basket.",
+      "tip": "Salt, lime, yogurt dip, serve hot",
+      "mistake": "Leaving them to sit in the basket",
+      "imageQuery": "sweet potato fries yogurt dip plate",
+      "imagePrompt": "A plate of crispy sweet potato fries with a lime wedge and a dip, photorealistic, no text",
+      "media": "photo"
+    }
+  ],
+  "bonus": [
+    {
+      "label": "NOT WORKING?",
+      "title": "Fixing common air fryer problems",
+      "narration": "Most problems come down to moisture and crowding. If the potatoes are soggy, dry them better, and cook smaller batches. If the edges burn while the middle is hard, your pieces were uneven, so cut them the same size. If they stick to the basket, add a little more oil, and check that the basket is clean. If they are not crisp enough, add two more minutes, and shake again. If a whole potato is hard in the middle, give it ten more minutes.",
+      "tip": "Soggy: dry better, smaller batches",
+      "imageQuery": "soggy sweet potato air fryer problem",
+      "imagePrompt": "A plate of soft pale sweet potato cubes beside a plate of golden crisp cubes. Photorealistic photograph for a home how-to video. Bright, clean kitchen, soft daylight. Adult hands, no face visible. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
+    },
+    {
+      "label": "GO FURTHER",
+      "title": "Pick your favorite style",
+      "narration": "One sweet potato gives you three different dishes. Cubes are quick, and they go well in grain bowls and salads. Fries are great for dipping, and they make a fun side. Baked potatoes make a filling meal with beans, cheese or yogurt. Try one style this week, then try another. Keep the one your family likes best.",
+      "tip": "Cubes, fries or baked: try all three",
+      "imageQuery": "three ways sweet potato air fryer",
+      "imagePrompt": "Three small plates side by side: crispy sweet potato cubes, sweet potato fries and a split baked sweet potato. Photorealistic photograph for a home how-to video. Bright, clean kitchen, soft daylight. Adult hands, no face visible. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
+    },
+    {
+      "label": "KEEP IT FRESH",
+      "title": "Store sweet potatoes safely",
+      "narration": "Store raw sweet potatoes in a cool, dry, dark place, not in the fridge. Cold can make them hard in the middle. Let cooked potatoes cool, then keep them in an airtight container in the fridge, for three to four days. To reheat, use the air fryer at 350 degrees Fahrenheit, or 180 Celsius, for three to four minutes. The microwave works, but the pieces come out soft.",
+      "tip": "Cooked leftovers keep 3 to 4 days",
+      "imageQuery": "sweet potato storage airtight container",
+      "imagePrompt": "Whole sweet potatoes in a wooden crate on a pantry shelf beside a glass container of cooked sweet potato cubes. Photorealistic photograph for a home how-to video. Bright, clean kitchen, soft daylight. Adult hands, no face visible. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
+    }
+  ],
+  "mistakesToAvoid": {
+    "narration": "Here are three mistakes to avoid. First, crowding the basket. The potatoes steam instead of crisping, and they come out soft. Second, skipping the drying step. Wet pieces turn soggy, and the oil will not stick. And third, cutting uneven pieces. The small ones burn while the big ones stay hard. Fix these three, and your sweet potatoes come out crispy every time.",
+    "items": [
+      "Crowding the basket",
+      "Skipping the drying step",
+      "Cutting uneven pieces"
+    ]
+  },
+  "recap": {
+    "narration": "Let's recap. Pick and scrub. Cut even pieces. Dry, oil and season. Preheat, and don't crowd the basket. Cook, and shake halfway. Bake them whole. And serve right away. Seven steps, about thirty minutes for cubes, and three ways to enjoy sweet potatoes. Bonus sections cover common problems, choosing your style, and storage.",
+    "items": [
+      "Pick and scrub",
+      "Cut even pieces",
+      "Dry, oil and season",
+      "Preheat, don't crowd",
+      "Cook and shake",
+      "Bake them whole",
+      "Season and serve"
+    ]
+  },
+  "outro": "That's how you cook sweet potatoes in an air fryer so they come out crispy outside and fluffy inside. If your next batch turns out crisp, subscribe to WikiTube, because we publish new how-tos every week. Tell us in the comments which style you like best, and what you would like us to explain next. See you in the next one.",
+  "metadata": {
+    "title": "How to Cook Sweet Potatoes in an Air Fryer (Crispy, Not Soggy)",
+    "description": "How to cook sweet potatoes in an air fryer so they come out crispy outside and fluffy inside, never soggy or burnt. In this step-by-step video for beginners you'll learn three ways to air fry sweet potatoes: crispy cubes, golden fries and whole baked sweet potatoes. You'll see how to pick firm potatoes and scrub them, how to cut even pieces, how to pat them dry and coat them lightly in oil, how to preheat and spread them in a single layer, how to shake the basket halfway, how to cook whole potatoes until a knife slides in, and how to season and serve them while they are crisp.\n\nTiming guide at 400°F (200°C): cubes take about twelve to fifteen minutes, shaking the basket halfway. Fries take fifteen to twenty minutes, depending on how thick they are. Whole medium sweet potatoes, pricked with a fork, take about thirty-five to forty-five minutes and are done when a knife slides into the middle. Cooking times vary between air fryers, so check a few minutes early.\n\nYou'll also learn why crowding the basket makes sweet potatoes steam instead of crisp, why uneven pieces burn or stay hard, how to fix the most common problems, how to choose between cubes, fries and baked potatoes, and how to store and reheat leftovers.\n\nYou'll need: orange sweet potatoes, a sharp knife and board, a brush, paper towels, an air fryer, a mixing bowl, a fork, oil, salt and paprika. Tongs help.\n\nWikiTube publishes new step-by-step how-to videos every week. Subscribe so you don't miss the next one.",
+    "tags": [
+      "how to cook sweet potatoes in an air fryer",
+      "air fryer sweet potatoes",
+      "air fryer sweet potato cubes",
+      "air fryer sweet potato fries",
+      "air fryer baked sweet potato",
+      "crispy sweet potatoes",
+      "how to air fry sweet potatoes",
+      "sweet potato recipe",
+      "air fryer for beginners",
+      "easy side dish",
+      "cooking for beginners",
+      "how to",
+      "wikitube"
+    ],
+    "thumbnailTitle": "CRISPY, NOT SOGGY",
+    "chapters": "auto",
+    "localizations": {
+      "es": {
+        "title": "Cómo cocinar batatas en la freidora de aire (crujientes, no blandas)",
+        "description": "Cómo cocinar batatas en la freidora de aire para que queden crujientes por fuera y suaves por dentro, nunca blandas ni quemadas. En este vídeo paso a paso aprenderás tres formas de hacerlas: en cubos crujientes, en bastones tipo patatas fritas y enteras al estilo horneado. Verás cómo elegir y lavar las batatas, cortar piezas del mismo tamaño, secarlas y untarlas con un poco de aceite, precalentar y extenderlas en una sola capa, agitar la cesta a la mitad, cocinar las enteras hasta que un cuchillo entre sin resistencia y servirlas recién hechas.\n\nTiempos a 200 °C (400 °F): cubos de 12 a 15 minutos, bastones de 15 a 20 minutos y batatas medianas enteras, pinchadas con un tenedor, de 35 a 45 minutos. Los tiempos varían según la freidora.\n\nWikiTube publica nuevos tutoriales paso a paso cada semana. Suscríbete para no perderte el siguiente."
+      },
+      "pt": {
+        "title": "Como cozinhar batata-doce na air fryer (crocante, não mole)",
+        "description": "Como cozinhar batata-doce na air fryer para que fique crocante por fora e macia por dentro, nunca mole nem queimada. Neste vídeo passo a passo você aprende três jeitos: em cubos crocantes, em palitos estilo batata frita e inteira, como assada. Você vai ver como escolher e lavar as batatas, cortar pedaços do mesmo tamanho, secar e passar um pouco de óleo, pré-aquecer e espalhar em uma única camada, sacudir a cesta na metade, cozinhar as inteiras até a faca entrar sem resistência e servir logo em seguida.\n\nTempos a 200 °C (400 °F): cubos de 12 a 15 minutos, palitos de 15 a 20 minutos e batatas médias inteiras, furadas com um garfo, de 35 a 45 minutos. Os tempos variam conforme a air fryer.\n\nA WikiTube publica novos tutoriais passo a passo toda semana. Inscreva-se para não perder o próximo."
+      },
+      "fr": {
+        "title": "Comment cuire des patates douces à l'air fryer (croustillantes, pas molles)",
+        "description": "Comment cuire des patates douces à l'air fryer pour qu'elles soient croustillantes dehors et moelleuses dedans, jamais molles ni brûlées. Dans cette vidéo pas à pas, apprenez trois façons de les préparer : en dés croustillants, en frites et entières, façon pommes de terre au four. Vous verrez comment choisir et frotter les patates douces, couper des morceaux de même taille, les sécher et les enrober d'un peu d'huile, préchauffer et les étaler en une seule couche, secouer le panier à mi-cuisson, cuire les entières jusqu'à ce qu'un couteau s'enfonce sans résistance et les servir aussitôt.\n\nTemps de cuisson à 200 °C (400 °F) : dés de 12 à 15 minutes, frites de 15 à 20 minutes, patates douces moyennes entières, piquées à la fourchette, de 35 à 45 minutes. Les temps varient selon l'appareil.\n\nWikiTube publie de nouveaux tutoriels pas à pas chaque semaine. Abonnez-vous pour ne pas manquer le prochain."
+      },
+      "de": {
+        "title": "Süßkartoffeln in der Heißluftfritteuse zubereiten (knusprig statt matschig)",
+        "description": "So gelingen Süßkartoffeln in der Heißluftfritteuse: außen knusprig, innen weich, nie matschig oder verbrannt. In diesem Video lernst du Schritt für Schritt drei Varianten: knusprige Würfel, Pommes und ganze Ofenkartoffeln. Du siehst, wie du feste Süßkartoffeln auswählst und schrubbst, gleich große Stücke schneidest, sie trocken tupfst und dünn mit Öl bestreichst, vorheizt und alles in einer einzigen Schicht verteilst, den Korb zur Hälfte der Zeit schüttelst, ganze Kartoffeln garst, bis ein Messer ohne Widerstand eindringt, und alles frisch servierst.\n\nZeiten bei 200 °C (400 °F): Würfel 12 bis 15 Minuten, Pommes 15 bis 20 Minuten, ganze mittelgroße Süßkartoffeln, mit einer Gabel eingestochen, 35 bis 45 Minuten. Die Zeiten hängen vom Gerät ab.\n\nWikiTube veröffentlicht jede Woche neue Schritt-für-Schritt-Anleitungen. Abonniere den Kanal, um die nächste nicht zu verpassen."
+      },
+      "hi": {
+        "title": "एयर फ्रायर में शकरकंद कैसे पकाएं (कुरकुरी, गीली नहीं)",
+        "description": "एयर फ्रायर में शकरकंद कैसे पकाएं ताकि वह बाहर से कुरकुरी और अंदर से नरम बने, कभी गीली या जली हुई न हो। इस स्टेप-बाय-स्टेप वीडियो में तीन तरीके सीखें: कुरकुरे टुकड़े, फ्राइज़ और पूरी भुनी हुई शकरकंद। आप देखेंगे कि सख्त शकरकंद कैसे चुनें और धोएं, बराबर आकार के टुकड़े कैसे काटें, उन्हें सुखाकर थोड़े तेल में कैसे लपेटें, एयर फ्रायर को पहले गर्म करके टुकड़ों को एक ही परत में कैसे फैलाएं, बीच में टोकरी कैसे हिलाएं, पूरी शकरकंद को चाकू आसानी से घुसने तक कैसे पकाएं और गरम परोसें।\n\nसमय 200 °C (400 °F) पर: टुकड़े 12 से 15 मिनट, फ्राइज़ 15 से 20 मिनट, पूरी मध्यम शकरकंद (कांटे से छेदी हुई) 35 से 45 मिनट। समय मशीन के अनुसार बदल सकता है।\n\nWikiTube हर हफ्ते नए स्टेप-बाय-स्टेप ट्यूटोरियल प्रकाशित करता है। अगला वीडियो न छूटे, इसलिए सब्सक्राइब करें।"
+      },
+      "it": {
+        "title": "Come cuocere le patate dolci nella friggitrice ad aria (croccanti, non molli)",
+        "description": "Come cuocere le patate dolci nella friggitrice ad aria perché siano croccanti fuori e morbide dentro, mai molli o bruciate. In questo video passo passo scopri tre modi: cubetti croccanti, patatine a bastoncino e patate intere come al forno. Vedrai come scegliere e spazzolare le patate dolci, tagliare pezzi della stessa dimensione, asciugarli e condirli con un velo d'olio, preriscaldare e distribuirli in un solo strato, scuotere il cestello a metà cottura, cuocere le intere finché un coltello entra senza resistenza e servirle subito.\n\nTempi a 200 °C (400 °F): cubetti 12-15 minuti, bastoncini 15-20 minuti, patate dolci medie intere, bucherellate con una forchetta, 35-45 minuti. I tempi variano da apparecchio ad apparecchio.\n\nWikiTube pubblica nuovi tutorial passo passo ogni settimana. Iscriviti per non perdere il prossimo."
+      },
+      "ja": {
+        "title": "エアフライヤーでさつまいもを焼く方法（カリッと仕上げる、べちゃっとさせない）",
+        "description": "エアフライヤーでさつまいもを、外はカリッと中はほくほくに仕上げ、べちゃっとさせたり焦がしたりしない方法を紹介します。このステップ解説では、カリカリのさいの目切り、フライドポテト風のスティック、丸ごと焼きいもの3つの作り方を学べます。かたいさつまいもの選び方と洗い方、同じ大きさに切るコツ、水気をふいて薄く油をまぶす方法、予熱して重ならないように並べるコツ、途中でバスケットを振る方法、丸ごとの場合は包丁がすっと入るまで焼くこと、そして熱いうちに味付けして出す方法を見ていきます。\n\n200℃（400°F）での目安：さいの目切りは12〜15分、スティックは15〜20分、中サイズを丸ごとの場合はフォークで穴をあけて35〜45分。時間は機種によって異なります。\n\nWikiTubeでは毎週、新しいステップバイステップのハウツー動画を公開しています。次の動画を見逃さないよう、チャンネル登録をお願いします。"
+      },
+      "id": {
+        "title": "Cara Memasak Ubi Jalar di Air Fryer (Renyah, Tidak Lembek)",
+        "description": "Cara memasak ubi jalar di air fryer agar renyah di luar dan lembut di dalam, tidak lembek dan tidak gosong. Dalam video langkah demi langkah ini, Anda akan belajar tiga cara: potongan dadu renyah, kentang goreng ubi jalar, dan ubi jalar utuh panggang. Anda akan melihat cara memilih dan menyikat ubi jalar, memotong dengan ukuran sama, mengeringkan dan melapisinya dengan sedikit minyak, memanaskan awal dan menata dalam satu lapisan, mengguncang keranjang di tengah waktu, memasak ubi utuh sampai pisau masuk dengan mudah, lalu menyajikannya selagi hangat.\n\nWaktu pada 200 °C (400 °F): dadu 12 sampai 15 menit, stik 15 sampai 20 menit, ubi jalar sedang utuh yang ditusuk garpu 35 sampai 45 menit. Waktu bisa berbeda tiap alat.\n\nWikiTube menerbitkan tutorial langkah demi langkah baru setiap minggu. Subscribe agar tidak ketinggalan video berikutnya."
+      }
+    }
+  },
+  "short": {
+    "title": "Stop peeling your sweet potatoes #shorts",
+    "description": "Leave the skin on: scrub the potatoes, cut even pieces, dry them and air fry in a single layer. Full 7-step guide on the channel. #sweetpotato #airfryer #howto",
+    "hook": "Stop peeling your sweet potatoes. The skin gets crisp.",
+    "punch": "Skin on",
+    "steps": [
+      {
+        "title": "Scrub, skin on",
+        "narration": "One. Scrub the potatoes, leave the skin on, and cut even pieces."
+      },
+      {
+        "title": "Dry, then oil",
+        "narration": "Two. Pat them dry, then toss them with a spoonful of oil."
+      },
+      {
+        "title": "Cook and shake",
+        "narration": "Three. Air fry at 400 degrees Fahrenheit for twelve to fifteen minutes, and shake halfway."
+      }
+    ],
+    "cta": "Full guide on the channel."
+  },
+  "short2": {
+    "kind": "mistake",
+    "title": "Don't crowd your air fryer basket #shorts",
+    "description": "A crowded basket traps steam, so sweet potatoes turn soft instead of crispy. Spread them in a single layer, or cook two batches. Full 7-step guide on the channel. #sweetpotato #airfryer #howto",
+    "headline": "Crowded air fryer",
+    "hook": "Don't crowd your air fryer basket.",
+    "shot": "short2-hook.jpg",
+    "beats": [
+      {
+        "label": "Why it fails",
+        "title": "It steams, not crisps",
+        "narration": "A crowded basket traps steam, so the potatoes turn soft instead of crisp.",
+        "shot": "4-4"
+      },
+      {
+        "label": "Do this instead",
+        "title": "One layer, small gaps",
+        "narration": "Spread them in a single layer with small gaps, or cook two batches.",
+        "shot": "4-3"
+      }
+    ],
+    "cta": "The full seven-step guide is on the channel."
+  }
+}

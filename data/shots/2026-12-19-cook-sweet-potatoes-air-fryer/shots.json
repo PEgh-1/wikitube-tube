@@ -1,0 +1,857 @@
+{
+  "episodeId": "2026-12-19-cook-sweet-potatoes-air-fryer",
+  "version": 3,
+  "source": "gemini-web (navigateur, sans API)",
+  "style": "Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+  "hero": {
+    "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a white plate of golden crispy orange-fleshed sweet potato cubes with a few orange-fleshed sweet potato fries beside one halved baked orange-fleshed sweet potato showing its bright orange flesh, a black basket-style air fryer with a pull-out drawer behind the plate, a hand lifting one cube with a fork, three-quarter view. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+    "file": "hero.jpg"
+  },
+  "youneed": {
+    "prompt": "Flat lay photographed from directly above on a light marble surface, items neatly arranged with clear space between them: three whole sweet potatoes with copper-orange skin, a large chef's knife with a black handle on a small wooden cutting board, a vegetable brush and a stack of plain white paper towels, a black basket-style air fryer with a pull-out drawer with its drawer closed, an empty glass mixing bowl with a fork beside it, a plain glass bottle of oil with no label, a small bowl of coarse salt, a small bowl of red paprika, and a pair of metal tongs. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+    "file": "youneed.jpg",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  "mistakesSubtitle": "that turn crispy potatoes soggy",
+  "mistakes": [
+    {
+      "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: seen from above, the basket of a black basket-style air fryer with a pull-out drawer with its drawer pulled out, piled high with heaped, overlapping pale orange-fleshed sweet potato cubes that look soft and soggy, steam rising, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+      "file": "mistake-1.jpg",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a clear glass bowl of wet, shiny orange-fleshed sweet potato cubes with water droplets on them and a puddle of water at the bottom, a hand pouring oil over them with no towel in sight, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+      "file": "mistake-2.jpg",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a wooden cutting board with a messy mix of tiny thin slivers and big chunky pieces of orange-fleshed sweet potato, a hand holding a knife above them, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+      "file": "mistake-3.jpg",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "shots": {
+    "step-1": [
+      {
+        "text": "Step one. Choose firm sweet potatoes with smooth, tight skin and no soft spots.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a hand pressing a fingertip on the smooth, tight, firm copper-orange skin of a sweet potato, no soft spots, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-1.jpg"
+      },
+      {
+        "text": "Pick potatoes of a similar size, so they cook at the same pace.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: four sweet potatoes of nearly the same size lined up in a row on the marble counter, a hand resting beside them. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-2.jpg"
+      },
+      {
+        "text": "Orange-fleshed ones are the classic choice, and they turn sweet and creamy.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a sweet potato cut in half on a wooden cutting board showing the bright orange-fleshed sweet potato flesh inside, a hand holding one half up, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-3.jpg"
+      },
+      {
+        "text": "Skip any with mold, wrinkles or dark, sunken patches.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a wrinkled sweet potato with dark, sunken, soft patches lying beside a smooth firm one on the marble counter, a hand pushing the bad one aside. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-4.jpg"
+      },
+      {
+        "text": "Scrub each potato under cold running water with a vegetable brush.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a hand scrubbing a sweet potato with a vegetable brush under cold running tap water in the kitchen sink. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-5.jpg"
+      },
+      {
+        "text": "You can leave the skin on, because it is edible and it turns crisp.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a clean sweet potato with its copper skin still on, sitting on a wooden cutting board, a hand pointing at the skin. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-6.jpg"
+      },
+      {
+        "text": "Cut away any small bad spots with a knife.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a small paring knife cutting a tiny dark spot out of the skin of a sweet potato, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-7.jpg"
+      },
+      {
+        "text": "Dry the potatoes with a towel, so they don't slip when you cut them.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a hand drying a clean sweet potato with a folded kitchen towel on the marble counter. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-8.jpg"
+      },
+      {
+        "text": "Now to cut them evenly.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a clean dry sweet potato on a wooden cutting board beside a large chef's knife with a black handle, ready to cut. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-9.jpg"
+      }
+    ],
+    "step-2": [
+      {
+        "text": "Step two. Cut a thin slice off one side of each potato, and lay it flat, so it cannot roll.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a large chef's knife slicing a thin lengthwise slice off one side of a sweet potato on a wooden cutting board, the orange-fleshed sweet potato flesh showing, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-1.jpg"
+      },
+      {
+        "text": "For cubes, slice the potato into planks, then sticks, then cubes about three quarters of an inch, or two centimeters, wide.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: neat, even cubes of orange-fleshed sweet potato on a wooden cutting board, a large chef's knife lying beside them, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-2.jpg"
+      },
+      {
+        "text": "For wedges, cut the potato in half lengthwise, then into long wedges.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: long, even wedges of orange-fleshed sweet potato with the skin on, lined up on a wooden cutting board, a knife behind them. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-3.jpg"
+      },
+      {
+        "text": "For fries, cut sticks about half an inch, or one centimeter, thick.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: thin, even sticks of orange-fleshed sweet potato, like fries, in a neat pile on a wooden cutting board, a hand placing one more stick on the pile. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-4.jpg"
+      },
+      {
+        "text": "Cut everything the same size, because small pieces burn while big pieces stay hard.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: on a wooden cutting board, a pile of identical orange-fleshed sweet potato cubes on the left and a messy mix of tiny slivers and big chunks on the right, a hand pointing at the messy pile. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-5.jpg"
+      },
+      {
+        "text": "Keep your fingertips curled under, away from the blade.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: close-up of a hand with fingertips curled under holding a sweet potato steady while a knife cuts it, the knuckles guiding the blade. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-6.jpg"
+      },
+      {
+        "text": "Put the cut pieces into a large bowl.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a hand sweeping orange-fleshed sweet potato cubes from a wooden cutting board into a large glass mixing bowl. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-7.jpg"
+      },
+      {
+        "text": "Now to dry and season them.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a large glass mixing bowl of orange-fleshed sweet potato cubes on the marble counter beside a stack of white paper towels, a plain glass bottle of oil with no label and a small bowl of coarse salt. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-8.jpg"
+      }
+    ],
+    "step-3": [
+      {
+        "text": "Step three. Pat the pieces very dry with a clean towel or paper towels.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a hand pressing a white paper towel onto orange-fleshed sweet potato cubes spread on a clean kitchen towel, patting them dry, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-1.jpg"
+      },
+      {
+        "text": "Water on the surface turns to steam, and steam makes them soft.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: close-up of a wet, shiny orange-fleshed sweet potato cube with water droplets beside a dry, matte orange-fleshed sweet potato cube on a clean white towel. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-2.jpg"
+      },
+      {
+        "text": "Put them in a dry bowl, and add about one tablespoon of oil for every pound, or about half a kilo.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a hand holding a tablespoon of oil from a plain glass bottle with no label over orange-fleshed sweet potato cubes in a dry glass mixing bowl, pouring it over them. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-3.jpg"
+      },
+      {
+        "text": "Toss until every piece has a thin, even shine.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: two hands tossing orange-fleshed sweet potato cubes in a glass mixing bowl, the cubes glossy with a thin, even coat of oil, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-4.jpg"
+      },
+      {
+        "text": "Add half a teaspoon of salt, a pinch of pepper, and half a teaspoon of paprika.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a hand sprinkling red paprika and salt over orange-fleshed sweet potato cubes in a glass mixing bowl, a pepper mill beside the bowl. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-5.jpg"
+      },
+      {
+        "text": "Garlic powder works too.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a small bowl of pale garlic powder with a tiny spoon beside a glass mixing bowl of seasoned orange-fleshed sweet potato cubes. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-6.jpg"
+      },
+      {
+        "text": "Toss again, so the spices stick evenly.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a spoon tossing seasoned orange-fleshed sweet potato cubes in a glass mixing bowl, the cubes evenly coated with orange-red spice. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-7.jpg"
+      },
+      {
+        "text": "Don't add sugar or syrup yet, because it burns at high heat.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a small bowl of white sugar and a plain glass jar of syrup pushed to the far side of the marble counter, a hand raised flat in a stop gesture, a glass bowl of seasoned orange-fleshed sweet potato cubes in front. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-8.jpg"
+      },
+      {
+        "text": "Next, the basket.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a hand opening the pull-out drawer of a black basket-style air fryer with a pull-out drawer on the marble counter, the empty perforated basket inside. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-9.jpg"
+      }
+    ],
+    "step-4": [
+      {
+        "text": "Step four. Preheat the air fryer to 400 degrees Fahrenheit, or 200 Celsius, for about three minutes.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a hand turning the dial of a black basket-style air fryer with a pull-out drawer on the marble counter, the machine running, the drawer closed. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-1.jpg"
+      },
+      {
+        "text": "A hot basket starts crisping the moment the pieces land.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: close-up of the empty, hot, shiny perforated basket inside the pull-out drawer of a black basket-style air fryer with a pull-out drawer, a little heat shimmer rising, a hand holding the drawer handle. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-2.jpg"
+      },
+      {
+        "text": "Spread the potatoes in a single layer, with small gaps between them.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: seen from above, orange-fleshed sweet potato cubes in a single layer with small gaps between them in the basket of the pull-out drawer of a black basket-style air fryer with a pull-out drawer. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-3.jpg"
+      },
+      {
+        "text": "This is the mistake that makes them soggy: a crowded basket traps steam, because hot air cannot reach every side.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: seen from above, the basket of the pull-out drawer of a black basket-style air fryer with a pull-out drawer piled high with heaped, overlapping orange-fleshed sweet potato cubes, steam rising from the pile. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-4.jpg"
+      },
+      {
+        "text": "If your pieces will not fit in one layer, cook two batches.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: two glass bowls of orange-fleshed sweet potato cubes on the marble counter beside a black basket-style air fryer with a pull-out drawer, a hand taking the first bowl, the second bowl waiting. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-5.jpg"
+      },
+      {
+        "text": "Don't pile them up, even if it saves time.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a hand raised flat in a stop gesture above a full, heaped basket of orange-fleshed sweet potato cubes in the open pull-out drawer of a black basket-style air fryer with a pull-out drawer. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-6.jpg"
+      },
+      {
+        "text": "Two batches of crispy pieces beat one batch of soft ones.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: on the marble counter, a white plate of golden crispy orange-fleshed sweet potato cubes on the left and a plate of pale, soft, limp orange-fleshed sweet potato cubes on the right, a hand pointing at the crispy plate. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-7.jpg"
+      },
+      {
+        "text": "Slide the drawer back in, and check that it clicks shut.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a hand sliding the pull-out drawer of a black basket-style air fryer with a pull-out drawer closed on the marble counter. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-8.jpg"
+      },
+      {
+        "text": "Next, the cooking.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a closed a black basket-style air fryer with a pull-out drawer on the marble counter, a hand pointing toward it, the kitchen window behind. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-9.jpg"
+      }
+    ],
+    "step-5": [
+      {
+        "text": "Step five. Set the timer for twelve to fifteen minutes for cubes, at 400 degrees Fahrenheit, or 200 Celsius.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a hand turning the dial of a small round kitchen timer with a plain blank face on the marble counter beside a black basket-style air fryer with a pull-out drawer, the drawer closed. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-1.jpg"
+      },
+      {
+        "text": "Fries take fifteen to twenty minutes, depending on how thick they are.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: close-up of thin orange-fleshed sweet potato fries in a single layer in the basket of the open pull-out drawer of a black basket-style air fryer with a pull-out drawer, golden at the edges. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-2.jpg"
+      },
+      {
+        "text": "Halfway through, pull out the drawer carefully, and shake it, or flip the pieces with tongs.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a hand holding the handle of the pull-out drawer of a black basket-style air fryer with a pull-out drawer and shaking the basket so orange-fleshed sweet potato cubes tumble, the other hand holding metal tongs. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-3.jpg"
+      },
+      {
+        "text": "This browns the other side, and it frees any pieces that stick together.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: close-up of orange-fleshed sweet potato cubes in the basket of a black basket-style air fryer with a pull-out drawer, some turned over to show golden brown undersides, a pair of tongs lifting one. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-4.jpg"
+      },
+      {
+        "text": "Return the drawer, and cook until the edges are browned and crisp.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a hand pushing the pull-out drawer of a black basket-style air fryer with a pull-out drawer back into the machine, a little steam escaping at the edge. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-5.jpg"
+      },
+      {
+        "text": "Pierce one with a fork.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a fork piercing one golden orange-fleshed sweet potato cube in the basket of a black basket-style air fryer with a pull-out drawer, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-6.jpg"
+      },
+      {
+        "text": "It should slide in easily.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a fork sliding easily into a soft, golden orange-fleshed sweet potato cube, the bright orange flesh showing, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-7.jpg"
+      },
+      {
+        "text": "If the middle is still firm, add two or three minutes.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a hand holding a broken-open orange-fleshed sweet potato cube showing a firm, pale, slightly raw center above the basket of a black basket-style air fryer with a pull-out drawer. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-8.jpg"
+      },
+      {
+        "text": "Let the pieces rest for a minute, because they crisp up as they cool.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: golden crispy orange-fleshed sweet potato fries and cubes spread on a white plate to cool, a little steam rising. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-9.jpg"
+      },
+      {
+        "text": "Now for whole potatoes.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: three whole medium sweet potatoes with copper-orange skin on the marble counter beside a black basket-style air fryer with a pull-out drawer. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-10.jpg"
+      }
+    ],
+    "step-6": [
+      {
+        "text": "Step six. For baked sweet potatoes, choose medium ones that are the same size.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: two medium sweet potatoes of the same size side by side on the marble counter, a hand resting beside them. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-1.jpg"
+      },
+      {
+        "text": "Scrub them, dry them well, and prick each one all over with a fork, so steam can escape.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a hand pricking a whole sweet potato all over with a fork on a wooden cutting board, small holes visible in the copper skin, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-2.jpg"
+      },
+      {
+        "text": "Rub a little oil and salt onto the skin.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a hand rubbing oil and coarse salt onto the skin of a whole sweet potato, the skin shiny, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-3.jpg"
+      },
+      {
+        "text": "Place them in the basket, with space between them.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: seen from above, two whole oiled sweet potatoes lying in the basket of the open pull-out drawer of a black basket-style air fryer with a pull-out drawer with space between them. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-4.jpg"
+      },
+      {
+        "text": "Cook at 400 degrees Fahrenheit, or 200 Celsius, for thirty-five to forty-five minutes, and turn them over halfway.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a hand using tongs to turn a whole sweet potato over in the basket of a black basket-style air fryer with a pull-out drawer, the skin wrinkled and browning. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-5.jpg"
+      },
+      {
+        "text": "They are done when a knife slides into the middle with no resistance.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a small knife sliding into the middle of a whole baked sweet potato with no resistance, the skin wrinkled and dark, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-6.jpg"
+      },
+      {
+        "text": "Hold them with tongs, because the skin is very hot.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: metal tongs lifting a hot baked whole sweet potato out of the basket of a black basket-style air fryer with a pull-out drawer, steam rising. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-7.jpg"
+      },
+      {
+        "text": "Let them rest for five minutes, then slit them open, and watch out for steam.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a hand slitting a baked sweet potato open lengthwise on a white plate, the bright orange-fleshed sweet potato flesh inside and steam rising. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-8.jpg"
+      },
+      {
+        "text": "Last, serve them.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a hand setting a white plate with a split baked orange-fleshed sweet potato and a spoonful of yogurt on the marble counter. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-9.jpg"
+      }
+    ],
+    "step-7": [
+      {
+        "text": "Step seven. Serve the potatoes right away, while the edges are crisp.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a hand setting a white plate of hot crispy golden orange-fleshed sweet potato cubes on the marble counter, steam rising. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-1.jpg"
+      },
+      {
+        "text": "For cubes and fries, add a pinch more salt and a squeeze of lime or lemon while they are hot.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a hand squeezing a lime half over a plate of crispy orange-fleshed sweet potato fries and cubes, juice drops falling, a pinch of salt in the other hand. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-2.jpg"
+      },
+      {
+        "text": "A little butter, honey or maple syrup goes well on baked potatoes, once they are cooked.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a hand drizzling honey over a split baked orange-fleshed sweet potato topped with a small piece of melting butter. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-3.jpg"
+      },
+      {
+        "text": "Cinnamon is a sweet option, and chili flakes add some heat.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: two small bowls on the marble counter, one of ground cinnamon and one of red chili flakes, a hand reaching for the cinnamon beside a plate of orange-fleshed sweet potato cubes. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-4.jpg"
+      },
+      {
+        "text": "Dip fries in yogurt, or in a sauce you like.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a hand dipping a golden orange-fleshed sweet potato fry into a small white bowl of creamy yogurt dip, a plate of fries beside it. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-5.jpg"
+      },
+      {
+        "text": "Taste one, and adjust the salt.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a hand holding a golden crispy orange-fleshed sweet potato cube on a fork in front of the plate, a small bowl of salt beside it. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-6.jpg"
+      },
+      {
+        "text": "Crispy sweet potatoes soften as they sit, so don't leave them waiting in the basket.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: the pull-out drawer of a black basket-style air fryer with a pull-out drawer pulled out with limp, soft, pale orange-fleshed sweet potato cubes left sitting in the basket, a hand reaching to take the drawer away. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-7.jpg"
+      }
+    ],
+    "step-8": [
+      {
+        "text": "Most problems come down to moisture and crowding.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a white plate of soft, pale, soggy orange-fleshed sweet potato cubes beside a plate of golden crisp orange-fleshed sweet potato cubes, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-8-1.jpg"
+      },
+      {
+        "text": "If the potatoes are soggy, dry them better, and cook smaller batches.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a hand patting orange-fleshed sweet potato cubes dry with a paper towel, a half-full basket of a black basket-style air fryer with a pull-out drawer beside them. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-8-2.jpg"
+      },
+      {
+        "text": "If the edges burn while the middle is hard, your pieces were uneven, so cut them the same size.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a cut-open orange-fleshed sweet potato cube with dark burnt edges and a pale hard middle, beside tiny burnt slivers on a white plate, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-8-3.jpg"
+      },
+      {
+        "text": "If they stick to the basket, add a little more oil, and check that the basket is clean.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: orange-fleshed sweet potato cubes stuck to the perforated basket of the pull-out drawer of a black basket-style air fryer with a pull-out drawer, a hand holding a spatula lifting one off. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-8-4.jpg"
+      },
+      {
+        "text": "If they are not crisp enough, add two more minutes, and shake again.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a hand shaking the drawer of a black basket-style air fryer with a pull-out drawer with pale orange-fleshed sweet potato cubes inside, the other hand holding a small round kitchen timer with a plain blank face. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-8-5.jpg"
+      },
+      {
+        "text": "If a whole potato is hard in the middle, give it ten more minutes.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a halved baked sweet potato with a firm, pale, undercooked center beside a fully soft baked orange-fleshed sweet potato, on a white plate. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-8-6.jpg"
+      }
+    ],
+    "step-9": [
+      {
+        "text": "One sweet potato gives you three different dishes.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a whole sweet potato in the middle of the marble counter with three small empty white plates arranged around it. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-9-1.jpg"
+      },
+      {
+        "text": "Cubes are quick, and they go well in grain bowls and salads.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a white bowl of grains topped with golden crispy orange-fleshed sweet potato cubes and salad greens, a fork resting in it. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-9-2.jpg"
+      },
+      {
+        "text": "Fries are great for dipping, and they make a fun side.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a white plate of golden orange-fleshed sweet potato fries with a small bowl of dipping sauce beside it. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-9-3.jpg"
+      },
+      {
+        "text": "Baked potatoes make a filling meal with beans, cheese or yogurt.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a split baked orange-fleshed sweet potato on a white plate topped with black beans, melted cheese and a spoonful of yogurt. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-9-4.jpg"
+      },
+      {
+        "text": "Try one style this week, then try another.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a hand picking up a sweet potato from the marble counter, a black basket-style air fryer with a pull-out drawer already waiting beside it. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-9-5.jpg"
+      },
+      {
+        "text": "Keep the one your family likes best.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: two forks reaching for golden orange-fleshed sweet potato cubes on a shared white plate. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-9-6.jpg"
+      }
+    ],
+    "step-10": [
+      {
+        "text": "Store raw sweet potatoes in a cool, dry, dark place, not in the fridge.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: whole sweet potatoes in an open wooden crate on a shelf in a dark pantry cupboard. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-10-1.jpg"
+      },
+      {
+        "text": "Cold can make them hard in the middle.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a hand lifting a whole sweet potato out of the vegetable drawer of an open refrigerator. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-10-2.jpg"
+      },
+      {
+        "text": "Let cooked potatoes cool, then keep them in an airtight container in the fridge, for three to four days.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a hand pressing the lid closed on a clear glass airtight container of cooked orange-fleshed sweet potato cubes on a refrigerator shelf. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-10-3.jpg"
+      },
+      {
+        "text": "To reheat, use the air fryer at 350 degrees Fahrenheit, or 180 Celsius, for three to four minutes.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a hand tipping cooked orange-fleshed sweet potato cubes from a glass container into the basket of the open pull-out drawer of a black basket-style air fryer with a pull-out drawer. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-10-4.jpg"
+      },
+      {
+        "text": "The microwave works, but the pieces come out soft.",
+        "prompt": "In a cozy farmhouse kitchen with a black gas range, a white marble counter, a cream tile backsplash and a window: a hand placing a plate of orange-fleshed sweet potato cubes into an open microwave oven. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a chocolate-brown cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-10-5.jpg"
+      }
+    ]
+  },
+  "extras": {
+    "intro": {
+      "pose": "chef",
+      "diagram": "air-fryer-basket",
+      "title": "What makes potatoes crisp",
+      "mode": "even",
+      "chips": [
+        {
+          "on": "even",
+          "label": "Even pieces",
+          "sub": "they finish together",
+          "mode": "even"
+        },
+        {
+          "on": "dry",
+          "label": "Dry first",
+          "sub": "wet pieces steam",
+          "mode": "dry"
+        },
+        {
+          "on": "oil",
+          "label": "A thin coat",
+          "sub": "oil helps them brown",
+          "mode": "dry"
+        },
+        {
+          "on": "room",
+          "label": "Room to crisp",
+          "sub": "one layer, small gaps",
+          "mode": "air"
+        },
+        {
+          "on": "Shake",
+          "label": "Shake halfway",
+          "sub": "every side gets a turn",
+          "mode": "shake"
+        }
+      ],
+      "gags": []
+    },
+    "step-1": {
+      "ticks": [
+        {
+          "shot": 5,
+          "on": "Scrub",
+          "label": "Brush, cold water"
+        }
+      ],
+      "facts": [],
+      "cards": [
+        {
+          "shot": 4,
+          "on": "Skip",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "Soft, wrinkled potatoes: they cook unevenly.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [
+        {
+          "shot": 8,
+          "on": "Dry",
+          "pose": "point",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": []
+    },
+    "step-2": {
+      "ticks": [
+        {
+          "shot": 4,
+          "on": "fries",
+          "label": "Fries: half-inch sticks"
+        }
+      ],
+      "facts": [
+        {
+          "shot": 2,
+          "on": "cubes",
+          "kind": "measure",
+          "big": "¾ inch",
+          "small": "or 2 cm, for cubes",
+          "dur": 4.0
+        }
+      ],
+      "cards": [],
+      "gags": [
+        {
+          "shot": 6,
+          "on": "fingertips",
+          "pose": "point",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": [
+        {
+          "shot": 5,
+          "on": "same",
+          "name": "air-fryer-basket",
+          "mode": "even",
+          "title": "Why size matters",
+          "dur": 4.8
+        }
+      ]
+    },
+    "step-3": {
+      "ticks": [
+        {
+          "shot": 4,
+          "on": "Toss",
+          "label": "Thin, even shine"
+        }
+      ],
+      "facts": [
+        {
+          "shot": 3,
+          "on": "add",
+          "kind": "measure",
+          "big": "1 tbsp oil",
+          "small": "for every pound of potatoes",
+          "dur": 4.0
+        },
+        {
+          "shot": 5,
+          "on": "Add",
+          "kind": "measure",
+          "big": "½ tsp salt",
+          "small": "and ½ tsp paprika",
+          "dur": 4.0
+        }
+      ],
+      "cards": [
+        {
+          "shot": 8,
+          "on": "sugar",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "Adding sugar or syrup early: it burns.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [],
+      "diagrams": [
+        {
+          "shot": 2,
+          "on": "Water",
+          "name": "air-fryer-basket",
+          "mode": "dry",
+          "title": "Why wet pieces stay soft",
+          "dur": 4.8
+        }
+      ]
+    },
+    "step-4": {
+      "ticks": [
+        {
+          "shot": 8,
+          "on": "Slide",
+          "label": "Check it clicks shut"
+        }
+      ],
+      "facts": [
+        {
+          "shot": 1,
+          "on": "Preheat",
+          "kind": "measure",
+          "big": "400°F",
+          "small": "200°C, about 3 minutes",
+          "dur": 4.0
+        }
+      ],
+      "cards": [
+        {
+          "shot": 6,
+          "on": "pile",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "Piling the basket full to save time.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [],
+      "diagrams": [
+        {
+          "shot": 2,
+          "on": "hot",
+          "name": "air-fryer-basket",
+          "mode": "air",
+          "title": "Why gaps matter",
+          "dur": 4.8
+        },
+        {
+          "shot": 4,
+          "on": "mistake",
+          "name": "air-fryer-basket",
+          "mode": "crowd",
+          "title": "What a full basket does",
+          "dur": 4.8
+        }
+      ]
+    },
+    "step-5": {
+      "ticks": [
+        {
+          "shot": 2,
+          "on": "Fries",
+          "label": "Thicker fries need longer"
+        },
+        {
+          "shot": 6,
+          "on": "Pierce",
+          "label": "Fork test"
+        }
+      ],
+      "facts": [
+        {
+          "shot": 1,
+          "on": "timer",
+          "kind": "timer",
+          "big": "12–15 min",
+          "small": "cubes, 400°F (200°C)",
+          "dur": 4.0
+        }
+      ],
+      "cards": [
+        {
+          "shot": 9,
+          "on": "rest",
+          "kind": "why",
+          "title": "Why it works",
+          "text": "They crisp up as they cool.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [
+        {
+          "shot": 7,
+          "on": "should",
+          "pose": "thumbs",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": [
+        {
+          "shot": 3,
+          "on": "Halfway",
+          "name": "air-fryer-basket",
+          "mode": "shake",
+          "title": "Why you shake halfway",
+          "dur": 4.8
+        }
+      ]
+    },
+    "step-6": {
+      "ticks": [
+        {
+          "shot": 2,
+          "on": "prick",
+          "label": "Prick all over"
+        },
+        {
+          "shot": 6,
+          "on": "done",
+          "label": "Knife slides in"
+        }
+      ],
+      "facts": [
+        {
+          "shot": 5,
+          "on": "Cook",
+          "kind": "timer",
+          "big": "35–45 min",
+          "small": "400°F (200°C), turn halfway",
+          "dur": 4.0
+        }
+      ],
+      "cards": [
+        {
+          "shot": 7,
+          "on": "tongs",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "Grabbing hot potatoes with bare hands.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [],
+      "diagrams": []
+    },
+    "step-7": {
+      "ticks": [
+        {
+          "shot": 2,
+          "on": "pinch",
+          "label": "Salt and lime"
+        },
+        {
+          "shot": 6,
+          "on": "Taste",
+          "label": "Taste, adjust"
+        }
+      ],
+      "facts": [],
+      "cards": [
+        {
+          "shot": 7,
+          "on": "soften",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "Leaving them in the basket: they go soft.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [
+        {
+          "shot": 4,
+          "on": "Cinnamon",
+          "pose": "idea",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": []
+    },
+    "step-8": {
+      "ticks": [],
+      "facts": [
+        {
+          "shot": 6,
+          "on": "whole",
+          "kind": "timer",
+          "big": "+10 min",
+          "small": "for a whole potato",
+          "dur": 4.0
+        }
+      ],
+      "cards": [
+        {
+          "shot": 3,
+          "on": "edges",
+          "kind": "why",
+          "title": "Why it works",
+          "text": "Even pieces finish at the same time.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [],
+      "diagrams": []
+    },
+    "step-9": {
+      "ticks": [],
+      "facts": [],
+      "cards": [],
+      "gags": [
+        {
+          "shot": 5,
+          "on": "Try",
+          "pose": "idea",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": []
+    },
+    "step-10": {
+      "ticks": [],
+      "facts": [
+        {
+          "shot": 4,
+          "on": "reheat",
+          "kind": "timer",
+          "big": "350°F",
+          "small": "180°C, 3 to 4 minutes",
+          "dur": 4.0
+        }
+      ],
+      "cards": [
+        {
+          "shot": 2,
+          "on": "Cold",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "Storing raw potatoes in the fridge: the middle turns hard.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [],
+      "diagrams": []
+    }
+  },
+  "short": [
+    "1-6",
+    "3-4",
+    "5-3"
+  ]
+}

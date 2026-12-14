@@ -1,0 +1,403 @@
+{
+ "extras": {
+  "intro": {
+   "pose": "chef",
+   "diagram": "air-fryer-basket",
+   "title": "What makes potatoes crisp",
+   "mode": "even",
+   "chips": [
+    {
+     "on": "even",
+     "label": "Even pieces",
+     "sub": "they finish together",
+     "mode": "even"
+    },
+    {
+     "on": "dry",
+     "label": "Dry first",
+     "sub": "wet pieces steam",
+     "mode": "dry"
+    },
+    {
+     "on": "oil",
+     "label": "A thin coat",
+     "sub": "oil helps them brown",
+     "mode": "dry"
+    },
+    {
+     "on": "room",
+     "label": "Room to crisp",
+     "sub": "one layer, small gaps",
+     "mode": "air"
+    },
+    {
+     "on": "Shake",
+     "label": "Shake halfway",
+     "sub": "every side gets a turn",
+     "mode": "shake"
+    }
+   ],
+   "gags": []
+  },
+  "step-1": {
+   "ticks": [
+    {
+     "shot": 5,
+     "on": "Scrub",
+     "label": "Brush, cold water"
+    }
+   ],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 4,
+     "on": "Skip",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Soft, wrinkled potatoes: they cook unevenly.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 8,
+     "on": "Dry",
+     "pose": "point",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": []
+  },
+  "step-2": {
+   "ticks": [
+    {
+     "shot": 4,
+     "on": "fries",
+     "label": "Fries: half-inch sticks"
+    }
+   ],
+   "facts": [
+    {
+     "shot": 2,
+     "on": "cubes",
+     "kind": "measure",
+     "big": "¾ inch",
+     "small": "or 2 cm, for cubes",
+     "dur": 4.0
+    }
+   ],
+   "cards": [],
+   "gags": [
+    {
+     "shot": 6,
+     "on": "fingertips",
+     "pose": "point",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": [
+    {
+     "shot": 5,
+     "on": "same",
+     "name": "air-fryer-basket",
+     "mode": "even",
+     "title": "Why size matters",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-3": {
+   "ticks": [
+    {
+     "shot": 4,
+     "on": "Toss",
+     "label": "Thin, even shine"
+    }
+   ],
+   "facts": [
+    {
+     "shot": 3,
+     "on": "add",
+     "kind": "measure",
+     "big": "1 tbsp oil",
+     "small": "for every pound of potatoes",
+     "dur": 4.0
+    },
+    {
+     "shot": 5,
+     "on": "Add",
+     "kind": "measure",
+     "big": "½ tsp salt",
+     "small": "and ½ tsp paprika",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 8,
+     "on": "sugar",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Adding sugar or syrup early: it burns.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [],
+   "diagrams": [
+    {
+     "shot": 2,
+     "on": "Water",
+     "name": "air-fryer-basket",
+     "mode": "dry",
+     "title": "Why wet pieces stay soft",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-4": {
+   "ticks": [
+    {
+     "shot": 8,
+     "on": "Slide",
+     "label": "Check it clicks shut"
+    }
+   ],
+   "facts": [
+    {
+     "shot": 1,
+     "on": "Preheat",
+     "kind": "measure",
+     "big": "400°F",
+     "small": "200°C, about 3 minutes",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 6,
+     "on": "pile",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Piling the basket full to save time.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [],
+   "diagrams": [
+    {
+     "shot": 2,
+     "on": "hot",
+     "name": "air-fryer-basket",
+     "mode": "air",
+     "title": "Why gaps matter",
+     "dur": 4.8
+    },
+    {
+     "shot": 4,
+     "on": "mistake",
+     "name": "air-fryer-basket",
+     "mode": "crowd",
+     "title": "What a full basket does",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-5": {
+   "ticks": [
+    {
+     "shot": 2,
+     "on": "Fries",
+     "label": "Thicker fries need longer"
+    },
+    {
+     "shot": 6,
+     "on": "Pierce",
+     "label": "Fork test"
+    }
+   ],
+   "facts": [
+    {
+     "shot": 1,
+     "on": "timer",
+     "kind": "timer",
+     "big": "12–15 min",
+     "small": "cubes, 400°F (200°C)",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 9,
+     "on": "rest",
+     "kind": "why",
+     "title": "Why it works",
+     "text": "They crisp up as they cool.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 7,
+     "on": "should",
+     "pose": "thumbs",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": [
+    {
+     "shot": 3,
+     "on": "Halfway",
+     "name": "air-fryer-basket",
+     "mode": "shake",
+     "title": "Why you shake halfway",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-6": {
+   "ticks": [
+    {
+     "shot": 2,
+     "on": "prick",
+     "label": "Prick all over"
+    },
+    {
+     "shot": 6,
+     "on": "done",
+     "label": "Knife slides in"
+    }
+   ],
+   "facts": [
+    {
+     "shot": 5,
+     "on": "Cook",
+     "kind": "timer",
+     "big": "35–45 min",
+     "small": "400°F (200°C), turn halfway",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 7,
+     "on": "tongs",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Grabbing hot potatoes with bare hands.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [],
+   "diagrams": []
+  },
+  "step-7": {
+   "ticks": [
+    {
+     "shot": 2,
+     "on": "pinch",
+     "label": "Salt and lime"
+    },
+    {
+     "shot": 6,
+     "on": "Taste",
+     "label": "Taste, adjust"
+    }
+   ],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 7,
+     "on": "soften",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Leaving them in the basket: they go soft.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 4,
+     "on": "Cinnamon",
+     "pose": "idea",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": []
+  },
+  "step-8": {
+   "ticks": [],
+   "facts": [
+    {
+     "shot": 6,
+     "on": "whole",
+     "kind": "timer",
+     "big": "+10 min",
+     "small": "for a whole potato",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 3,
+     "on": "edges",
+     "kind": "why",
+     "title": "Why it works",
+     "text": "Even pieces finish at the same time.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [],
+   "diagrams": []
+  },
+  "step-9": {
+   "ticks": [],
+   "facts": [],
+   "cards": [],
+   "gags": [
+    {
+     "shot": 5,
+     "on": "Try",
+     "pose": "idea",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": []
+  },
+  "step-10": {
+   "ticks": [],
+   "facts": [
+    {
+     "shot": 4,
+     "on": "reheat",
+     "kind": "timer",
+     "big": "350°F",
+     "small": "180°C, 3 to 4 minutes",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 2,
+     "on": "Cold",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Storing raw potatoes in the fridge: the middle turns hard.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [],
+   "diagrams": []
+  }
+ },
+ "shots": {},
+ "short": [
+  "1-6",
+  "3-4",
+  "5-3"
+ ]
+}

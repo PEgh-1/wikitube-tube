@@ -569,5 +569,36 @@
    ],
    "side": "left"
   }
+ },
+ "2026-12-19-cook-sweet-potatoes-air-fryer": {
+  "photo": "thumbs/sweetpotato.jpg",
+  "position": "72% 62%",
+  "zoom": 1.35,
+  "lines": [
+   {
+    "text": "CRISPY",
+    "hi": true,
+    "size": 150
+   },
+   {
+    "text": "NOT SOGGY",
+    "size": 130
+   }
+  ],
+  "badge": "AIR FRYER",
+  "mascot": "chef",
+  "layout": "full",
+  "full": {
+   "lines": [
+    {
+     "text": "CRISPY"
+    },
+    {
+     "text": "NOT SOGGY",
+     "hi": true
+    }
+   ],
+   "side": "left"
+  }
  }
 }

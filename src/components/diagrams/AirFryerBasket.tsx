@@ -123,7 +123,7 @@ export const AirFryerBasket: React.FC<{ mode: string; local: number; width?: num
     const sheen = interpolate(local, [6, 30], [0, 1], clamp);
     return svg(
       <>
-        {label(400, 64, "Water steams, oil browns", 46, C.ink, "middle")}
+        {label(400, 64, "Water turns to steam", 46, C.ink, "middle")}
         <path d="M70 392 H370" stroke={C.ink} strokeWidth={8} strokeLinecap="round" />
         <path d="M430 392 H730" stroke={C.ink} strokeWidth={8} strokeLinecap="round" />
         {/* morceau mouillé : gouttes qui deviennent vapeur */}

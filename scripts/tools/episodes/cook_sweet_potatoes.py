@@ -44,7 +44,7 @@ P = {
  ],
  3: [
   K + f"a hand pressing a white paper towel onto {SP} cubes spread on a clean kitchen towel, patting them dry, close-up.",
-  K + f"close-up of a wet, shiny {SP} cube with water droplets beside a dry, matte {SP} cube on a clean white towel.",
+  K + f"close-up of a handful of small bite-size {SP} cubes, each about as wide as a fingertip, on a clean white towel: the cubes on the left are wet and shiny with water droplets, the cubes on the right are dry and matte, a fingertip touching one cube for scale.",
   K + f"a hand holding a tablespoon of oil from a plain glass bottle with no label over {SP} cubes in a dry glass mixing bowl, pouring it over them.",
   K + f"two hands tossing {SP} cubes in a glass mixing bowl, the cubes glossy with a thin, even coat of oil, close-up.",
   K + f"a hand sprinkling red paprika and salt over {SP} cubes in a glass mixing bowl, a pepper mill beside the bowl.",

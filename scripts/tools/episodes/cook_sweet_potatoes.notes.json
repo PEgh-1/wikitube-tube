@@ -21,7 +21,7 @@
     {
      "on": "oil",
      "label": "A thin coat",
-     "sub": "oil helps them brown",
+     "sub": "a thin, even shine",
      "mode": "dry"
     },
     {
@@ -54,7 +54,7 @@
      "on": "Skip",
      "kind": "avoid",
      "title": "Avoid",
-     "text": "Soft, wrinkled potatoes: they cook unevenly.",
+     "text": "Soft, wrinkled or moldy potatoes.",
      "dur": 4.4
     }
    ],

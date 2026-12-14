@@ -509,5 +509,25 @@
       "publishAt": "2026-12-16T11:30:00.000Z",
       "url": "https://youtube.com/shorts/2t3i0fAzXh8"
     }
+  },
+  {
+    "episodeId": "2026-12-19-cook-sweet-potatoes-air-fryer",
+    "title": "How to Cook Sweet Potatoes in an Air Fryer (The Mistake That Makes Them Soggy)",
+    "long": {
+      "videoId": "oa70jyTChbk",
+      "publishAt": "2026-12-18T16:30:00.000Z",
+      "url": "https://youtu.be/oa70jyTChbk"
+    },
+    "short": {
+      "videoId": "u26Pe-TGTec",
+      "publishAt": "2026-12-18T17:00:00.000Z",
+      "url": "https://youtube.com/shorts/u26Pe-TGTec"
+    },
+    "uploadedAt": "2026-12-14T14:51:47.945Z",
+    "short2": {
+      "videoId": "cnVQiVp6w_c",
+      "publishAt": "2026-12-18T11:30:00.000Z",
+      "url": "https://youtube.com/shorts/cnVQiVp6w_c"
+    }
   }
 ]

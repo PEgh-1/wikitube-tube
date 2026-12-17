@@ -600,5 +600,36 @@
    ],
    "side": "left"
   }
+ },
+ "2026-12-20-cook-quinoa": {
+  "photo": "thumbs/quinoa.jpg",
+  "position": "50% 60%",
+  "zoom": 1.15,
+  "lines": [
+   {
+    "text": "FLUFFY",
+    "hi": true,
+    "size": 150
+   },
+   {
+    "text": "NOT MUSHY",
+    "size": 130
+   }
+  ],
+  "badge": "QUINOA",
+  "mascot": "chef",
+  "layout": "full",
+  "full": {
+   "lines": [
+    {
+     "text": "FLUFFY"
+    },
+    {
+     "text": "NOT MUSHY",
+     "hi": true
+    }
+   ],
+   "side": "left"
+  }
  }
 }

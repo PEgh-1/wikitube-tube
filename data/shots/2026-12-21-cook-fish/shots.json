@@ -1,0 +1,922 @@
+{
+  "episodeId": "2026-12-21-cook-fish",
+  "version": 3,
+  "source": "gemini-web (navigateur, sans API)",
+  "style": "Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+  "hero": {
+    "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: one small rectangular portion-size cooked white fish fillet, about the size of a hand, golden brown on top and opaque white where it flakes, lying in a black nonstick skillet, a hand lifting a flake of it with a metal fork, a lemon wedge beside the pan, three-quarter view. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+    "file": "hero.jpg"
+  },
+  "youneed": {
+    "prompt": "Flat lay photographed from directly above on a light oak wooden surface, items neatly arranged with clear space between them: three small rectangular portion-size raw white fish fillets, each about the size of a hand, on a white plate, an empty black nonstick skillet, a plain glass bottle of pale golden cooking oil with no label, a wide flat metal fish spatula, a plain white roll of paper towels, a small bowl of coarse salt beside a small bowl of black pepper, and at the edge a metal dinner fork and one whole yellow lemon. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+    "file": "youneed.jpg",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  "mistakesSubtitle": "that make fish stick and fall apart",
+  "mistakes": [
+    {
+      "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: one small rectangular portion-size raw white fish fillet, about the size of a hand, covered in water droplets, being lowered by a hand into a black nonstick skillet on a burner that is turned off, no sizzle, no steam, the oil lying flat and still, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+      "file": "mistake-1.jpg",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a flat metal spatula prying at one small rectangular portion-size white fish fillet, about the size of a hand, which is torn, with half of it left stuck to the bottom of a black nonstick skillet, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+      "file": "mistake-2.jpg",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a black nonstick skillet holding one small rectangular portion-size white fish fillet, about the size of a hand, broken into several pieces, a flat metal spatula turning one of the pieces over, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+      "file": "mistake-3.jpg",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "shots": {
+    "step-1": [
+      {
+        "text": "Step one. Pat the fish dry on both sides with paper towels.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: hands pressing a folded white paper towel onto one small rectangular portion-size raw white fish fillet, about the size of a hand, on a white cutting board on the counter, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-1.jpg"
+      },
+      {
+        "text": "Water is the enemy of a golden crust, because wet fish steams instead of searing.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: extreme close-up of one small rectangular portion-size raw white fish fillet, about the size of a hand, on a white cutting board, its surface covered in small glistening water droplets. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-2.jpg"
+      },
+      {
+        "text": "Press firmly, and turn the fillets over to dry the other side.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand pressing a paper towel firmly down on one side of a fish fillet while the other hand turns over one small rectangular portion-size raw white fish fillet, about the size of a hand, on a white cutting board. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-3.jpg"
+      },
+      {
+        "text": "If the towel comes away wet, use a fresh one and go again.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand holding up a damp, crumpled white paper towel while the other hand tears a fresh sheet from a plain white roll, one small rectangular portion-size raw white fish fillet, about the size of a hand, waiting on the cutting board below. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-4.jpg"
+      },
+      {
+        "text": "Cod, haddock and tilapia all work well.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: three small rectangular portion-size raw white fish fillets, each about the size of a hand, lying side by side on a white plate, a hand pointing at them. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-5.jpg"
+      },
+      {
+        "text": "Pick fillets about one inch thick, or two and a half centimeters, so they cook evenly.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand holding one small rectangular portion-size raw white fish fillet, about the size of a hand, on its side between thumb and index finger to show that it is about one inch thick, a second fillet of the same thickness on the plate behind. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-6.jpg"
+      },
+      {
+        "text": "Don't rinse the fish, because the splashing spreads germs around your sink.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: close-up of water splashing off one small rectangular portion-size raw white fish fillet, about the size of a hand, held under a running kitchen tap, droplets flying onto the edge of the sink and the counter around it. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-7.jpg"
+      },
+      {
+        "text": "Next, the seasoning.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a cutting board with one small rectangular portion-size raw white fish fillet, about the size of a hand, and beside it three small bowls: coarse salt, black pepper and red paprika, a hand reaching for the salt. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-8.jpg"
+      }
+    ],
+    "step-2": [
+      {
+        "text": "Step two. Season both sides of each fillet just before cooking.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: fingers sprinkling salt over one small rectangular portion-size raw white fish fillet, about the size of a hand, on a white cutting board right beside the black gas range, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-1.jpg"
+      },
+      {
+        "text": "A good pinch of salt and a little black pepper is all it needs.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: close-up of fingers holding a good pinch of coarse salt above one small rectangular portion-size raw white fish fillet, about the size of a hand, a plain wooden pepper mill beside the board, black pepper flecks on the fish. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-2.jpg"
+      },
+      {
+        "text": "Salt draws water out of the fish, so salting too early makes the surface wet again.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: close-up of one small rectangular portion-size raw white fish fillet, about the size of a hand, with salt crystals on its surface and tiny beads of water forming around the crystals. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-3.jpg"
+      },
+      {
+        "text": "Sprinkle from a little height, so the seasoning lands evenly.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand sprinkling salt from high above one small rectangular portion-size raw white fish fillet, about the size of a hand, the grains falling in an even shower across the fish, on a white cutting board. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-4.jpg"
+      },
+      {
+        "text": "Add a pinch of paprika or garlic powder if you like.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: fingers sprinkling red paprika over one small rectangular portion-size raw white fish fillet, about the size of a hand, a small bowl of garlic powder beside the cutting board. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-5.jpg"
+      },
+      {
+        "text": "Save the lemon and the fresh herbs for serving.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a halved yellow lemon and a small bunch of fresh green parsley on a small white plate set aside at the edge of the counter, one small rectangular portion-size raw white fish fillet, about the size of a hand, seasoned on the cutting board beside it. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-6.jpg"
+      },
+      {
+        "text": "Now for the hot pan.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a black nonstick skillet on the black gas range, a hand reaching for the burner knob, the seasoned fillets waiting on a white plate beside the range. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-7.jpg"
+      }
+    ],
+    "step-3": [
+      {
+        "text": "Step three. Set a nonstick skillet over medium-high heat.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand turning the knob of the gas range, a black nonstick skillet sitting empty over a medium blue gas flame. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-1.jpg"
+      },
+      {
+        "text": "Add one tablespoon of a neutral oil, such as canola or sunflower.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand tipping a metal tablespoon of pale golden oil from a plain glass bottle with no label into a black nonstick skillet on the gas range. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-2.jpg"
+      },
+      {
+        "text": "Tilt the pan, so the oil coats the whole bottom.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand tilting a black nonstick skillet so the oil spreads in a thin, even layer across the whole bottom of the pan. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-3.jpg"
+      },
+      {
+        "text": "Let it warm for about two minutes, until the oil shimmers and flows like water.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: close-up of a thin layer of oil shimmering with fine ripples as it flows across the bottom of a black nonstick skillet over a blue gas flame. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-4.jpg"
+      },
+      {
+        "text": "A pan that is not hot enough is the main reason fish sticks.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a flat metal spatula trying to lift one small rectangular portion-size white fish fillet, about the size of a hand, whose pale underside is glued to the bottom of a black nonstick skillet with flat, still oil, no sizzle, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-5.jpg"
+      },
+      {
+        "text": "If the oil starts to smoke, the pan is too hot, so lift it off the burner for a moment.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand lifting a black nonstick skillet a little above the gas burner, thin wisps of grey smoke rising from the oil in the pan. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-6.jpg"
+      },
+      {
+        "text": "Keep a spatula and a plate within reach, because it all moves fast from here.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a wide flat metal fish spatula and an empty white plate set beside a black nonstick skillet on the gas range, a hand reaching for the plate. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-7.jpg"
+      },
+      {
+        "text": "Now, the careful part: laying the fish in.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand holding one small rectangular portion-size raw white fish fillet, about the size of a hand, above a black nonstick skillet of shimmering oil, about to lay it in, the fillet tilted away from the cook. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-8.jpg"
+      }
+    ],
+    "step-4": [
+      {
+        "text": "Step four. Lay each fillet in the pan, away from you, so the hot oil cannot splash your hand.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand lowering one small rectangular portion-size raw white fish fillet, about the size of a hand, into a black nonstick skillet of shimmering oil, the far end of the fillet touching the pan first, tilted away from the cook. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-1.jpg"
+      },
+      {
+        "text": "Hold the fillet close to the oil, and lower it gently.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: close-up of a hand holding one small rectangular portion-size raw white fish fillet, about the size of a hand, low and very close to the oil in a black nonstick skillet, lowering it gently. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-2.jpg"
+      },
+      {
+        "text": "You should hear a steady sizzle right away.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: close-up of one small rectangular portion-size white fish fillet, about the size of a hand, in a black nonstick skillet, small lively oil bubbles sizzling all around its edges. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-3.jpg"
+      },
+      {
+        "text": "If there is no sizzle, the pan is too cool, and the fish will stick.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: close-up of one small rectangular portion-size raw white fish fillet, about the size of a hand, lying in a black nonstick skillet of flat, still oil, no bubbles, no steam, completely silent. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-4.jpg"
+      },
+      {
+        "text": "Leave space between the fillets, so the pan stays hot and the fish browns instead of steaming.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: seen from above, two fish fillets lying in a black nonstick skillet with clear space between them, a fingertip pointing at the gap. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-5.jpg"
+      },
+      {
+        "text": "If they don't fit, cook them in two batches.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: two fish fillets sizzling in a black nonstick skillet on the gas range, two more raw fillets waiting on a white plate beside the range. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-6.jpg"
+      },
+      {
+        "text": "Keep your face back, and use a spatula, not your fingers.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a flat metal spatula nudging a fillet into place in a black nonstick skillet, the other hand held well back from the pan, no fingers near the oil. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-7.jpg"
+      },
+      {
+        "text": "Now comes the hard part: doing nothing.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: two fish fillets sizzling in a black nonstick skillet on the gas range, both hands resting on the counter edge, waiting. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-8.jpg"
+      }
+    ],
+    "step-5": [
+      {
+        "text": "Step five. Now leave the fish alone, and don't move it.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: one small rectangular portion-size white fish fillet, about the size of a hand, cooking untouched in a black nonstick skillet on the gas range, a hand setting a flat metal spatula down on a small white plate on the counter beside the range. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-1.jpg"
+      },
+      {
+        "text": "Cook the first side for about three to four minutes, depending on thickness.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: one small rectangular portion-size white fish fillet, about the size of a hand, cooking in a black nonstick skillet on the gas range, a small round kitchen timer with a plain blank face on the counter beside the range. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-2.jpg"
+      },
+      {
+        "text": "While it sears, a golden crust forms on the bottom.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: low side view close-up of one small rectangular portion-size white fish fillet, about the size of a hand, cooking in a black nonstick skillet, a thin golden brown crust forming along the bottom edge where it touches the pan. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-3.jpg"
+      },
+      {
+        "text": "That crust is what lets the fillet lift off the pan in one piece.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: close-up of a flat metal spatula sliding easily under one small rectangular portion-size cooked white fish fillet, about the size of a hand, with a golden crust, the whole fillet lifting off a black nonstick skillet in one piece. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-4.jpg"
+      },
+      {
+        "text": "Moving it too soon is what makes fish fall apart.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a flat metal spatula pushing one small rectangular portion-size white fish fillet, about the size of a hand, around in a black nonstick skillet, the fish tearing into flakes and pieces separating in the oil, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-5.jpg"
+      },
+      {
+        "text": "Watch the side of the fillet.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: low side view close-up of one small rectangular portion-size white fish fillet, about the size of a hand, cooking in a black nonstick skillet, the camera level with the side of the fillet, a thin band of opaque white at the very bottom, the rest still see-through and glossy gray, nothing touching the fish. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-6.jpg"
+      },
+      {
+        "text": "When the flesh has turned from see-through to opaque white about halfway up, it is ready to flip.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: low side view close-up of one small rectangular portion-size white fish fillet, about the size of a hand, cooking in a black nonstick skillet, the lower half of its side opaque white and the upper half still see-through and glossy gray, a clear line between the two. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-7.jpg"
+      },
+      {
+        "text": "Nudge it gently with a spatula, and if it still sticks, give it one more minute.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: the corner of a flat metal spatula gently nudging the edge of one small rectangular portion-size white fish fillet, about the size of a hand, cooking in a black nonstick skillet, the fillet not moving, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-8.jpg"
+      },
+      {
+        "text": "Next, the flip.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand holding a wide, thin metal spatula ready in the air above a black nonstick skillet holding one small rectangular portion-size white fish fillet, about the size of a hand, beside the gas range. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-9.jpg"
+      }
+    ],
+    "step-6": [
+      {
+        "text": "Step six. Slide a wide, thin spatula under the fillet, and turn it over just once.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a wide, thin metal spatula sliding under one small rectangular portion-size white fish fillet, about the size of a hand, in a black nonstick skillet and turning it over, the golden crust coming into view. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-1.jpg"
+      },
+      {
+        "text": "Lift the whole fillet in one smooth move.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a wide, thin metal spatula lifting one small rectangular portion-size cooked white fish fillet, about the size of a hand, whole and intact a little above a black nonstick skillet, in one smooth move. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-2.jpg"
+      },
+      {
+        "text": "The top should be golden brown.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: close-up of one small rectangular portion-size cooked white fish fillet, about the size of a hand, just flipped in a black nonstick skillet, the top golden brown and crisp. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-3.jpg"
+      },
+      {
+        "text": "Cook the second side for only about two minutes.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: one small rectangular portion-size cooked white fish fillet, about the size of a hand, cooking on its second side in a black nonstick skillet, golden side up, a small round kitchen timer with a plain blank face on the counter beside the range. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-4.jpg"
+      },
+      {
+        "text": "That short finish is enough, because most of the cooking is already done.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: low side view close-up of one small rectangular portion-size cooked white fish fillet, about the size of a hand, in a black nonstick skillet, golden on top, its side opaque white all the way up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-5.jpg"
+      },
+      {
+        "text": "If you like, add a small knob of butter and a squeeze of lemon, and spoon it over the fish.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand tilting a black nonstick skillet and spooning foaming butter over one small rectangular portion-size cooked white fish fillet, about the size of a hand, a halved yellow lemon being squeezed above it. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-6.jpg"
+      },
+      {
+        "text": "Don't flip it back and forth, because every flip risks breaking the fish.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a black nonstick skillet holding one small rectangular portion-size white fish fillet, about the size of a hand, torn into three pieces, a flat metal spatula turning one of the pieces over again, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-7.jpg"
+      },
+      {
+        "text": "Take the pan off the heat, and now check that it is cooked through.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand moving a black nonstick skillet holding one small rectangular portion-size cooked white fish fillet, about the size of a hand, golden side up, from the lit burner onto an unlit burner of the gas range, a metal fork waiting on the counter. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-8.jpg"
+      }
+    ],
+    "step-7": [
+      {
+        "text": "Step seven. Check that the fish is cooked through, before you serve it.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: one small rectangular portion-size cooked white fish fillet, about the size of a hand, golden side up in a black nonstick skillet off the heat, a hand picking up a metal fork from the counter beside the range. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-1.jpg"
+      },
+      {
+        "text": "Press the thickest part gently with a fork.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: close-up of the tines of a metal fork pressing gently into the thickest part of one small rectangular portion-size cooked white fish fillet, about the size of a hand, in a black nonstick skillet. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-2.jpg"
+      },
+      {
+        "text": "Cooked fish is opaque all the way through, and it flakes easily.",
+        "prompt": "macro close-up of a metal fork separating large moist flakes of cooked white fish, the flesh opaque white all the way through. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-3.jpg"
+      },
+      {
+        "text": "If the middle still looks glossy and see-through, cook it for one more minute.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: close-up of a metal fork opening the middle of one small rectangular portion-size cooked white fish fillet, about the size of a hand, in a black nonstick skillet, the center still glossy and see-through gray, the outer part opaque white. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-4.jpg"
+      },
+      {
+        "text": "For a sure check, push an instant-read thermometer into the thickest part.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand pushing the thin metal probe of an instant-read thermometer with a plain blank display sideways into the thickest part of one small rectangular portion-size cooked white fish fillet, about the size of a hand, in a black nonstick skillet. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-5.jpg"
+      },
+      {
+        "text": "The fish is done at 145 degrees Fahrenheit, or 63 degrees Celsius.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: close-up of the thin metal probe of an instant-read thermometer with a plain blank display inserted into the center of the side of one small rectangular portion-size cooked white fish fillet, about the size of a hand. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-6.jpg"
+      },
+      {
+        "text": "Move it to a plate right away, because the hot pan keeps cooking it.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a flat metal spatula sliding one small rectangular portion-size cooked white fish fillet, about the size of a hand, golden side up, onto a warm white plate beside a black nonstick skillet. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-7.jpg"
+      },
+      {
+        "text": "Don't leave cooked fish sitting out for more than two hours.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a white plate holding one small rectangular portion-size cooked white fish fillet, about the size of a hand, with a lemon wedge on the counter, a small round kitchen timer with a plain blank face beside it, a hand sliding the plate toward an open refrigerator. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-8.jpg"
+      }
+    ],
+    "step-8": [
+      {
+        "text": "The oven is the easy way to cook fish.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand sliding a baking sheet lined with parchment paper holding one small rectangular portion-size raw white fish fillet, about the size of a hand, into an open oven. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-8-1.jpg"
+      },
+      {
+        "text": "Heat it to 400 degrees Fahrenheit, or 200 degrees Celsius.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand turning the temperature knob of the oven, the oven light on, a plain blank display, the open oven door below. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-8-2.jpg"
+      },
+      {
+        "text": "Pat the fillets dry, season them, and lay them on a lined baking sheet with a little oil.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: one small rectangular portion-size raw white fish fillet, about the size of a hand, patted dry and seasoned on a baking sheet lined with parchment paper, a hand brushing a little oil on top with a small pastry brush. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-8-3.jpg"
+      },
+      {
+        "text": "Bake for about ten to fifteen minutes, depending on thickness.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a baking sheet with two white fish fillets inside the lit oven seen through the oven door glass, a small round kitchen timer with a plain blank face on the counter beside the oven. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-8-4.jpg"
+      },
+      {
+        "text": "Check with a fork: the fish should be opaque, and flake easily.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a metal fork pressing into the thickest part of one small rectangular portion-size cooked white fish fillet, about the size of a hand, on a baking sheet, the flesh opaque and flaking, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-8-5.jpg"
+      },
+      {
+        "text": "There is no flipping and no sticking, so it is a great way to start.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: one small rectangular portion-size cooked white fish fillet, about the size of a hand, on a white plate with a lemon wedge and green beans, both hands resting beside the plate. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-8-6.jpg"
+      }
+    ],
+    "step-9": [
+      {
+        "text": "Most fish problems have a simple cause.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: four small white plates lined up on the wooden counter: one with a torn fish fillet, one with a fillet broken into pieces, one with a pale dry chalky fillet and one with a fresh raw fillet. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-9-1.jpg"
+      },
+      {
+        "text": "If it sticks, the pan was not hot enough, or you moved the fish too soon, so wait another minute.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a flat metal spatula stopped at the edge of one small rectangular portion-size white fish fillet, about the size of a hand, still stuck to the bottom of a black nonstick skillet, the hand holding back and waiting, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-9-2.jpg"
+      },
+      {
+        "text": "If it falls apart, you flipped it too early, so use a wide spatula, and flip it only once.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a wide flat metal spatula lifting one small rectangular portion-size cooked white fish fillet, about the size of a hand, whole and intact from a black nonstick skillet, golden on top, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-9-3.jpg"
+      },
+      {
+        "text": "If it is dry, it cooked too long, so take it off the heat as soon as it flakes.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand pulling a black nonstick skillet off the burner, holding one small rectangular portion-size cooked white fish fillet, about the size of a hand, pale, dry and chalky, in the pan. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-9-4.jpg"
+      },
+      {
+        "text": "Fresh fish smells mild, like the sea, so if a fillet smells strong and sour, don't cook it.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand holding a small white plate with one small rectangular portion-size raw white fish fillet, about the size of a hand, toward the camera, the other hand waving gently over the plate, no head visible. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-9-5.jpg"
+      }
+    ],
+    "step-10": [
+      {
+        "text": "Pick fillets that look moist and firm, and smell mild.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand gently pressing one small rectangular portion-size raw white fish fillet, about the size of a hand, on a white plate, the flesh firm, moist and glossy. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-10-1.jpg"
+      },
+      {
+        "text": "Frozen fillets work well too.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a plain unlabeled clear freezer bag of frozen white fish fillets lying on the wooden counter. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-10-2.jpg"
+      },
+      {
+        "text": "Thaw them overnight in the refrigerator, and cook them within a day or two.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand placing a white plate holding a bag of frozen white fish fillets on a shelf inside an open refrigerator. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-10-3.jpg"
+      },
+      {
+        "text": "If you are in a hurry, seal them in a bag, and set it in a bowl of cold water, changing the water every thirty minutes.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a sealed clear bag of white fish fillets submerged in a bowl of cold water in the kitchen sink, a hand holding the bag under the surface. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-10-4.jpg"
+      },
+      {
+        "text": "Never thaw fish on the counter, because bacteria grow fast at room temperature.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: one small rectangular portion-size frozen white fish fillet, about the size of a hand, in a clear bag lying on the counter in a small puddle of water, a hand raised flat in a stop gesture. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-10-5.jpg"
+      },
+      {
+        "text": "Pat thawed fish extra dry, because it holds more water.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand patting one small rectangular portion-size white fish fillet, about the size of a hand, thawed, dry with a white paper towel on a cutting board, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-10-6.jpg"
+      }
+    ],
+    "step-11": [
+      {
+        "text": "Cooked fish keeps well if you chill it quickly.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: one small rectangular portion-size cooked white fish fillet, about the size of a hand, cooling on a white plate on the wooden counter, a hand bringing an empty clear glass container with its lid next to the plate. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-11-1.jpg"
+      },
+      {
+        "text": "Put leftovers in a sealed container in the refrigerator within two hours of cooking.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand placing a closed clear glass container holding cooked white fish on a shelf inside an open refrigerator. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-11-2.jpg"
+      },
+      {
+        "text": "Eat them within three to four days.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand taking a closed clear glass container holding cooked white fish out of an open refrigerator, shelves with fresh vegetables behind. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-11-3.jpg"
+      },
+      {
+        "text": "Flake the cold fish into a salad, a sandwich or a rice bowl.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a metal fork flaking cold cooked white fish over a bowl of green salad with rice and cucumber on the wooden counter, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-11-4.jpg"
+      },
+      {
+        "text": "To reheat, warm it gently in a low oven or a covered pan, until it is steaming hot.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand placing a lid on a black nonstick skillet containing cooked white fish over a very low blue gas flame, light steam escaping under the lid. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a mustard yellow cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-11-5.jpg"
+      }
+    ]
+  },
+  "extras": {
+    "intro": {
+      "pose": "chef",
+      "diagram": "fish-pan",
+      "title": "What makes good fish",
+      "mode": "dry",
+      "chips": [
+        {
+          "on": "dry",
+          "label": "A dry fillet",
+          "mode": "dry"
+        },
+        {
+          "on": "hot",
+          "label": "A hot pan",
+          "mode": "hot"
+        },
+        {
+          "on": "patience",
+          "label": "Patience",
+          "mode": "sear"
+        },
+        {
+          "on": "flip",
+          "label": "One flip",
+          "mode": "flip"
+        },
+        {
+          "on": "opaque",
+          "label": "Opaque, flakes easily",
+          "sub": "145°F / 63°C",
+          "mode": "done"
+        }
+      ],
+      "gags": []
+    },
+    "step-1": {
+      "ticks": [
+        {
+          "shot": 1,
+          "on": "Pat",
+          "label": "Paper towels"
+        }
+      ],
+      "facts": [
+        {
+          "shot": 6,
+          "on": "inch",
+          "kind": "measure",
+          "big": "1 inch",
+          "small": "2.5 cm thick",
+          "dur": 4.0
+        }
+      ],
+      "cards": [
+        {
+          "shot": 7,
+          "on": "rinse",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "Rinsing the fish: it splashes germs around.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [
+        {
+          "shot": 4,
+          "on": "towel",
+          "pose": "wet",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": [
+        {
+          "shot": 2,
+          "on": "Water",
+          "name": "fish-pan",
+          "mode": "dry",
+          "title": "What wet fish does",
+          "dur": 4.8
+        }
+      ]
+    },
+    "step-2": {
+      "ticks": [
+        {
+          "shot": 2,
+          "on": "pinch",
+          "label": "Salt and pepper"
+        }
+      ],
+      "facts": [],
+      "cards": [
+        {
+          "shot": 3,
+          "on": "draws",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "Salting too early: the surface gets wet again.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [
+        {
+          "shot": 5,
+          "on": "Add",
+          "pose": "idea",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": []
+    },
+    "step-3": {
+      "ticks": [
+        {
+          "shot": 1,
+          "on": "nonstick",
+          "label": "Nonstick skillet"
+        }
+      ],
+      "facts": [
+        {
+          "shot": 2,
+          "on": "tablespoon",
+          "kind": "measure",
+          "big": "1 tbsp",
+          "small": "neutral oil",
+          "dur": 4.0
+        }
+      ],
+      "cards": [
+        {
+          "shot": 5,
+          "on": "not",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "A pan that is not hot enough: the fish sticks.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [
+        {
+          "shot": 6,
+          "on": "smoke",
+          "pose": "panic",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": [
+        {
+          "shot": 4,
+          "on": "warm",
+          "name": "fish-pan",
+          "mode": "hot",
+          "title": "The oil in the pan",
+          "dur": 4.8
+        }
+      ]
+    },
+    "step-4": {
+      "ticks": [
+        {
+          "shot": 1,
+          "on": "Lay",
+          "label": "Away from you"
+        }
+      ],
+      "facts": [],
+      "cards": [
+        {
+          "shot": 5,
+          "on": "space",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "No space between them: the fish steams instead of browning.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [
+        {
+          "shot": 4,
+          "on": "sizzle",
+          "pose": "no",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": []
+    },
+    "step-5": {
+      "ticks": [],
+      "facts": [
+        {
+          "shot": 2,
+          "on": "first",
+          "kind": "timer",
+          "big": "3–4 min",
+          "small": "first side, by thickness",
+          "dur": 4.0
+        }
+      ],
+      "cards": [
+        {
+          "shot": 4,
+          "on": "crust",
+          "kind": "why",
+          "title": "Why it works",
+          "text": "The crust lets the fillet lift off in one piece.",
+          "dur": 4.4
+        },
+        {
+          "shot": 5,
+          "on": "Moving",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "Moving it too soon: the fish falls apart.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [
+        {
+          "shot": 1,
+          "on": "leave",
+          "pose": "no",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": [
+        {
+          "shot": 7,
+          "on": "flesh",
+          "name": "fish-pan",
+          "mode": "sear",
+          "title": "Watch the side",
+          "dur": 4.8
+        }
+      ]
+    },
+    "step-6": {
+      "ticks": [
+        {
+          "shot": 1,
+          "on": "Slide",
+          "label": "Wide, thin spatula"
+        }
+      ],
+      "facts": [
+        {
+          "shot": 4,
+          "on": "second",
+          "kind": "timer",
+          "big": "2 min",
+          "small": "second side",
+          "dur": 4.0
+        }
+      ],
+      "cards": [
+        {
+          "shot": 7,
+          "on": "flip",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "Flipping it back and forth: the fish can break.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [
+        {
+          "shot": 6,
+          "on": "butter",
+          "pose": "idea",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": [
+        {
+          "shot": 3,
+          "on": "top",
+          "name": "fish-pan",
+          "mode": "flip",
+          "title": "The one flip",
+          "dur": 4.8
+        }
+      ]
+    },
+    "step-7": {
+      "ticks": [
+        {
+          "shot": 2,
+          "on": "Press",
+          "label": "Thickest part"
+        }
+      ],
+      "facts": [
+        {
+          "shot": 6,
+          "on": "done",
+          "kind": "measure",
+          "big": "145°F",
+          "small": "or 63°C",
+          "dur": 4.0
+        }
+      ],
+      "cards": [
+        {
+          "shot": 8,
+          "on": "leave",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "Leaving cooked fish out for more than two hours.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [],
+      "diagrams": [
+        {
+          "shot": 3,
+          "on": "opaque",
+          "name": "fish-pan",
+          "mode": "done",
+          "title": "Cooked through",
+          "dur": 4.8
+        }
+      ]
+    },
+    "step-8": {
+      "ticks": [],
+      "facts": [
+        {
+          "shot": 2,
+          "on": "Heat",
+          "kind": "measure",
+          "big": "400°F",
+          "small": "or 200°C",
+          "dur": 4.0
+        },
+        {
+          "shot": 4,
+          "on": "Bake",
+          "kind": "timer",
+          "big": "10–15 min",
+          "small": "depending on thickness",
+          "dur": 4.0
+        }
+      ],
+      "cards": [],
+      "gags": [
+        {
+          "shot": 6,
+          "on": "flipping",
+          "pose": "thumbs",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": []
+    },
+    "step-9": {
+      "ticks": [
+        {
+          "shot": 2,
+          "on": "sticks",
+          "label": "Wait another minute"
+        }
+      ],
+      "facts": [],
+      "cards": [
+        {
+          "shot": 3,
+          "on": "falls",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "Flipping it too early: it falls apart.",
+          "dur": 4.4
+        },
+        {
+          "shot": 5,
+          "on": "smells",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "Cooking a fillet that smells strong and sour.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [],
+      "diagrams": []
+    },
+    "step-10": {
+      "ticks": [],
+      "facts": [
+        {
+          "shot": 4,
+          "on": "hurry",
+          "kind": "timer",
+          "big": "30 min",
+          "small": "change the cold water",
+          "dur": 4.0
+        }
+      ],
+      "cards": [
+        {
+          "shot": 5,
+          "on": "thaw",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "Thawing fish on the counter: bacteria grow fast.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [
+        {
+          "shot": 2,
+          "on": "Frozen",
+          "pose": "thumbs",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": []
+    },
+    "step-11": {
+      "ticks": [],
+      "facts": [
+        {
+          "shot": 2,
+          "on": "sealed",
+          "kind": "timer",
+          "big": "2 hours",
+          "small": "into the refrigerator",
+          "dur": 4.0
+        },
+        {
+          "shot": 3,
+          "on": "Eat",
+          "kind": "timer",
+          "big": "3–4 days",
+          "small": "eat them within",
+          "dur": 4.0
+        }
+      ],
+      "cards": [],
+      "gags": [
+        {
+          "shot": 4,
+          "on": "Flake",
+          "pose": "idea",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": []
+    }
+  },
+  "short": [
+    "1-1",
+    "5-1",
+    "6-3"
+  ]
+}

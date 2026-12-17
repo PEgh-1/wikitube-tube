@@ -1,0 +1,466 @@
+{
+ "extras": {
+  "intro": {
+   "pose": "chef",
+   "diagram": "fish-pan",
+   "title": "What makes good fish",
+   "mode": "dry",
+   "chips": [
+    {
+     "on": "dry",
+     "label": "A dry fillet",
+     "mode": "dry"
+    },
+    {
+     "on": "hot",
+     "label": "A hot pan",
+     "mode": "hot"
+    },
+    {
+     "on": "patience",
+     "label": "Patience",
+     "mode": "sear"
+    },
+    {
+     "on": "flip",
+     "label": "One flip",
+     "mode": "flip"
+    },
+    {
+     "on": "opaque",
+     "label": "Opaque, flakes easily",
+     "sub": "145°F / 63°C",
+     "mode": "done"
+    }
+   ],
+   "gags": []
+  },
+  "step-1": {
+   "ticks": [
+    {
+     "shot": 1,
+     "on": "Pat",
+     "label": "Paper towels"
+    }
+   ],
+   "facts": [
+    {
+     "shot": 6,
+     "on": "inch",
+     "kind": "measure",
+     "big": "1 inch",
+     "small": "2.5 cm thick",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 7,
+     "on": "rinse",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Rinsing the fish: it splashes germs around.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 4,
+     "on": "towel",
+     "pose": "wet",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": [
+    {
+     "shot": 2,
+     "on": "Water",
+     "name": "fish-pan",
+     "mode": "dry",
+     "title": "What wet fish does",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-2": {
+   "ticks": [
+    {
+     "shot": 2,
+     "on": "pinch",
+     "label": "Salt and pepper"
+    }
+   ],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 3,
+     "on": "draws",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Salting too early: the surface gets wet again.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 5,
+     "on": "Add",
+     "pose": "idea",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": []
+  },
+  "step-3": {
+   "ticks": [
+    {
+     "shot": 1,
+     "on": "nonstick",
+     "label": "Nonstick skillet"
+    }
+   ],
+   "facts": [
+    {
+     "shot": 2,
+     "on": "tablespoon",
+     "kind": "measure",
+     "big": "1 tbsp",
+     "small": "neutral oil",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 5,
+     "on": "not",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "A pan that is not hot enough: the fish sticks.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 6,
+     "on": "smoke",
+     "pose": "panic",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": [
+    {
+     "shot": 4,
+     "on": "warm",
+     "name": "fish-pan",
+     "mode": "hot",
+     "title": "The oil in the pan",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-4": {
+   "ticks": [
+    {
+     "shot": 1,
+     "on": "Lay",
+     "label": "Away from you"
+    }
+   ],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 5,
+     "on": "space",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "No space between them: the fish steams instead of browning.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 4,
+     "on": "sizzle",
+     "pose": "no",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": []
+  },
+  "step-5": {
+   "ticks": [],
+   "facts": [
+    {
+     "shot": 2,
+     "on": "first",
+     "kind": "timer",
+     "big": "3–4 min",
+     "small": "first side, by thickness",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 4,
+     "on": "crust",
+     "kind": "why",
+     "title": "Why it works",
+     "text": "The crust lets the fillet lift off in one piece.",
+     "dur": 4.4
+    },
+    {
+     "shot": 5,
+     "on": "Moving",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Moving it too soon: the fish falls apart.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 1,
+     "on": "leave",
+     "pose": "no",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": [
+    {
+     "shot": 7,
+     "on": "flesh",
+     "name": "fish-pan",
+     "mode": "sear",
+     "title": "Watch the side",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-6": {
+   "ticks": [
+    {
+     "shot": 1,
+     "on": "Slide",
+     "label": "Wide, thin spatula"
+    }
+   ],
+   "facts": [
+    {
+     "shot": 4,
+     "on": "second",
+     "kind": "timer",
+     "big": "2 min",
+     "small": "second side",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 7,
+     "on": "flip",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Flipping it back and forth: the fish can break.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 6,
+     "on": "butter",
+     "pose": "idea",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": [
+    {
+     "shot": 3,
+     "on": "top",
+     "name": "fish-pan",
+     "mode": "flip",
+     "title": "The one flip",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-7": {
+   "ticks": [
+    {
+     "shot": 2,
+     "on": "Press",
+     "label": "Thickest part"
+    }
+   ],
+   "facts": [
+    {
+     "shot": 6,
+     "on": "done",
+     "kind": "measure",
+     "big": "145°F",
+     "small": "or 63°C",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 8,
+     "on": "leave",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Leaving cooked fish out for more than two hours.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [],
+   "diagrams": [
+    {
+     "shot": 3,
+     "on": "opaque",
+     "name": "fish-pan",
+     "mode": "done",
+     "title": "Cooked through",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-8": {
+   "ticks": [],
+   "facts": [
+    {
+     "shot": 2,
+     "on": "Heat",
+     "kind": "measure",
+     "big": "400°F",
+     "small": "or 200°C",
+     "dur": 4.0
+    },
+    {
+     "shot": 4,
+     "on": "Bake",
+     "kind": "timer",
+     "big": "10–15 min",
+     "small": "depending on thickness",
+     "dur": 4.0
+    }
+   ],
+   "cards": [],
+   "gags": [
+    {
+     "shot": 6,
+     "on": "flipping",
+     "pose": "thumbs",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": []
+  },
+  "step-9": {
+   "ticks": [
+    {
+     "shot": 2,
+     "on": "sticks",
+     "label": "Wait another minute"
+    }
+   ],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 3,
+     "on": "falls",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Flipping it too early: it falls apart.",
+     "dur": 4.4
+    },
+    {
+     "shot": 5,
+     "on": "smells",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Cooking a fillet that smells strong and sour.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [],
+   "diagrams": []
+  },
+  "step-10": {
+   "ticks": [],
+   "facts": [
+    {
+     "shot": 4,
+     "on": "hurry",
+     "kind": "timer",
+     "big": "30 min",
+     "small": "change the cold water",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 5,
+     "on": "thaw",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Thawing fish on the counter: bacteria grow fast.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 2,
+     "on": "Frozen",
+     "pose": "thumbs",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": []
+  },
+  "step-11": {
+   "ticks": [],
+   "facts": [
+    {
+     "shot": 2,
+     "on": "sealed",
+     "kind": "timer",
+     "big": "2 hours",
+     "small": "into the refrigerator",
+     "dur": 4.0
+    },
+    {
+     "shot": 3,
+     "on": "Eat",
+     "kind": "timer",
+     "big": "3–4 days",
+     "small": "eat them within",
+     "dur": 4.0
+    }
+   ],
+   "cards": [],
+   "gags": [
+    {
+     "shot": 4,
+     "on": "Flake",
+     "pose": "idea",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": []
+  }
+ },
+ "shots": {},
+ "short": [
+  "1-1",
+  "5-1",
+  "6-3"
+ ]
+}

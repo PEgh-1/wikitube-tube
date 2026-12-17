@@ -529,5 +529,25 @@
       "publishAt": "2026-12-18T11:30:00.000Z",
       "url": "https://youtube.com/shorts/cnVQiVp6w_c"
     }
+  },
+  {
+    "episodeId": "2026-12-20-cook-quinoa",
+    "title": "How to Cook Quinoa So It's Fluffy Every Time (Don't Skip the Rest)",
+    "long": {
+      "videoId": "q4AvXc_AUHQ",
+      "publishAt": "2026-12-21T16:30:00.000Z",
+      "url": "https://youtu.be/q4AvXc_AUHQ"
+    },
+    "short": {
+      "videoId": "vmSjccbNuHs",
+      "publishAt": "2026-12-21T17:00:00.000Z",
+      "url": "https://youtube.com/shorts/vmSjccbNuHs"
+    },
+    "uploadedAt": "2026-12-17T10:08:10.147Z",
+    "short2": {
+      "videoId": "QsjVY3ntGv0",
+      "publishAt": "2026-12-21T11:30:00.000Z",
+      "url": "https://youtube.com/shorts/QsjVY3ntGv0"
+    }
   }
 ]

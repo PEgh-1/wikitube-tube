@@ -1,0 +1,241 @@
+{
+  "$schema": "../episode.schema.json",
+  "id": "2026-12-20-cook-quinoa",
+  "date": "2026-12-20",
+  "slug": "cook-quinoa",
+  "category": "Kitchen",
+  "title": "How to Cook Quinoa",
+  "hook": "Quinoa sounds easy, until it turns mushy or tastes bitter. Done right, it is fluffy, with every grain separate. Seven steps: rinse it, toast it, and use the right amount of water. Stay for step six: the short rest that stops mushy quinoa.",
+  "hookWords": [
+    "Fluffy",
+    "Seven steps",
+    "Right amount of water",
+    "Short rest"
+  ],
+  "intro": "Fluffy quinoa comes down to a few simple moves. First rinse the grains to remove the bitter coating. Toast them dry if you like. Measure two cups of water for each cup. Simmer it covered, then let it rest off the heat. Careful: the pot is hot, and so is the steam.",
+  "youNeed": [
+    "White quinoa",
+    "A fine-mesh strainer",
+    "A small saucepan with a lid",
+    "A fork",
+    "Water and salt",
+    "Olive oil and a lemon"
+  ],
+  "youNeedNarration": "You'll need white quinoa, a fine-mesh strainer, a small saucepan with a lid, a fork, and water and salt. Olive oil and a lemon are nice extras.",
+  "heroImageQuery": "fluffy cooked quinoa white tails",
+  "heroImagePrompt": "A white bowl of fluffy cooked white quinoa with every grain separate and tiny white tails showing, a lemon wedge beside it, a fork lifting a bite, soft daylight, shallow depth of field, photorealistic, no text",
+  "steps": [
+    {
+      "title": "Measure the quinoa",
+      "narration": "Step one. Measure one cup of dry white quinoa. Use a dry measuring cup, and level the top with a knife. One cup makes about three cups cooked, enough for three or four side servings. If you are cooking for more people, keep the same ratio and use a bigger pot. Pick a small saucepan with a tight-fitting lid. A pot that is too wide lets the water evaporate too fast. Red and black quinoa work too, but they need a few more minutes. Now, the rinse.",
+      "tip": "Level cup, small pot with a lid",
+      "mistake": "Using a pot that is too wide",
+      "imageQuery": "measuring cup white quinoa level",
+      "imagePrompt": "A dry measuring cup of white quinoa leveled with a knife on a marble counter, photorealistic, no text",
+      "media": "photo"
+    },
+    {
+      "title": "Rinse it well",
+      "narration": "Step two. Pour the quinoa into a fine-mesh strainer. The grains are tiny, so a regular colander lets them fall through. Rinse under cold running water for about thirty seconds, stirring with your fingers. Quinoa has a natural coating called saponin, and it tastes bitter and soapy. The water may look cloudy or foamy at first, and that is the coating washing off. Keep rinsing until the water runs mostly clear. Then shake the strainer, and let the quinoa drain for a minute. Some packages say pre-rinsed, but a quick rinse is still worth it. Next, an optional step for more flavor.",
+      "tip": "Fine-mesh strainer, about 30 seconds",
+      "mistake": "Skipping the rinse",
+      "imageQuery": "rinsing quinoa fine mesh strainer",
+      "imagePrompt": "White quinoa in a fine-mesh metal strainer under running tap water, photorealistic, no text",
+      "media": "photo"
+    },
+    {
+      "title": "Toast it dry",
+      "narration": "Step three. This step is optional, but it adds a nutty flavor. Set the empty saucepan over medium heat, and add the drained quinoa. It hisses at first, as the last drops of water steam away. Stir constantly for two to three minutes. The grains dry out, smell nutty, and begin to pop softly. Don't let them scorch, or the quinoa tastes burnt. If you skip this step, the quinoa still turns out fine. Careful, the pot gets hot, so use a wooden spoon. Now for the water.",
+      "tip": "Dry pot, medium heat, 2 to 3 minutes",
+      "mistake": "Toasting it on high heat",
+      "imageQuery": "toasting quinoa dry saucepan",
+      "imagePrompt": "White quinoa toasting in a dry stainless steel saucepan stirred with a wooden spoon, photorealistic, no text",
+      "media": "photo"
+    },
+    {
+      "title": "Add the water and salt",
+      "narration": "Step four. Add two cups of water for each cup of quinoa. That is a one to two ratio. Slightly less water, about one and three quarter cups, gives a firmer, more separate grain. Add a good pinch of salt, because quinoa tastes flat without it. Broth works too, and it adds flavor. If the pot is still hot from toasting, pour slowly, because the water spits and steams. Bring it to a boil over high heat. Then the lid goes on.",
+      "tip": "1 cup quinoa, 2 cups water, a pinch of salt",
+      "mistake": "Adding too much water",
+      "imageQuery": "quinoa water ratio saucepan",
+      "imagePrompt": "A saucepan with white quinoa and water being poured in from a measuring cup, photorealistic, no text",
+      "media": "photo"
+    },
+    {
+      "title": "Boil, then simmer",
+      "narration": "Step five. When the water boils, turn the heat down to low. Stir once, then put the lid on. Simmer for about fifteen minutes, and don't lift the lid, because the steam does the cooking. Don't stir either, because stirring can make it gummy. After fifteen minutes, take a look. The water should be absorbed, and each grain should show a little white curl, like a tail. That tail is the germ ring, and it means the quinoa is done. If there is still water in the pot, cover it and give it two more minutes. Keep your face back when you lift the lid, because the steam is hot. Now the secret step: the rest.",
+      "tip": "Low heat, lid on, about 15 minutes",
+      "mistake": "Lifting the lid to peek",
+      "imageQuery": "simmering quinoa saucepan glass lid",
+      "imagePrompt": "A small stainless steel saucepan with a glass lid simmering on a gas range, steam fogging the glass, photorealistic, no text",
+      "media": "photo"
+    },
+    {
+      "title": "Rest off the heat",
+      "narration": "Step six. Turn off the heat, and slide the pot off the hot burner. Keep the lid on, and let it rest for five to ten minutes. During the rest, the grains soak up the steam still trapped in the pot. The moisture evens out, and the quinoa firms up instead of turning mushy. If you open the lid too early, the steam escapes, and the grains stay wet and soft. Set a timer, so you don't forget. Use the time to finish the rest of your meal. One last move: the fluff.",
+      "tip": "Lid on, off the heat, 5 to 10 minutes",
+      "mistake": "Fluffing it straight away",
+      "imageQuery": "quinoa resting covered saucepan off heat",
+      "imagePrompt": "A covered saucepan resting off the heat on a wooden trivet with a kitchen timer beside it, photorealistic, no text",
+      "media": "photo"
+    },
+    {
+      "title": "Fluff and serve",
+      "narration": "Step seven. Take off the lid, and fluff the quinoa with a fork. Lift and separate the grains with the tines, and don't mash them. A spoon can crush the grains, and make them sticky. Taste a bite, and add a pinch of salt if it needs it. Serve it warm as a side dish, or spoon it under vegetables or beans. A drizzle of olive oil and a squeeze of lemon make it taste fresh. Don't leave the cooked quinoa sitting out for more than two hours.",
+      "tip": "Fork, not spoon",
+      "mistake": "Leaving it out for hours",
+      "imageQuery": "fluffing cooked quinoa with fork",
+      "imagePrompt": "Fluffy cooked white quinoa being fluffed with a fork in a saucepan, photorealistic, no text",
+      "media": "photo"
+    }
+  ],
+  "bonus": [
+    {
+      "label": "NOT WORKING?",
+      "title": "Fixing common quinoa problems",
+      "narration": "Most quinoa problems come down to water, rinsing and rest. If it is mushy, use a little less water next time, and let it rest with the lid on. If it tastes bitter or soapy, rinse it for longer. If it is still crunchy, add two or three spoonfuls of water, cover the pot, and cook it for a few more minutes. If it is wet but the grains are cooked, drain it in the strainer, then return it to the warm pot to dry. If it sticks to the bottom, the heat was too high, so turn it lower next time.",
+      "tip": "Mushy: less water, and let it rest",
+      "imageQuery": "mushy quinoa problem fix",
+      "imagePrompt": "A bowl of wet, clumped, mushy white quinoa beside a bowl of fluffy separate quinoa grains. Photorealistic photograph for a home how-to video. Bright, clean kitchen, soft daylight. Adult hands, no face visible. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
+    },
+    {
+      "label": "GO FURTHER",
+      "title": "Make it your own",
+      "narration": "Plain quinoa is a blank canvas. Cook it in broth instead of water, or drop a bay leaf or a garlic clove into the pot. Stir in chopped herbs, lemon zest and olive oil for a quick side. Chill it, and toss it with chopped vegetables for a cold salad. Or serve it warm, under roasted vegetables, beans or a fried egg. Try one idea this week, then try another.",
+      "tip": "Broth, herbs, lemon: try one idea",
+      "imageQuery": "quinoa bowl vegetables herbs lemon",
+      "imagePrompt": "Three small bowls side by side on a wooden board: plain fluffy white quinoa, quinoa with chopped herbs and lemon, and a cold quinoa salad with chopped vegetables. Photorealistic photograph for a home how-to video. Bright, clean kitchen, soft daylight. Adult hands, no face visible. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
+    },
+    {
+      "label": "KEEP IT FRESH",
+      "title": "Store quinoa safely",
+      "narration": "Let cooked quinoa cool for a few minutes, then spoon it into an airtight container. Get it into the fridge within two hours of cooking. It keeps for three to four days. It also freezes well, flat in a freezer bag, for a couple of months. To reheat, add a splash of water, and warm it until it is steaming hot. Keep dry quinoa in a sealed container in a cool, dry cupboard.",
+      "tip": "Cooked quinoa keeps 3 to 4 days",
+      "imageQuery": "quinoa storage airtight container fridge",
+      "imagePrompt": "A glass airtight container of cooked white quinoa on a refrigerator shelf beside a flat freezer bag of quinoa. Photorealistic photograph for a home how-to video. Bright, clean kitchen, soft daylight. Adult hands, no face visible. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
+    }
+  ],
+  "mistakesToAvoid": {
+    "narration": "Here are three mistakes to avoid. First, skipping the rinse. The natural coating makes quinoa taste bitter and soapy. Second, adding too much water. The grains swell, split and turn mushy. And third, skipping the rest. The quinoa stays wet, and it clumps. Fix these three, and quinoa comes out fluffy every time.",
+    "items": [
+      "Skipping the rinse",
+      "Adding too much water",
+      "Skipping the rest"
+    ]
+  },
+  "recap": {
+    "narration": "Let's recap. Measure one cup of quinoa. Rinse it in a fine-mesh strainer. Toast it dry, if you like. Add two cups of water, and a pinch of salt. Boil, then simmer with the lid on. Rest it off the heat. And fluff it with a fork. Seven steps, about thirty minutes, and one cup makes three cups of fluffy quinoa. Bonus sections cover common problems, ways to add flavor, and storage.",
+    "items": [
+      "Measure the quinoa",
+      "Rinse it well",
+      "Toast it dry",
+      "Add the water and salt",
+      "Boil, then simmer",
+      "Rest off the heat",
+      "Fluff and serve"
+    ]
+  },
+  "outro": "That's how you cook quinoa so it comes out fluffy, never mushy or bitter. If your next batch turns out perfect, subscribe to WikiTube, because we publish new how-tos every week. Tell us in the comments how you like to serve it, and what you would like us to explain next. See you in the next one.",
+  "metadata": {
+    "title": "How to Cook Quinoa So It's Fluffy Every Time (Don't Skip the Rest)",
+    "description": "How to cook quinoa so it comes out fluffy, with every grain separate, never mushy, bitter or soapy. In this step-by-step video for beginners you'll learn the simple stovetop method in seven steps: how to measure the quinoa, how to rinse it in a fine-mesh strainer to remove the bitter coating, how to toast it in a dry pot for a nutty flavor, how much water to use, how to boil and then simmer it with the lid on, how to let it rest off the heat, and how to fluff it with a fork.\n\nQuick guide: use 1 cup of quinoa to 2 cups of water and a pinch of salt (slightly less water gives a firmer grain). Bring it to a boil, turn the heat to low, cover, and simmer for about 15 minutes, until the water is absorbed and the little white tails show. Then rest it covered, off the heat, for 5 to 10 minutes, and fluff it with a fork. One cup of dry quinoa makes about 3 cups cooked.\n\nYou'll also learn why quinoa tastes bitter when it isn't rinsed, why too much water makes it mushy, why lifting the lid and skipping the rest cause problems, how to fix the most common issues, a few easy ways to add flavor, and how to store and reheat leftovers safely.\n\nYou'll need: white quinoa, a fine-mesh strainer, a small saucepan with a lid, a fork, water and salt. Olive oil and a lemon are nice extras.\n\nWikiTube publishes new step-by-step how-to videos every week. Subscribe so you don't miss the next one.",
+    "tags": [
+      "how to cook quinoa",
+      "how to cook quinoa on the stove",
+      "fluffy quinoa",
+      "how to rinse quinoa",
+      "quinoa water ratio",
+      "quinoa recipe",
+      "how to cook quinoa perfectly",
+      "how to toast quinoa",
+      "quinoa for beginners",
+      "easy side dish",
+      "cooking for beginners",
+      "how to",
+      "wikitube"
+    ],
+    "thumbnailTitle": "FLUFFY QUINOA, NEVER MUSHY",
+    "chapters": "auto",
+    "localizations": {
+      "es": {
+        "title": "Cómo cocinar quinoa (suelta y esponjosa, sin amargor ni textura blanda)",
+        "description": "Cómo cocinar quinoa para que quede suelta y esponjosa, nunca blanda, amarga ni jabonosa. En este vídeo paso a paso aprenderás el método sencillo en siete pasos: medir, enjuagar en un colador de malla fina, tostar en seco, usar la cantidad de agua correcta, hervir y cocinar tapada a fuego bajo, reposar fuera del fuego y soltar los granos con un tenedor.\n\nResumen: 1 taza de quinoa por 2 tazas de agua y una pizca de sal; hierve, baja el fuego, tapa y cocina unos 15 minutos; deja reposar tapada de 5 a 10 minutos. Una taza de quinoa cruda rinde unas 3 tazas cocidas. También verás cómo corregir los problemas más comunes y cómo guardar las sobras.\n\nWikiTube publica nuevos tutoriales paso a paso cada semana. Suscríbete para no perderte el siguiente."
+      },
+      "pt": {
+        "title": "Como cozinhar quinoa (soltinha e fofa, sem amargor nem textura mole)",
+        "description": "Como cozinhar quinoa para que fique soltinha e fofa, nunca mole, amarga ou com gosto de sabão. Neste vídeo passo a passo você aprende o método simples em sete passos: medir, lavar em uma peneira de malha fina, tostar na panela seca, usar a quantidade certa de água, ferver e cozinhar tampada em fogo baixo, descansar fora do fogo e soltar os grãos com um garfo.\n\nResumo: 1 xícara de quinoa para 2 xícaras de água e uma pitada de sal; ferva, baixe o fogo, tampe e cozinhe por cerca de 15 minutos; deixe descansar tampada de 5 a 10 minutos. Uma xícara de quinoa crua rende cerca de 3 xícaras cozidas. Você também vê como corrigir os problemas mais comuns e como guardar as sobras.\n\nA WikiTube publica novos tutoriais passo a passo toda semana. Inscreva-se para não perder o próximo."
+      },
+      "fr": {
+        "title": "Comment cuire le quinoa (grains légers et séparés, sans amertume ni mollesse)",
+        "description": "Comment cuire le quinoa pour qu'il soit léger, aux grains bien séparés, jamais mou, amer ni savonneux. Dans cette vidéo pas à pas, apprenez la méthode simple en sept étapes : mesurer, rincer dans une passoire à mailles fines, faire griller à sec, choisir la bonne quantité d'eau, porter à ébullition puis cuire à couvert à feu doux, laisser reposer hors du feu et égrener à la fourchette.\n\nEn bref : 1 volume de quinoa pour 2 volumes d'eau et une pincée de sel ; portez à ébullition, baissez le feu, couvrez et laissez cuire environ 15 minutes ; laissez reposer à couvert 5 à 10 minutes. Une tasse de quinoa cru donne environ 3 tasses cuites. Vous verrez aussi comment corriger les problèmes courants et conserver les restes.\n\nWikiTube publie de nouveaux tutoriels pas à pas chaque semaine. Abonnez-vous pour ne pas manquer le prochain."
+      },
+      "de": {
+        "title": "Quinoa kochen (locker und körnig, ohne Bitterkeit und ohne Matsch)",
+        "description": "So gelingt Quinoa: locker, mit getrennten Körnern, nie matschig, bitter oder seifig. In diesem Video lernst du Schritt für Schritt die einfache Methode in sieben Schritten: abmessen, in einem feinen Sieb abspülen, trocken anrösten, die richtige Wassermenge verwenden, aufkochen und zugedeckt bei niedriger Hitze köcheln, vom Herd genommen ruhen lassen und mit einer Gabel auflockern.\n\nKurz gesagt: 1 Tasse Quinoa auf 2 Tassen Wasser und eine Prise Salz; aufkochen, Hitze reduzieren, zudecken und etwa 15 Minuten köcheln; 5 bis 10 Minuten zugedeckt ruhen lassen. Eine Tasse rohe Quinoa ergibt etwa 3 Tassen gekocht. Außerdem erfährst du, wie du typische Probleme behebst und Reste aufbewahrst.\n\nWikiTube veröffentlicht jede Woche neue Schritt-für-Schritt-Anleitungen. Abonniere den Kanal, um die nächste nicht zu verpassen."
+      },
+      "hi": {
+        "title": "क्विनोआ कैसे पकाएं (खिला-खिला, बिना कड़वाहट और बिना गलने के)",
+        "description": "क्विनोआ कैसे पकाएं ताकि दाने खिले-खिले और अलग-अलग रहें, कभी गले हुए, कड़वे या साबुन जैसे स्वाद वाले न हों। इस स्टेप-बाय-स्टेप वीडियो में सात आसान चरण सीखें: नापना, बारीक जाली वाली छलनी में धोना, सूखे बर्तन में भूनना, पानी की सही मात्रा, उबालकर ढककर धीमी आंच पर पकाना, आंच बंद करके आराम देना और कांटे से दाने अलग करना।\n\nसंक्षेप: 1 कप क्विनोआ के लिए 2 कप पानी और एक चुटकी नमक; उबाल आने पर आंच धीमी करें, ढकें और लगभग 15 मिनट पकाएं; फिर ढके हुए 5 से 10 मिनट रखें। 1 कप कच्चा क्विनोआ लगभग 3 कप पका हुआ देता है। आम समस्याओं का हल और बचे हुए क्विनोआ को रखने का तरीका भी जानें।\n\nWikiTube हर हफ्ते नए स्टेप-बाय-स्टेप ट्यूटोरियल प्रकाशित करता है। अगला वीडियो न छूटे, इसलिए सब्सक्राइब करें।"
+      },
+      "it": {
+        "title": "Come cuocere la quinoa (sgranata e soffice, senza amaro e senza ammollarsi)",
+        "description": "Come cuocere la quinoa perché resti soffice, con i grani separati, mai molle, amara o saponosa. In questo video passo passo scopri il metodo semplice in sette passaggi: misurare, sciacquare in un colino a maglie fini, tostare a secco, usare la giusta quantità d'acqua, portare a bollore e cuocere coperta a fuoco basso, lasciar riposare lontano dal fuoco e sgranare con una forchetta.\n\nIn breve: 1 tazza di quinoa per 2 tazze d'acqua e un pizzico di sale; porta a bollore, abbassa il fuoco, copri e cuoci circa 15 minuti; lascia riposare coperta 5-10 minuti. Una tazza di quinoa cruda dà circa 3 tazze di cotta. Vedrai anche come correggere i problemi più comuni e conservare gli avanzi.\n\nWikiTube pubblica nuovi tutorial passo passo ogni settimana. Iscriviti per non perdere il prossimo."
+      },
+      "ja": {
+        "title": "キヌアの上手な炊き方（ふっくら粒立ち、苦みもべちゃつきもなし）",
+        "description": "キヌアをふっくらと粒立たせて炊き、べちゃっとしたり、苦みやえぐみが残ったりしない方法を紹介します。このステップ解説では、7つの簡単な手順を学べます。計量する、目の細かいざるで洗う、空のなべで乾煎りする、水の量を決める、沸騰させてからふたをして弱火で煮る、火からおろして蒸らす、フォークでほぐす。\n\n目安：キヌア1カップに水2カップと塩ひとつまみ。沸騰したら弱火にしてふたをし、約15分煮ます。ふたをしたまま5〜10分蒸らします。乾燥キヌア1カップで、炊き上がりは約3カップです。よくある失敗の直し方や、残りの保存のしかたも紹介します。\n\nWikiTubeでは毎週、新しいステップバイステップのハウツー動画を公開しています。次の動画を見逃さないよう、チャンネル登録をお願いします。"
+      },
+      "id": {
+        "title": "Cara Memasak Quinoa (Pulen dan Berpisah, Tidak Pahit, Tidak Lembek)",
+        "description": "Cara memasak quinoa agar pulen dan butirannya terpisah, tidak lembek, pahit, atau terasa seperti sabun. Dalam video langkah demi langkah ini, Anda akan belajar metode sederhana dalam tujuh langkah: menakar, membilas di saringan berlubang halus, menyangrai di panci kering, menentukan jumlah air yang tepat, merebus lalu memasak tertutup dengan api kecil, mendiamkan di luar api, dan menggemburkan dengan garpu.\n\nRingkasan: 1 cangkir quinoa untuk 2 cangkir air dan sejumput garam; setelah mendidih, kecilkan api, tutup, dan masak sekitar 15 menit; diamkan tertutup 5 sampai 10 menit. Satu cangkir quinoa kering menghasilkan sekitar 3 cangkir matang. Anda juga akan tahu cara mengatasi masalah umum dan menyimpan sisa dengan aman.\n\nWikiTube menerbitkan tutorial langkah demi langkah baru setiap minggu. Subscribe agar tidak ketinggalan video berikutnya."
+      }
+    }
+  },
+  "short": {
+    "title": "Stop skipping the rinse on your quinoa #shorts",
+    "description": "Unrinsed quinoa tastes bitter and soapy. Rinse it in a fine-mesh strainer, use two cups of water for each cup, and simmer it covered. Full 7-step guide on the channel. #quinoa #cooking #howto",
+    "hook": "Stop skipping the rinse. That's why your quinoa tastes bitter.",
+    "punch": "Rinse it",
+    "steps": [
+      {
+        "title": "Fine-mesh strainer",
+        "narration": "One. Rinse it in a fine-mesh strainer under cold water for thirty seconds."
+      },
+      {
+        "title": "Two cups of water",
+        "narration": "Two. Use two cups of water for each cup of quinoa."
+      },
+      {
+        "title": "Simmer, then rest",
+        "narration": "Three. Simmer it covered for fifteen minutes, then let it rest."
+      }
+    ],
+    "cta": "Full guide on the channel."
+  },
+  "short2": {
+    "kind": "mistake",
+    "title": "Don't lift the lid on your quinoa #shorts",
+    "description": "Lifting the lid lets the steam escape. Keep the lid on while the quinoa simmers, then let it rest off the heat. Full 7-step guide on the channel. #quinoa #cooking #howto",
+    "headline": "Don't lift the lid",
+    "hook": "Don't lift the lid on your quinoa.",
+    "shot": "short2-hook.jpg",
+    "beats": [
+      {
+        "label": "Why it fails",
+        "title": "The steam escapes",
+        "narration": "Lifting the lid lets the steam escape, and the grains cook unevenly.",
+        "shot": "6-5"
+      },
+      {
+        "label": "Do this instead",
+        "title": "Lid on, then rest",
+        "narration": "Keep the lid on for fifteen minutes, then rest it off the heat for five to ten.",
+        "shot": "5-3"
+      }
+    ],
+    "cta": "The full seven-step guide is on the channel."
+  }
+}

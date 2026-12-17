@@ -1,0 +1,350 @@
+{
+  "kind": "short",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "totalSec": 16.733333333333334,
+  "durationInFrames": 502,
+  "scenes": [
+    {
+      "type": "short2-hook",
+      "kind": "mistake",
+      "title": "Don't lift the lid",
+      "image": {
+        "key": "short2-hook.jpg",
+        "kind": "photo",
+        "width": 1080,
+        "height": 1920,
+        "provider": "gemini-web",
+        "file": "assets/2026-12-20-cook-quinoa/images/short2-hook.jpg",
+        "focus": null
+      },
+      "start": 0,
+      "duration": 2.4,
+      "segments": [
+        {
+          "id": "short2-hook",
+          "file": "assets/2026-12-20-cook-quinoa/audio/short2-hook.mp3",
+          "at": 0,
+          "duration": 2.043356,
+          "words": [
+            {
+              "w": "Don't",
+              "s": 0,
+              "e": 0.244
+            },
+            {
+              "w": "lift",
+              "s": 0.302,
+              "e": 0.534
+            },
+            {
+              "w": "the",
+              "s": 0.592,
+              "e": 0.685
+            },
+            {
+              "w": "lid",
+              "s": 0.755,
+              "e": 0.975
+            },
+            {
+              "w": "on",
+              "s": 1.033,
+              "e": 1.114
+            },
+            {
+              "w": "your",
+              "s": 1.161,
+              "e": 1.277
+            },
+            {
+              "w": "quinoa.",
+              "s": 1.323,
+              "e": 2.043
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "short2-beat",
+      "kind": "mistake",
+      "index": 1,
+      "total": 2,
+      "label": "Why it fails",
+      "title": "The steam escapes",
+      "image": {
+        "key": "step-6",
+        "query": "quinoa resting covered saucepan off heat",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand lifting the glass lid off a small stainless steel saucepan with a glass lid too early, a big puff of steam escaping, the quinoa underneath still wet and glossy. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a deep teal cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "assets/2026-12-20-cook-quinoa/images/step-6-5.jpg",
+        "kind": "photo",
+        "width": 1920,
+        "height": 1080,
+        "provider": "gemini-web",
+        "credit": null,
+        "text": "If you open the lid too early, the steam escapes, and the grains stay wet and soft.",
+        "wordStart": 54,
+        "focus": null,
+        "notes": null,
+        "fx": null,
+        "punchOn": null,
+        "compareFile": null,
+        "compareLabels": null
+      },
+      "start": 2.4,
+      "duration": 5.266666666666667,
+      "segments": [
+        {
+          "id": "short2-beat-1",
+          "file": "assets/2026-12-20-cook-quinoa/audio/short2-beat-1.mp3",
+          "at": 2.4,
+          "duration": 4.92263,
+          "words": [
+            {
+              "w": "Lifting",
+              "s": 0,
+              "e": 0.348
+            },
+            {
+              "w": "the",
+              "s": 0.395,
+              "e": 0.464
+            },
+            {
+              "w": "lid",
+              "s": 0.522,
+              "e": 0.824
+            },
+            {
+              "w": "lets",
+              "s": 0.975,
+              "e": 1.242
+            },
+            {
+              "w": "the",
+              "s": 1.347,
+              "e": 1.428
+            },
+            {
+              "w": "steam",
+              "s": 1.474,
+              "e": 1.753
+            },
+            {
+              "w": "escape,",
+              "s": 1.811,
+              "e": 2.322
+            },
+            {
+              "w": "and",
+              "s": 2.496,
+              "e": 2.658
+            },
+            {
+              "w": "the",
+              "s": 2.728,
+              "e": 2.798
+            },
+            {
+              "w": "grains",
+              "s": 2.856,
+              "e": 3.355
+            },
+            {
+              "w": "cook",
+              "s": 3.483,
+              "e": 3.773
+            },
+            {
+              "w": "unevenly.",
+              "s": 3.924,
+              "e": 4.922
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "short2-beat",
+      "kind": "mistake",
+      "index": 2,
+      "total": 2,
+      "label": "Do this instead",
+      "title": "Lid on, then rest",
+      "image": {
+        "key": "step-5",
+        "query": "simmering quinoa saucepan glass lid",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a small stainless steel saucepan with a glass lid on the gas range on a low flame, lid on and steam fogging the glass, a small round kitchen timer with a plain blank face beside it. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a deep teal cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "assets/2026-12-20-cook-quinoa/images/step-5-3.jpg",
+        "kind": "photo",
+        "width": 1920,
+        "height": 1080,
+        "provider": "gemini-web",
+        "credit": null,
+        "text": "Simmer for about fifteen minutes, and don't lift the lid, because the steam does the cooking.",
+        "wordStart": 19,
+        "focus": null,
+        "notes": null,
+        "fx": null,
+        "punchOn": null,
+        "compareFile": null,
+        "compareLabels": null
+      },
+      "start": 7.666666666666667,
+      "duration": 5.366666666666666,
+      "segments": [
+        {
+          "id": "short2-beat-2",
+          "file": "assets/2026-12-20-cook-quinoa/audio/short2-beat-2.mp3",
+          "at": 7.666666666666667,
+          "duration": 5.01551,
+          "words": [
+            {
+              "w": "Keep",
+              "s": 0,
+              "e": 0.209
+            },
+            {
+              "w": "the",
+              "s": 0.267,
+              "e": 0.337
+            },
+            {
+              "w": "lid",
+              "s": 0.383,
+              "e": 0.557
+            },
+            {
+              "w": "on",
+              "s": 0.615,
+              "e": 0.755
+            },
+            {
+              "w": "for",
+              "s": 0.836,
+              "e": 0.975
+            },
+            {
+              "w": "fifteen",
+              "s": 1.045,
+              "e": 1.497
+            },
+            {
+              "w": "minutes,",
+              "s": 1.555,
+              "e": 2.032
+            },
+            {
+              "w": "then",
+              "s": 2.31,
+              "e": 2.508
+            },
+            {
+              "w": "rest",
+              "s": 2.6,
+              "e": 2.844
+            },
+            {
+              "w": "it",
+              "s": 2.891,
+              "e": 2.96
+            },
+            {
+              "w": "off",
+              "s": 3.007,
+              "e": 3.169
+            },
+            {
+              "w": "the",
+              "s": 3.216,
+              "e": 3.285
+            },
+            {
+              "w": "heat",
+              "s": 3.355,
+              "e": 3.599
+            },
+            {
+              "w": "for",
+              "s": 3.68,
+              "e": 3.854
+            },
+            {
+              "w": "five",
+              "s": 3.936,
+              "e": 4.284
+            },
+            {
+              "w": "to",
+              "s": 4.342,
+              "e": 4.423
+            },
+            {
+              "w": "ten.",
+              "s": 4.493,
+              "e": 5.015
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "short-cta",
+      "start": 13.033333333333333,
+      "duration": 3.7,
+      "segments": [
+        {
+          "id": "short2-cta",
+          "file": "assets/2026-12-20-cook-quinoa/audio/short2-cta.mp3",
+          "at": 13.033333333333333,
+          "duration": 2.693515,
+          "words": [
+            {
+              "w": "The",
+              "s": 0,
+              "e": 0.116
+            },
+            {
+              "w": "full",
+              "s": 0.197,
+              "e": 0.453
+            },
+            {
+              "w": "seven-step",
+              "s": 0.546,
+              "e": 1.137
+            },
+            {
+              "w": "guide",
+              "s": 1.207,
+              "e": 1.544
+            },
+            {
+              "w": "is",
+              "s": 1.59,
+              "e": 1.706
+            },
+            {
+              "w": "on",
+              "s": 1.776,
+              "e": 1.88
+            },
+            {
+              "w": "the",
+              "s": 1.927,
+              "e": 1.996
+            },
+            {
+              "w": "channel.",
+              "s": 2.043,
+              "e": 2.693
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "chapters": []
+}

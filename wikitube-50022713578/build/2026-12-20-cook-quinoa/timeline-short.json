@@ -1,0 +1,414 @@
+{
+  "kind": "short",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "totalSec": 22.033333333333335,
+  "durationInFrames": 661,
+  "scenes": [
+    {
+      "type": "short-hook",
+      "title": "How to Cook Quinoa",
+      "punch": "Rinse it",
+      "image": {
+        "key": "hero",
+        "query": "fluffy cooked quinoa white tails",
+        "prompt": "A white bowl of fluffy cooked white quinoa with every grain separate and tiny white tails showing, a lemon wedge beside it, a fork lifting a bite, soft daylight, shallow depth of field, photorealistic, no text",
+        "file": "assets/2026-12-20-cook-quinoa/images/hero.jpg",
+        "kind": "photo",
+        "width": 1920,
+        "height": 1080,
+        "provider": "gemini-web",
+        "credit": null
+      },
+      "start": 0,
+      "duration": 4.2,
+      "segments": [
+        {
+          "id": "short-hook",
+          "file": "assets/2026-12-20-cook-quinoa/audio/short-hook.mp3",
+          "at": 0,
+          "duration": 3.854512,
+          "words": [
+            {
+              "w": "Stop",
+              "s": 0,
+              "e": 0.29
+            },
+            {
+              "w": "skipping",
+              "s": 0.36,
+              "e": 0.72
+            },
+            {
+              "w": "the",
+              "s": 0.778,
+              "e": 0.848
+            },
+            {
+              "w": "rinse.",
+              "s": 0.906,
+              "e": 1.347
+            },
+            {
+              "w": "That's",
+              "s": 1.591,
+              "e": 1.846
+            },
+            {
+              "w": "why",
+              "s": 1.881,
+              "e": 2.009
+            },
+            {
+              "w": "your",
+              "s": 2.055,
+              "e": 2.194
+            },
+            {
+              "w": "quinoa",
+              "s": 2.241,
+              "e": 2.705
+            },
+            {
+              "w": "tastes",
+              "s": 2.775,
+              "e": 3.204
+            },
+            {
+              "w": "bitter.",
+              "s": 3.262,
+              "e": 3.854
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "short-step",
+      "index": 1,
+      "total": 3,
+      "title": "Fine-mesh strainer",
+      "image": {
+        "key": "step-2",
+        "query": "rinsing quinoa fine mesh strainer",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a fine-mesh metal strainer of white quinoa under a stream of cold running tap water, a hand's fingers stirring the grains. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a deep teal cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "assets/2026-12-20-cook-quinoa/images/step-2-3.jpg",
+        "kind": "photo",
+        "width": 1920,
+        "height": 1080,
+        "provider": "gemini-web",
+        "credit": null,
+        "text": "Rinse under cold running water for about thirty seconds, stirring with your fingers.",
+        "wordStart": 21,
+        "focus": null,
+        "notes": null,
+        "fx": null,
+        "punchOn": null,
+        "compareFile": null,
+        "compareLabels": null
+      },
+      "start": 4.2,
+      "duration": 5.5,
+      "segments": [
+        {
+          "id": "short-step-1",
+          "file": "assets/2026-12-20-cook-quinoa/audio/short-step-1.mp3",
+          "at": 4.2,
+          "duration": 5.15483,
+          "words": [
+            {
+              "w": "One.",
+              "s": 0,
+              "e": 0.36
+            },
+            {
+              "w": "Rinse",
+              "s": 0.801,
+              "e": 1.068
+            },
+            {
+              "w": "it",
+              "s": 1.103,
+              "e": 1.184
+            },
+            {
+              "w": "in",
+              "s": 1.231,
+              "e": 1.289
+            },
+            {
+              "w": "a",
+              "s": 1.335,
+              "e": 1.359
+            },
+            {
+              "w": "fine-mesh",
+              "s": 1.44,
+              "e": 2.044
+            },
+            {
+              "w": "strainer",
+              "s": 2.09,
+              "e": 2.496
+            },
+            {
+              "w": "under",
+              "s": 2.612,
+              "e": 2.903
+            },
+            {
+              "w": "cold",
+              "s": 2.984,
+              "e": 3.286
+            },
+            {
+              "w": "water",
+              "s": 3.355,
+              "e": 3.669
+            },
+            {
+              "w": "for",
+              "s": 3.75,
+              "e": 3.889
+            },
+            {
+              "w": "thirty",
+              "s": 3.982,
+              "e": 4.307
+            },
+            {
+              "w": "seconds.",
+              "s": 4.389,
+              "e": 5.155
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "short-step",
+      "index": 2,
+      "total": 3,
+      "title": "Two cups of water",
+      "image": {
+        "key": "step-4",
+        "query": "quinoa water ratio saucepan",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand pouring water from a clear glass measuring jug into a small stainless steel saucepan with a glass lid holding white quinoa, the lid resting on the counter. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a deep teal cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "assets/2026-12-20-cook-quinoa/images/step-4-1.jpg",
+        "kind": "photo",
+        "width": 1920,
+        "height": 1080,
+        "provider": "gemini-web",
+        "credit": null,
+        "text": "Step four. Add two cups of water for each cup of quinoa.",
+        "wordStart": 0,
+        "focus": null,
+        "notes": null,
+        "fx": null,
+        "punchOn": null,
+        "compareFile": null,
+        "compareLabels": null
+      },
+      "start": 9.7,
+      "duration": 4.566666666666666,
+      "segments": [
+        {
+          "id": "short-step-2",
+          "file": "assets/2026-12-20-cook-quinoa/audio/short-step-2.mp3",
+          "at": 9.7,
+          "duration": 4.226032,
+          "words": [
+            {
+              "w": "Two.",
+              "s": 0,
+              "e": 0.511
+            },
+            {
+              "w": "Use",
+              "s": 0.952,
+              "e": 1.265
+            },
+            {
+              "w": "two",
+              "s": 1.312,
+              "e": 1.498
+            },
+            {
+              "w": "cups",
+              "s": 1.567,
+              "e": 1.834
+            },
+            {
+              "w": "of",
+              "s": 1.869,
+              "e": 1.939
+            },
+            {
+              "w": "water",
+              "s": 2.043,
+              "e": 2.357
+            },
+            {
+              "w": "for",
+              "s": 2.438,
+              "e": 2.601
+            },
+            {
+              "w": "each",
+              "s": 2.693,
+              "e": 2.914
+            },
+            {
+              "w": "cup",
+              "s": 2.984,
+              "e": 3.216
+            },
+            {
+              "w": "of",
+              "s": 3.286,
+              "e": 3.355
+            },
+            {
+              "w": "quinoa.",
+              "s": 3.425,
+              "e": 4.226
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "short-step",
+      "index": 3,
+      "total": 3,
+      "title": "Simmer, then rest",
+      "image": {
+        "key": "step-5",
+        "query": "simmering quinoa saucepan glass lid",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a small stainless steel saucepan with a glass lid on the gas range on a low flame, lid on and steam fogging the glass, a small round kitchen timer with a plain blank face beside it. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a deep teal cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "assets/2026-12-20-cook-quinoa/images/step-5-3.jpg",
+        "kind": "photo",
+        "width": 1920,
+        "height": 1080,
+        "provider": "gemini-web",
+        "credit": null,
+        "text": "Simmer for about fifteen minutes, and don't lift the lid, because the steam does the cooking.",
+        "wordStart": 19,
+        "focus": null,
+        "notes": null,
+        "fx": null,
+        "punchOn": null,
+        "compareFile": null,
+        "compareLabels": null
+      },
+      "start": 14.266666666666667,
+      "duration": 5.233333333333333,
+      "segments": [
+        {
+          "id": "short-step-3",
+          "file": "assets/2026-12-20-cook-quinoa/audio/short-step-3.mp3",
+          "at": 14.266666666666667,
+          "duration": 4.87619,
+          "words": [
+            {
+              "w": "Three.",
+              "s": 0,
+              "e": 0.557
+            },
+            {
+              "w": "Simmer",
+              "s": 1.161,
+              "e": 1.486
+            },
+            {
+              "w": "it",
+              "s": 1.532,
+              "e": 1.614
+            },
+            {
+              "w": "covered",
+              "s": 1.672,
+              "e": 2.008
+            },
+            {
+              "w": "for",
+              "s": 2.055,
+              "e": 2.159
+            },
+            {
+              "w": "fifteen",
+              "s": 2.229,
+              "e": 2.658
+            },
+            {
+              "w": "minutes,",
+              "s": 2.728,
+              "e": 3.216
+            },
+            {
+              "w": "then",
+              "s": 3.494,
+              "e": 3.738
+            },
+            {
+              "w": "let",
+              "s": 3.831,
+              "e": 4.005
+            },
+            {
+              "w": "it",
+              "s": 4.052,
+              "e": 4.121
+            },
+            {
+              "w": "rest.",
+              "s": 4.203,
+              "e": 4.876
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "short-cta",
+      "start": 19.5,
+      "duration": 2.533333333333333,
+      "segments": [
+        {
+          "id": "short-cta",
+          "file": "assets/2026-12-20-cook-quinoa/audio/short-cta.mp3",
+          "at": 19.5,
+          "duration": 1.532517,
+          "words": [
+            {
+              "w": "Full",
+              "s": 0,
+              "e": 0.244
+            },
+            {
+              "w": "guide",
+              "s": 0.302,
+              "e": 0.627
+            },
+            {
+              "w": "on",
+              "s": 0.662,
+              "e": 0.731
+            },
+            {
+              "w": "the",
+              "s": 0.778,
+              "e": 0.848
+            },
+            {
+              "w": "channel.",
+              "s": 0.882,
+              "e": 1.533
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

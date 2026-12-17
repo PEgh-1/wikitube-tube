@@ -159,7 +159,7 @@ export const QuinoaPot: React.FC<{ mode: string; local: number; width?: number }
           <ellipse cx={0} cy={6} rx={24} ry={14} fill="#B98A52" stroke={C.ink} strokeWidth={4} />
         </g>
         <Heat x={L + 40} y={BOT + 120} local={local} opacity={0.5 + 0.5 * t} n={5} gap={60} />
-        <g opacity={interpolate(t, [0.4, 0.8], [0, 1], clamp)}>{label(400, 528, "Dry pot, nutty smell", 40, C.coral, "middle")}</g>
+        <g opacity={interpolate(t, [0.4, 0.8], [0, 1], clamp)}>{label(400, 132, "Dry pot, nutty smell", 40, C.coral, "middle")}</g>
       </>,
     );
   }
@@ -209,7 +209,7 @@ export const QuinoaPot: React.FC<{ mode: string; local: number; width?: number }
           return <circle key={i} cx={L + 70 + i * 70} cy={TOP + 6 + k * 50} r={6} fill="none" stroke={C.white} strokeWidth={4} opacity={1 - k * 0.8} />;
         })}
         <Heat x={L + 40} y={BOT + 130} local={local} opacity={0.45} n={3} gap={110} />
-        <g opacity={interpolate(p, [0.6, 0.9], [0, 1], clamp)}>{label(400, 528, "Low heat, lid on, steam stays in", 38, C.teal, "middle")}</g>
+        <g opacity={interpolate(p, [0.6, 0.9], [0, 1], clamp)}>{label(400, 112, "Low heat, lid on, steam stays in", 38, C.teal, "middle")}</g>
       </>,
     );
   }

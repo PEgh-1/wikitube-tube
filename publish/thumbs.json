@@ -631,5 +631,36 @@
    ],
    "side": "left"
   }
+ },
+ "2026-12-21-cook-fish": {
+  "photo": "thumbs/fish.jpg",
+  "position": "60% 50%",
+  "zoom": 1.2,
+  "lines": [
+   {
+    "text": "GOLDEN",
+    "hi": true,
+    "size": 150
+   },
+   {
+    "text": "NEVER STUCK",
+    "size": 130
+   }
+  ],
+  "badge": "FISH",
+  "mascot": "chef",
+  "layout": "full",
+  "full": {
+   "lines": [
+    {
+     "text": "GOLDEN"
+    },
+    {
+     "text": "NEVER STUCK",
+     "hi": true
+    }
+   ],
+   "side": "left"
+  }
  }
 }

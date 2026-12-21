@@ -1,0 +1,515 @@
+{
+ "extras": {
+  "intro": {
+   "pose": "chef",
+   "diagram": "sirloin-pan",
+   "title": "What makes good sirloin",
+   "mode": "dry",
+   "chips": [
+    {
+     "on": "dry",
+     "label": "A dry steak",
+     "mode": "dry"
+    },
+    {
+     "on": "hot",
+     "label": "A hot skillet",
+     "mode": "hot"
+    },
+    {
+     "on": "rest",
+     "label": "A short rest",
+     "mode": "rest"
+    },
+    {
+     "on": "grain",
+     "label": "Slice across the grain",
+     "mode": "slice"
+    },
+    {
+     "on": "done",
+     "label": "Done at 145°F",
+     "sub": "63°C",
+     "mode": "temp"
+    }
+   ],
+   "gags": []
+  },
+  "step-1": {
+   "ticks": [
+    {
+     "shot": 5,
+     "on": "pat",
+     "label": "Paper towels"
+    }
+   ],
+   "facts": [
+    {
+     "shot": 1,
+     "on": "sirloin",
+     "kind": "measure",
+     "big": "1–1.5 in",
+     "small": "2.5–4 cm thick",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 7,
+     "on": "rinse",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Rinsing the steak: it splashes germs around.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 3,
+     "on": "overcook",
+     "pose": "panic",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": [
+    {
+     "shot": 6,
+     "on": "Water",
+     "name": "sirloin-pan",
+     "mode": "dry",
+     "title": "Wet steak in the pan",
+     "dur": 3.0
+    }
+   ]
+  },
+  "step-2": {
+   "ticks": [
+    {
+     "shot": 2,
+     "on": "pinch",
+     "label": "Salt and pepper"
+    }
+   ],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 3,
+     "on": "only",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Seasoning only the top: the underside stays bland.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 7,
+     "on": "Add",
+     "pose": "idea",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": []
+  },
+  "step-3": {
+   "ticks": [
+    {
+     "shot": 7,
+     "on": "oven",
+     "label": "Oven mitt"
+    }
+   ],
+   "facts": [
+    {
+     "shot": 1,
+     "on": "skillet",
+     "kind": "timer",
+     "big": "3–5 min",
+     "small": "warm the skillet",
+     "dur": 4.0
+    },
+    {
+     "shot": 3,
+     "on": "tablespoon",
+     "kind": "measure",
+     "big": "1 tbsp",
+     "small": "high-heat oil",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 6,
+     "on": "not",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "A pan that is not hot enough: the steak turns grey.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 2,
+     "on": "heats",
+     "pose": "idea",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": [
+    {
+     "shot": 4,
+     "on": "ready",
+     "name": "sirloin-pan",
+     "mode": "hot",
+     "title": "The oil in the skillet",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-4": {
+   "ticks": [
+    {
+     "shot": 1,
+     "on": "Lay",
+     "label": "Away from you"
+    }
+   ],
+   "facts": [
+    {
+     "shot": 4,
+     "on": "first",
+     "kind": "timer",
+     "big": "3–4 min",
+     "small": "first side, by thickness",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 5,
+     "on": "Moving",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Moving it too soon: the crust tears.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 3,
+     "on": "alone",
+     "pose": "no",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": [
+    {
+     "shot": 7,
+     "on": "ready",
+     "name": "sirloin-pan",
+     "mode": "sear",
+     "title": "Ready to flip",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-5": {
+   "ticks": [
+    {
+     "shot": 1,
+     "on": "Flip",
+     "label": "Tongs"
+    }
+   ],
+   "facts": [
+    {
+     "shot": 2,
+     "on": "second",
+     "kind": "timer",
+     "big": "3 min",
+     "small": "second side",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 7,
+     "on": "butter",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Letting the butter burn.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 3,
+     "on": "add",
+     "pose": "idea",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": [
+    {
+     "shot": 5,
+     "on": "basting",
+     "name": "sirloin-pan",
+     "mode": "baste",
+     "title": "Butter in the skillet",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-6": {
+   "ticks": [
+    {
+     "shot": 1,
+     "on": "Take",
+     "label": "Off the heat"
+    }
+   ],
+   "facts": [
+    {
+     "shot": 3,
+     "on": "USDA",
+     "kind": "measure",
+     "big": "145°F",
+     "small": "or 63°C",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 6,
+     "on": "cut",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Cutting in to check: the juices run out.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 5,
+     "on": "lean",
+     "pose": "panic",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": [
+    {
+     "shot": 2,
+     "on": "Push",
+     "name": "sirloin-pan",
+     "mode": "temp",
+     "title": "Probe in the steak",
+     "dur": 2.8
+    }
+   ]
+  },
+  "step-7": {
+   "ticks": [
+    {
+     "shot": 4,
+     "on": "grain",
+     "label": "The grain"
+    }
+   ],
+   "facts": [
+    {
+     "shot": 1,
+     "on": "rest",
+     "kind": "timer",
+     "big": "3–5 min",
+     "small": "rest on a board",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 3,
+     "on": "Cut",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Cutting it too soon: the juices end up on the board.",
+     "dur": 4.4
+    },
+    {
+     "shot": 7,
+     "on": "along",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Slicing along the grain: the steak turns chewy.",
+     "dur": 3.8
+    }
+   ],
+   "gags": [
+    {
+     "shot": 2,
+     "on": "temperature",
+     "pose": "idea",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": [
+    {
+     "shot": 5,
+     "on": "slice",
+     "name": "sirloin-pan",
+     "mode": "slice",
+     "title": "Across the grain",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-8": {
+   "ticks": [],
+   "facts": [
+    {
+     "shot": 2,
+     "on": "Heat",
+     "kind": "measure",
+     "big": "400°F",
+     "small": "or 200°C",
+     "dur": 4.0
+    },
+    {
+     "shot": 3,
+     "on": "Sear",
+     "kind": "timer",
+     "big": "2 min",
+     "small": "each side",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 6,
+     "on": "handle",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Grabbing the hot handle without a mitt.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 5,
+     "on": "Check",
+     "pose": "idea",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": []
+  },
+  "step-9": {
+   "ticks": [
+    {
+     "shot": 2,
+     "on": "tough",
+     "label": "Slice across the grain"
+    }
+   ],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 3,
+     "on": "grey",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "A wet steak or a cool pan: it turns grey.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 5,
+     "on": "smoke",
+     "pose": "panic",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": []
+  },
+  "step-10": {
+   "ticks": [],
+   "facts": [
+    {
+     "shot": 4,
+     "on": "hurry",
+     "kind": "timer",
+     "big": "30 min",
+     "small": "change the cold water",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 5,
+     "on": "thaw",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Thawing a steak on the counter: bacteria grow fast.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 2,
+     "on": "Frozen",
+     "pose": "thumbs",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": []
+  },
+  "step-11": {
+   "ticks": [],
+   "facts": [
+    {
+     "shot": 2,
+     "on": "sealed",
+     "kind": "timer",
+     "big": "2 hours",
+     "small": "into the refrigerator",
+     "dur": 4.0
+    },
+    {
+     "shot": 3,
+     "on": "Eat",
+     "kind": "timer",
+     "big": "3–4 days",
+     "small": "eat them within",
+     "dur": 4.0
+    }
+   ],
+   "cards": [],
+   "gags": [
+    {
+     "shot": 4,
+     "on": "Slice",
+     "pose": "idea",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": []
+  }
+ },
+ "shots": {},
+ "short": [
+  "7-4",
+  "7-5",
+  "7-6"
+ ]
+}

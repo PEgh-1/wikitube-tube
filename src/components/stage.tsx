@@ -24,6 +24,7 @@ import { CabbageCut } from "./diagrams/CabbageCut";
 import { QuinoaPot } from "./diagrams/QuinoaPot";
 import { AirFryerBasket } from "./diagrams/AirFryerBasket";
 import { FishPan } from "./diagrams/FishPan";
+import { SirloinPan } from "./diagrams/SirloinPan";
 
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 
@@ -1008,6 +1009,7 @@ const DIAGRAMS: Record<string, React.FC<{ mode: string; local: number; width?: n
   "quinoa-pot": ({ mode, local, width }) => <QuinoaPot mode={mode} local={local} width={width} />,
   "air-fryer-basket": ({ mode, local, width }) => <AirFryerBasket mode={mode} local={local} width={width} />,
   "fish-pan": ({ mode, local, width }) => <FishPan mode={mode} local={local} width={width} />,
+  "sirloin-pan": ({ mode, local, width }) => <SirloinPan mode={mode} local={local} width={width} />,
   "house-drain": ({ mode, local, width }) => <HouseDrain mode={mode} local={local} width={width} />,
 };
 

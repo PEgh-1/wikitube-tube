@@ -549,5 +549,25 @@
       "publishAt": "2026-12-21T11:30:00.000Z",
       "url": "https://youtube.com/shorts/QsjVY3ntGv0"
     }
+  },
+  {
+    "episodeId": "2026-12-21-cook-fish",
+    "title": "How to Cook Fish So It Doesn't Stick or Fall Apart (Don't Move It)",
+    "long": {
+      "videoId": "05Y-Q1bwNM4",
+      "publishAt": "2026-12-23T16:30:00.000Z",
+      "url": "https://youtu.be/05Y-Q1bwNM4"
+    },
+    "short": {
+      "videoId": "uJyIIkeALN8",
+      "publishAt": "2026-12-23T17:00:00.000Z",
+      "url": "https://youtube.com/shorts/uJyIIkeALN8"
+    },
+    "uploadedAt": "2026-12-21T09:59:04.766Z",
+    "short2": {
+      "videoId": "4FFj-g50ATc",
+      "publishAt": "2026-12-23T11:30:00.000Z",
+      "url": "https://youtube.com/shorts/4FFj-g50ATc"
+    }
   }
 ]

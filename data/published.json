@@ -569,5 +569,25 @@
       "publishAt": "2026-12-23T11:30:00.000Z",
       "url": "https://youtube.com/shorts/4FFj-g50ATc"
     }
+  },
+  {
+    "episodeId": "2026-12-22-cook-sirloin-steak",
+    "title": "How to Cook Sirloin Steak So It's Juicy, Not Tough (Slice It Right)",
+    "long": {
+      "videoId": "bVxCAnbN5E8",
+      "publishAt": "2026-12-25T16:30:00.000Z",
+      "url": "https://youtu.be/bVxCAnbN5E8"
+    },
+    "short": {
+      "videoId": "vB2mAPeeMrg",
+      "publishAt": "2026-12-25T17:00:00.000Z",
+      "url": "https://youtube.com/shorts/vB2mAPeeMrg"
+    },
+    "uploadedAt": "2026-12-24T09:55:40.840Z",
+    "short2": {
+      "videoId": "n_QLodugEuE",
+      "publishAt": "2026-12-25T11:30:00.000Z",
+      "url": "https://youtube.com/shorts/n_QLodugEuE"
+    }
   }
 ]

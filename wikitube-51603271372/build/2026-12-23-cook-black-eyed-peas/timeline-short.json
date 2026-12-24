@@ -1,0 +1,377 @@
+{
+  "kind": "short",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "totalSec": 20.3,
+  "durationInFrames": 609,
+  "scenes": [
+    {
+      "type": "short-hook",
+      "title": "How to Cook Black-Eyed Peas",
+      "punch": "Don't boil",
+      "image": {
+        "key": "step-4",
+        "query": "pouring broth into pot beans",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a medium stainless steel pot at a violent rolling boil with split black-eyed peas and loose skins swirling at the surface, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "assets/2026-12-23-cook-black-eyed-peas/images/step-4-8.jpg",
+        "kind": "photo",
+        "width": 1920,
+        "height": 1080,
+        "provider": "gemini-web",
+        "credit": null,
+        "text": "A hard boil tosses the peas around and splits their skins.",
+        "wordStart": 87,
+        "focus": null,
+        "notes": null,
+        "fx": null,
+        "punchOn": null,
+        "compareFile": null,
+        "compareLabels": null
+      },
+      "start": 0,
+      "duration": 4.166666666666667,
+      "segments": [
+        {
+          "id": "short-hook",
+          "file": "assets/2026-12-23-cook-black-eyed-peas/audio/short-hook.mp3",
+          "at": 0,
+          "duration": 3.808073,
+          "words": [
+            {
+              "w": "Stop",
+              "s": 0,
+              "e": 0.325
+            },
+            {
+              "w": "boiling",
+              "s": 0.441,
+              "e": 0.859
+            },
+            {
+              "w": "your",
+              "s": 0.917,
+              "e": 1.033
+            },
+            {
+              "w": "black-eyed",
+              "s": 1.091,
+              "e": 1.578
+            },
+            {
+              "w": "peas",
+              "s": 1.625,
+              "e": 1.892
+            },
+            {
+              "w": "hard.",
+              "s": 1.973,
+              "e": 2.368
+            },
+            {
+              "w": "That",
+              "s": 2.647,
+              "e": 2.879
+            },
+            {
+              "w": "splits",
+              "s": 2.948,
+              "e": 3.308
+            },
+            {
+              "w": "them.",
+              "s": 3.355,
+              "e": 3.808
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "short-step",
+      "index": 1,
+      "total": 3,
+      "title": "Boil, then turn down",
+      "image": {
+        "key": "step-4",
+        "query": "pouring broth into pot beans",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand turning down the knob of the gas range, a medium stainless steel pot of black-eyed peas over a now low blue flame. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "assets/2026-12-23-cook-black-eyed-peas/images/step-4-7.jpg",
+        "kind": "photo",
+        "width": 1920,
+        "height": 1080,
+        "provider": "gemini-web",
+        "credit": null,
+        "text": "As soon as it boils, turn the heat down low.",
+        "wordStart": 77,
+        "focus": null,
+        "notes": null,
+        "fx": null,
+        "punchOn": null,
+        "compareFile": null,
+        "compareLabels": null
+      },
+      "start": 4.166666666666667,
+      "duration": 4.1,
+      "segments": [
+        {
+          "id": "short-step-1",
+          "file": "assets/2026-12-23-cook-black-eyed-peas/audio/short-step-1.mp3",
+          "at": 4.166666666666667,
+          "duration": 3.761633,
+          "words": [
+            {
+              "w": "One.",
+              "s": 0,
+              "e": 0.36
+            },
+            {
+              "w": "Bring",
+              "s": 0.685,
+              "e": 0.917
+            },
+            {
+              "w": "the",
+              "s": 0.975,
+              "e": 1.045
+            },
+            {
+              "w": "pot",
+              "s": 1.08,
+              "e": 1.301
+            },
+            {
+              "w": "to",
+              "s": 1.347,
+              "e": 1.44
+            },
+            {
+              "w": "a",
+              "s": 1.521,
+              "e": 1.556
+            },
+            {
+              "w": "boil,",
+              "s": 1.602,
+              "e": 2.079
+            },
+            {
+              "w": "then",
+              "s": 2.404,
+              "e": 2.647
+            },
+            {
+              "w": "turn",
+              "s": 2.729,
+              "e": 2.949
+            },
+            {
+              "w": "it",
+              "s": 2.996,
+              "e": 3.077
+            },
+            {
+              "w": "down.",
+              "s": 3.135,
+              "e": 3.762
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "short-step",
+      "index": 2,
+      "total": 3,
+      "title": "Small bubbles only",
+      "image": {
+        "key": "step-5",
+        "query": "simmering beans pot lid tilted",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: close-up of a medium stainless steel pot of black-eyed peas in broth barely simmering, only a few small bubbles breaking the surface. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "assets/2026-12-23-cook-black-eyed-peas/images/step-5-1.jpg",
+        "kind": "photo",
+        "width": 1920,
+        "height": 1080,
+        "provider": "gemini-web",
+        "credit": null,
+        "text": "Step five. Simmer gently, with only small bubbles breaking the surface.",
+        "wordStart": 0,
+        "focus": null,
+        "notes": null,
+        "fx": null,
+        "punchOn": null,
+        "compareFile": null,
+        "compareLabels": null
+      },
+      "start": 8.266666666666667,
+      "duration": 3.8666666666666667,
+      "segments": [
+        {
+          "id": "short-step-2",
+          "file": "assets/2026-12-23-cook-black-eyed-peas/audio/short-step-2.mp3",
+          "at": 8.266666666666667,
+          "duration": 3.529433,
+          "words": [
+            {
+              "w": "Two.",
+              "s": 0,
+              "e": 0.522
+            },
+            {
+              "w": "Keep",
+              "s": 0.848,
+              "e": 1.079
+            },
+            {
+              "w": "only",
+              "s": 1.149,
+              "e": 1.393
+            },
+            {
+              "w": "small",
+              "s": 1.451,
+              "e": 1.73
+            },
+            {
+              "w": "bubbles",
+              "s": 1.811,
+              "e": 2.182
+            },
+            {
+              "w": "breaking",
+              "s": 2.252,
+              "e": 2.612
+            },
+            {
+              "w": "the",
+              "s": 2.693,
+              "e": 2.763
+            },
+            {
+              "w": "surface.",
+              "s": 2.809,
+              "e": 3.529
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "short-step",
+      "index": 3,
+      "total": 3,
+      "title": "Tilt the lid",
+      "image": {
+        "key": "step-5",
+        "query": "simmering beans pot lid tilted",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand in a plain gray oven mitt setting a stainless steel lid slightly tilted on a medium stainless steel pot on the gas range, a thin wisp of steam escaping from the gap. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "assets/2026-12-23-cook-black-eyed-peas/images/step-5-2.jpg",
+        "kind": "photo",
+        "width": 1920,
+        "height": 1080,
+        "provider": "gemini-web",
+        "credit": null,
+        "text": "Set the lid on the pot, slightly tilted, so some steam can escape.",
+        "wordStart": 11,
+        "focus": null,
+        "notes": null,
+        "fx": null,
+        "punchOn": null,
+        "compareFile": null,
+        "compareLabels": null
+      },
+      "start": 12.133333333333333,
+      "duration": 5.6,
+      "segments": [
+        {
+          "id": "short-step-3",
+          "file": "assets/2026-12-23-cook-black-eyed-peas/audio/short-step-3.mp3",
+          "at": 12.133333333333333,
+          "duration": 5.24771,
+          "words": [
+            {
+              "w": "Three.",
+              "s": 0,
+              "e": 0.488
+            },
+            {
+              "w": "Tilt",
+              "s": 0.871,
+              "e": 1.126
+            },
+            {
+              "w": "the",
+              "s": 1.173,
+              "e": 1.243
+            },
+            {
+              "w": "lid,",
+              "s": 1.301,
+              "e": 2.88
+            },
+            {
+              "w": "so",
+              "s": 3.298,
+              "e": 3.425
+            },
+            {
+              "w": "steam",
+              "s": 3.576,
+              "e": 4.064
+            },
+            {
+              "w": "can",
+              "s": 4.238,
+              "e": 4.435
+            },
+            {
+              "w": "escape.",
+              "s": 4.505,
+              "e": 5.248
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "short-cta",
+      "start": 17.733333333333334,
+      "duration": 2.566666666666667,
+      "segments": [
+        {
+          "id": "short-cta",
+          "file": "assets/2026-12-23-cook-black-eyed-peas/audio/short-cta.mp3",
+          "at": 17.733333333333334,
+          "duration": 1.578957,
+          "words": [
+            {
+              "w": "Full",
+              "s": 0,
+              "e": 0.255
+            },
+            {
+              "w": "guide",
+              "s": 0.313,
+              "e": 0.639
+            },
+            {
+              "w": "on",
+              "s": 0.685,
+              "e": 0.778
+            },
+            {
+              "w": "the",
+              "s": 0.824,
+              "e": 0.894
+            },
+            {
+              "w": "channel.",
+              "s": 0.929,
+              "e": 1.579
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

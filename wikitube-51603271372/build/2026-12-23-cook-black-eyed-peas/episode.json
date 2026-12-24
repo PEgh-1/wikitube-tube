@@ -1,0 +1,253 @@
+{
+  "$schema": "../episode.schema.json",
+  "id": "2026-12-23-cook-black-eyed-peas",
+  "date": "2026-12-23",
+  "slug": "cook-black-eyed-peas",
+  "category": "Kitchen",
+  "title": "How to Cook Black-Eyed Peas",
+  "hook": "Dry black-eyed peas can turn out hard in the middle, or split and mushy. Done right, they are tender and creamy. Seven steps: a quick sort, a gentle simmer, and careful seasoning. Stay for step six: one ingredient added too early can keep them firm.",
+  "hookWords": [
+    "Creamy",
+    "Seven steps",
+    "Simmer",
+    "Step six"
+  ],
+  "intro": "Good black-eyed peas come down to a few simple things: sort out pebbles, soak them if you like, simmer gently, salt near the end, and taste until tender. No meat is needed. Careful: the pot gets very hot, and lifting the lid releases hot steam, so tilt it away from you.",
+  "youNeed": [
+    "Dry black-eyed peas",
+    "A medium pot with a lid",
+    "A colander",
+    "An onion and garlic",
+    "Water or broth",
+    "Salt and pepper"
+  ],
+  "youNeedNarration": "You'll need dry black-eyed peas, a medium pot with a lid, a colander, an onion and garlic, water or broth, and salt and pepper. A bay leaf is nice too.",
+  "heroImageQuery": "creamy black eyed peas pot",
+  "heroImagePrompt": "A bowl of tender creamy black-eyed peas topped with sliced green onion beside a medium stainless steel pot, a wooden spoon, soft daylight, shallow depth of field, photorealistic, no text",
+  "steps": [
+    {
+      "title": "Sort and rinse the peas",
+      "narration": "Step one. Measure one pound of dry black-eyed peas, about 450 grams. Sort out pebbles on a baking sheet, with the peas spread in one thin layer. Look for bits of soil too, and any badly shriveled or broken peas. Then tip the good peas into a colander. Rinse them well under cold running water. Move them around with your hand, so every pea gets washed. Don't skip the sorting, because a tiny stone can hide among dry peas. It only takes a few minutes. Next, the soak.",
+      "tip": "Spread them out and look closely",
+      "mistake": "Skipping the sorting",
+      "imageQuery": "sorting dry black eyed peas",
+      "imagePrompt": "Hands sorting dry black-eyed peas on a metal baking sheet Photorealistic photograph for a home how-to video. Bright, clean kitchen, soft daylight. Adult hands, no face visible. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
+    },
+    {
+      "title": "Soak them, or skip it",
+      "narration": "Step two. You can soak them if you like, but black-eyed peas do not strictly need it. For a long soak, cover them with plenty of cold water. Then leave the bowl in the refrigerator overnight, because the peas will drink up water and swell. If you are in a hurry, try the quick soak instead. Boil the peas for two minutes, in plenty of water, in your pot. Then turn off the heat, cover the pot, and let them rest for one hour. Either way, drain the soaking water before you cook. Soaked peas usually cook a little faster.",
+      "tip": "Soaking is optional",
+      "mistake": "Cooking in the old soaking water",
+      "imageQuery": "soaking black eyed peas bowl",
+      "imagePrompt": "Dry black-eyed peas soaking in a glass bowl of water on a wooden counter Photorealistic photograph for a home how-to video. Bright, clean kitchen, soft daylight. Adult hands, no face visible. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
+    },
+    {
+      "title": "Build the flavor in the pot",
+      "narration": "Step three. Now build the flavor in a medium stainless steel pot. Warm one tablespoon of oil over medium heat. Add one chopped onion, and cook it for about five minutes, until it turns soft. Stir in two minced garlic cloves for just one more minute. Garlic burns fast, so don't walk away from the pot. Add a bay leaf and some black pepper. For a smoky taste without any meat, add a little smoked paprika. If you eat meat, this is the moment for a piece of smoked ham or some bacon. Now add the peas.",
+      "tip": "Soften the onion before the peas",
+      "mistake": "Letting the garlic burn",
+      "imageQuery": "sauteing onion garlic pot",
+      "imagePrompt": "Chopped onion and garlic softening in a medium stainless steel pot Photorealistic photograph for a home how-to video. Bright, clean kitchen, soft daylight. Adult hands, no face visible. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
+    },
+    {
+      "title": "Add liquid and bring to a boil",
+      "narration": "Step four. Add the drained peas to the pot, and stir them into the onion. Pour in about six cups of water or broth, or about one and a half liters. The liquid should cover the peas by about two inches, or five centimeters. Bring the pot to a boil over high heat. Stay close, because the starchy water can foam up and boil over. If you see foam on top, skim it off with a spoon. As soon as it boils, turn the heat down low. A hard boil tosses the peas around and splits their skins.",
+      "tip": "Cover the peas by about 2 inches",
+      "mistake": "Leaving it at a hard boil",
+      "imageQuery": "pouring broth into pot beans",
+      "imagePrompt": "Broth being poured over black-eyed peas in a medium stainless steel pot Photorealistic photograph for a home how-to video. Bright, clean kitchen, soft daylight. Adult hands, no face visible. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
+    },
+    {
+      "title": "Simmer gently until soft",
+      "narration": "Step five. Simmer gently, with only small bubbles breaking the surface. Set the lid on the pot, slightly tilted, so some steam can escape. Stir now and then, and scrape the bottom, so nothing sticks. Keep the peas under the liquid, and add hot water if the level drops. Soaked peas usually need about forty-five to sixty minutes. Peas that were not soaked often need sixty to ninety minutes. Older peas can take even longer. So start tasting at around forty minutes, and trust the texture more than the clock. Next, the seasoning.",
+      "tip": "Small bubbles, lid slightly tilted",
+      "mistake": "Boiling hard with the lid shut",
+      "imageQuery": "simmering beans pot lid tilted",
+      "imagePrompt": "Black-eyed peas simmering gently in a medium stainless steel pot with the lid tilted Photorealistic photograph for a home how-to video. Bright, clean kitchen, soft daylight. Adult hands, no face visible. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
+    },
+    {
+      "title": "Season at the right moment",
+      "narration": "Step six. When the peas are nearly tender, it is time to season. Start with about one teaspoon of salt, stir well, and wait a few minutes. Salt near the end, so you can taste as you go. If you used ham or bacon, taste first, because that meat is already salty. Now for the ingredient you should hold back. Don't add vinegar or tomatoes early, because acid can keep the peas firm. Wait until they are soft, and then add a splash of vinegar if you like. It brightens the flavor of the whole pot.",
+      "tip": "Add vinegar only when they are soft",
+      "mistake": "Adding vinegar or tomatoes early",
+      "imageQuery": "salting pot of beans",
+      "imagePrompt": "Fingers adding salt to black-eyed peas in a medium stainless steel pot Photorealistic photograph for a home how-to video. Bright, clean kitchen, soft daylight. Adult hands, no face visible. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
+    },
+    {
+      "title": "Test, thicken and rest",
+      "narration": "Step seven. Taste a few peas, not just one, because they do not all cook at the same speed. Keep cooking until tender and creamy inside. A firm, chalky center means they need more time. When they are ready, take out the bay leaf. For a thicker pot, mash a spoonful of peas against the side, and stir them back in. Then take the pot off the heat, and let it rest for ten minutes. The liquid thickens as it cools a little. Finish with black pepper and sliced green onion.",
+      "tip": "Creamy inside, with no chalky center",
+      "mistake": "Tasting only one pea",
+      "imageQuery": "creamy black eyed peas spoon",
+      "imagePrompt": "A spoon lifting tender black-eyed peas from a medium stainless steel pot Photorealistic photograph for a home how-to video. Bright, clean kitchen, soft daylight. Adult hands, no face visible. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
+    }
+  ],
+  "bonus": [
+    {
+      "label": "SMOKY OPTION",
+      "title": "Add smoked ham or bacon",
+      "narration": "A piece of smoked meat adds a deep flavor to the pot. Put a smoked ham hock in with the peas and the liquid. Let it simmer gently the whole time. Then lift it out, pull the meat off the bone, and stir it back in. With bacon, brown the chopped pieces in the pot first, until they are cooked. Then soften the onion in a little of that fat. Remember to taste before you add any salt.",
+      "tip": "Taste before salting",
+      "imageQuery": "smoked ham hock beans pot",
+      "imagePrompt": "A smoked ham hock in a medium stainless steel pot of black-eyed peas Photorealistic photograph for a home how-to video. Bright, clean kitchen, soft daylight. Adult hands, no face visible. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
+    },
+    {
+      "label": "NOT WORKING?",
+      "title": "Fix the common problems",
+      "narration": "Most problems with peas have a simple fix. If they are still hard, keep simmering, and add hot water as needed. Very old peas may stay firm much longer. If they turned mushy, the heat was too high, or they cooked too long. Mushy peas still make a tasty mash on toast. If the pot is too thin, simmer it without the lid for a few minutes. If it tastes flat, add a pinch of salt and a little vinegar.",
+      "tip": "Still hard? Keep simmering",
+      "imageQuery": "mushy beans pot",
+      "imagePrompt": "A medium stainless steel pot of black-eyed peas with a wooden spoon Photorealistic photograph for a home how-to video. Bright, clean kitchen, soft daylight. Adult hands, no face visible. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
+    },
+    {
+      "label": "SERVE IT",
+      "title": "Serve them your way",
+      "narration": "These peas are easy to turn into a full meal. Spoon them over hot rice, with some of their cooking liquid. A piece of cornbread is great for soaking up the juices. Cooked greens make a tasty side dish. For a fresh finish, add chopped parsley or a few drops of hot sauce. You can also chill drained peas, and toss them into a salad with tomato and cucumber.",
+      "tip": "Great over rice with cornbread",
+      "imageQuery": "black eyed peas rice cornbread",
+      "imagePrompt": "A bowl of black-eyed peas over white rice with cornbread Photorealistic photograph for a home how-to video. Bright, clean kitchen, soft daylight. Adult hands, no face visible. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
+    },
+    {
+      "label": "KEEP IT FRESH",
+      "title": "Store leftover peas safely",
+      "narration": "Cooked peas keep well if you chill them soon. Put leftovers in shallow containers in the refrigerator within two hours of cooking. Eat them within three to four days. For longer storage, freeze them in sealed containers, with a little room at the top. To reheat, warm them gently with a splash of water, and stir until they are steaming hot.",
+      "tip": "Fridge within 2 hours, 3 to 4 days",
+      "imageQuery": "leftover beans containers fridge",
+      "imagePrompt": "Glass containers of cooked black-eyed peas on a refrigerator shelf Photorealistic photograph for a home how-to video. Bright, clean kitchen, soft daylight. Adult hands, no face visible. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
+    }
+  ],
+  "mistakesToAvoid": {
+    "narration": "Here are three mistakes to avoid. First, skipping the sorting. A small stone can hide among the dry peas, and it is no fun to bite. Second, boiling them hard the whole time. The skins split, and the peas turn mushy. And third, adding vinegar or tomatoes too early. The acid can keep the peas firm.",
+    "items": [
+      "Skipping the sorting",
+      "Boiling them hard",
+      "Adding acid too early"
+    ]
+  },
+  "recap": {
+    "narration": "Let's recap. Sort and rinse the peas. Soak them if you like. Soften the onion and garlic. Add the liquid, and bring it to a boil. Simmer gently with the lid tilted. Salt near the end, and hold back the vinegar. Then taste until they are tender and creamy. Seven steps, and a pot of peas worth a second bowl. Bonus sections cover smoked meat, common problems, serving, and storage.",
+    "items": [
+      "Sort and rinse",
+      "Soak them, or skip it",
+      "Soften onion and garlic",
+      "Add liquid, bring to a boil",
+      "Simmer gently, lid tilted",
+      "Salt near the end, acid last",
+      "Taste until tender and creamy"
+    ]
+  },
+  "outro": "That's how you cook black-eyed peas so they come out tender and creamy, never hard or chalky. If your pot turns out well, subscribe to WikiTube, because we publish new how-tos every week. Tell us in the comments what you serve with your peas, and what you would like us to explain next. See you in the next one.",
+  "metadata": {
+    "title": "How to Cook Black-Eyed Peas (Tender and Creamy, Never Mushy)",
+    "description": "How to cook black-eyed peas from dry on the stovetop so they come out tender and creamy, never hard, chalky or mushy. In this step-by-step video for beginners you'll learn a simple meat-free method in seven steps: how to sort and rinse the peas, whether to soak them, how to build flavor with onion and garlic, how much liquid to use, how to simmer them gently, when to add salt and vinegar, and how to test, thicken and rest the pot.\n\nQuick guide: sort 1 pound (450 g) of dry black-eyed peas, pick out pebbles and rinse well. Soaking is optional; for a quick soak, boil them for 2 minutes, then cover and rest for 1 hour. Soften an onion and two garlic cloves in a medium pot, add the drained peas and about 6 cups (1.5 liters) of water or broth, bring to a boil, then lower the heat. Simmer gently with the lid tilted. Soaked peas usually need about 45 to 60 minutes, and unsoaked peas often need 60 to 90 minutes, so start tasting at around 40 minutes. Salt near the end, and add vinegar or tomatoes only once the peas are soft.\n\nYou'll also learn how to add smoked ham or bacon, how to fix peas that are hard, mushy or bland, what to serve them with, and how to store leftovers (in the refrigerator within 2 hours, and eat within 3 to 4 days).\n\nYou'll need: dry black-eyed peas, a medium pot with a lid, a colander, an onion and garlic, water or broth, salt and pepper. A bay leaf is nice too.\n\nWikiTube publishes new step-by-step how-to videos every week. Subscribe so you don't miss the next one.",
+    "tags": [
+      "how to cook black eyed peas",
+      "black eyed peas recipe",
+      "how to cook dried black eyed peas",
+      "black eyed peas on the stove",
+      "how to soak black eyed peas",
+      "quick soak beans",
+      "southern black eyed peas",
+      "vegetarian black eyed peas",
+      "black eyed peas with ham",
+      "how to cook beans",
+      "dried beans for beginners",
+      "cooking for beginners",
+      "easy dinner",
+      "how to",
+      "wikitube"
+    ],
+    "thumbnailTitle": "CREAMY, NOT MUSHY",
+    "chapters": "auto",
+    "localizations": {
+      "es": {
+        "title": "Cómo cocinar frijoles de carita (tiernos, cremosos y sin deshacerse)",
+        "description": "Cómo cocinar frijoles de carita (caupí o black-eyed peas) secos en la estufa para que queden tiernos y cremosos, nunca duros ni deshechos. En este vídeo paso a paso aprenderás un método sencillo y sin carne en siete pasos: limpiarlos y enjuagarlos, decidir si remojarlos, dar sabor con cebolla y ajo, medir el líquido, cocerlos a fuego suave, añadir la sal y el vinagre en el momento correcto, y probar, espesar y dejar reposar la olla.\n\nResumen: revisa 450 g (1 libra) de frijoles secos, retira las piedrecitas y enjuágalos bien. El remojo es opcional; para un remojo rápido, hiérvelos 2 minutos, tápalos y déjalos reposar 1 hora. Sofríe una cebolla y dos dientes de ajo en una olla mediana, añade los frijoles escurridos y unos 1,5 litros (6 tazas) de agua o caldo, lleva a ebullición y baja el fuego. Cuece suavemente con la tapa entreabierta: remojados suelen necesitar de 45 a 60 minutos, y sin remojar de 60 a 90 minutos; empieza a probar hacia los 40 minutos. Sala casi al final y añade vinagre o tomate solo cuando estén blandos.\n\nTambién verás cómo añadir jamón ahumado o tocino, cómo arreglar frijoles duros, deshechos o sosos, con qué servirlos y cómo guardar las sobras (en el refrigerador antes de 2 horas y consumirlas en 3 a 4 días).\n\nWikiTube publica nuevos tutoriales cada semana. Suscríbete para no perderte el siguiente."
+      },
+      "pt": {
+        "title": "Como cozinhar feijão-fradinho (macio, cremoso e sem desmanchar)",
+        "description": "Como cozinhar feijão-fradinho seco no fogão para ficar macio e cremoso, nunca duro nem desmanchado. Neste vídeo passo a passo você aprende um método simples, sem carne, em sete etapas: catar e lavar o feijão, decidir se deixa de molho, fazer o refogado com cebola e alho, medir o líquido, cozinhar em fogo baixo, colocar o sal e o vinagre na hora certa, e provar, engrossar e deixar descansar.\n\nResumo: cate 450 g (1 libra) de feijão-fradinho seco, retire as pedrinhas e lave bem. O molho é opcional; para o molho rápido, ferva por 2 minutos, tampe e deixe descansar 1 hora. Refogue uma cebola e dois dentes de alho numa panela média, junte o feijão escorrido e cerca de 1,5 litro (6 xícaras) de água ou caldo, deixe ferver e abaixe o fogo. Cozinhe suavemente com a tampa entreaberta: de molho, costuma levar de 45 a 60 minutos; sem molho, de 60 a 90 minutos. Comece a provar por volta dos 40 minutos. Salgue perto do fim e só coloque vinagre ou tomate quando o feijão estiver macio.\n\nVocê também vai ver como usar presunto defumado ou bacon, como resolver feijão duro, desmanchado ou sem gosto, com o que servir e como guardar as sobras (na geladeira em até 2 horas, consumindo em 3 a 4 dias).\n\nO WikiTube publica novos tutoriais toda semana. Inscreva-se para não perder o próximo."
+      },
+      "fr": {
+        "title": "Comment cuire les pois à œil noir (fondants, sans les réduire en bouillie)",
+        "description": "Comment cuire des pois à œil noir (black-eyed peas) secs sur la cuisinière pour qu'ils soient tendres et crémeux, ni durs ni en bouillie. Dans cette vidéo pas à pas, une méthode simple et sans viande en sept étapes : trier et rincer les pois, les faire tremper ou non, parfumer avec oignon et ail, doser le liquide, laisser frémir, saler et acidifier au bon moment, puis goûter, épaissir et laisser reposer.\n\nEn bref : triez 450 g (1 livre) de pois secs, retirez les petits cailloux et rincez bien. Le trempage est facultatif ; pour un trempage rapide, faites bouillir 2 minutes, couvrez et laissez reposer 1 heure. Faites fondre un oignon et deux gousses d'ail dans une casserole moyenne, ajoutez les pois égouttés et environ 1,5 litre (6 tasses) d'eau ou de bouillon, portez à ébullition puis baissez le feu. Laissez frémir, couvercle entrouvert : trempés, comptez en général 45 à 60 minutes ; non trempés, souvent 60 à 90 minutes. Goûtez à partir de 40 minutes environ. Salez vers la fin et n'ajoutez vinaigre ou tomate qu'une fois les pois tendres.\n\nVous verrez aussi comment ajouter du jambon fumé ou du bacon, rattraper des pois durs, trop cuits ou fades, avec quoi les servir et comment garder les restes (au réfrigérateur dans les 2 heures, à consommer sous 3 à 4 jours).\n\nWikiTube publie de nouveaux tutoriels chaque semaine. Abonnez-vous pour ne pas manquer le prochain."
+      },
+      "de": {
+        "title": "Augenbohnen kochen (zart und cremig, nicht matschig)",
+        "description": "So kochst du getrocknete Augenbohnen (Black-Eyed Peas) auf dem Herd, damit sie zart und cremig werden, nicht hart und nicht matschig. Dieses Video zeigt Schritt für Schritt eine einfache Methode ohne Fleisch in sieben Schritten: verlesen und abspülen, einweichen oder nicht, mit Zwiebel und Knoblauch Geschmack aufbauen, die Flüssigkeit abmessen, sanft köcheln, Salz und Essig zum richtigen Zeitpunkt zugeben, probieren, andicken und ruhen lassen.\n\nKurz gesagt: 450 g (1 Pfund) getrocknete Augenbohnen verlesen, Steinchen entfernen und gut abspülen. Einweichen ist optional; beim Schnelleinweichen 2 Minuten kochen, zudecken und 1 Stunde ruhen lassen. Eine Zwiebel und zwei Knoblauchzehen in einem mittelgroßen Topf andünsten, die abgetropften Bohnen und etwa 1,5 Liter (6 Tassen) Wasser oder Brühe zugeben, aufkochen und die Hitze reduzieren. Mit leicht schräg aufgelegtem Deckel sanft köcheln: eingeweicht meist 45 bis 60 Minuten, nicht eingeweicht oft 60 bis 90 Minuten. Ab etwa 40 Minuten probieren. Gegen Ende salzen und Essig oder Tomaten erst zugeben, wenn die Bohnen weich sind.\n\nAußerdem: geräucherter Schinken oder Speck, Hilfe bei harten, matschigen oder faden Bohnen, Beilagen und das Aufbewahren der Reste (innerhalb von 2 Stunden in den Kühlschrank, in 3 bis 4 Tagen aufbrauchen).\n\nWikiTube veröffentlicht jede Woche neue Anleitungen. Abonniere, um die nächste nicht zu verpassen."
+      },
+      "hi": {
+        "title": "लोबिया कैसे पकाएँ (नरम और क्रीमी, बिना गले हुए)",
+        "description": "सूखी लोबिया (ब्लैक-आइड पीज़) को चूल्हे पर इस तरह पकाएँ कि वह नरम और क्रीमी बने, न कच्ची रहे और न ही गलकर पेस्ट बने। इस वीडियो में बिना मांस वाला आसान तरीका सात चरणों में है: लोबिया बीनना और धोना, भिगोना है या नहीं, प्याज़-लहसुन से स्वाद बनाना, पानी की मात्रा, धीमी आँच पर पकाना, नमक और सिरका सही समय पर डालना, और चखकर, गाढ़ा करके थोड़ी देर रखना।\n\nसंक्षेप में: 450 ग्राम (1 पाउंड) सूखी लोबिया बीनें, कंकड़ निकालें और अच्छी तरह धोएँ। भिगोना वैकल्पिक है; जल्दी भिगोने के लिए 2 मिनट उबालें, ढककर 1 घंटा छोड़ दें। मध्यम बर्तन में एक प्याज़ और दो लहसुन की कलियाँ नरम करें, पानी निथारी हुई लोबिया और लगभग 1.5 लीटर (6 कप) पानी या शोरबा डालें, उबाल आने पर आँच धीमी करें। ढक्कन थोड़ा तिरछा रखकर धीरे पकाएँ: भीगी लोबिया को आम तौर पर 45 से 60 मिनट और बिना भीगी को अक्सर 60 से 90 मिनट लगते हैं। लगभग 40 मिनट पर चखना शुरू करें। नमक आखिर के पास डालें और सिरका या टमाटर लोबिया नरम होने के बाद ही डालें।\n\nसाथ ही: स्मोक्ड हैम या बेकन कैसे डालें, सख्त, गली या फीकी लोबिया कैसे ठीक करें, किसके साथ परोसें और बचा हुआ कैसे रखें (2 घंटे के भीतर फ्रिज में रखें और 3 से 4 दिन में खा लें)।\n\nWikiTube हर हफ्ते नए वीडियो लाता है। अगला वीडियो न चूकें, सब्सक्राइब करें।"
+      },
+      "it": {
+        "title": "Come cucinare i fagioli dall'occhio (teneri e cremosi, mai sfatti)",
+        "description": "Come cucinare i fagioli dall'occhio secchi sul fornello perché restino teneri e cremosi, mai duri né sfatti. In questo video passo passo trovi un metodo semplice e senza carne in sette passaggi: controllarli e sciacquarli, decidere se metterli in ammollo, insaporire con cipolla e aglio, dosare il liquido, farli sobbollire, aggiungere sale e aceto al momento giusto, poi assaggiare, addensare e lasciar riposare.\n\nIn breve: controlla 450 g (1 libbra) di fagioli secchi, togli i sassolini e sciacqua bene. L'ammollo è facoltativo; per l'ammollo rapido falli bollire 2 minuti, copri e lascia riposare 1 ora. Fai appassire una cipolla e due spicchi d'aglio in una pentola media, unisci i fagioli scolati e circa 1,5 litri (6 tazze) di acqua o brodo, porta a bollore e abbassa la fiamma. Fai sobbollire con il coperchio leggermente spostato: ammollati richiedono di solito 45-60 minuti, non ammollati spesso 60-90 minuti. Inizia ad assaggiare verso i 40 minuti. Sala verso la fine e aggiungi aceto o pomodoro solo quando i fagioli sono morbidi.\n\nVedrai anche come aggiungere prosciutto affumicato o pancetta, come rimediare a fagioli duri, sfatti o insipidi, con cosa servirli e come conservare gli avanzi (in frigorifero entro 2 ore, da consumare entro 3-4 giorni).\n\nWikiTube pubblica nuovi tutorial ogni settimana. Iscriviti per non perdere il prossimo."
+      },
+      "ja": {
+        "title": "黒目豆の煮方（ふっくらクリーミー、煮崩れさせない）",
+        "description": "乾燥した黒目豆（ブラックアイドピー）を、固すぎず煮崩れもせず、やわらかくクリーミーにコンロで煮る方法です。肉を使わない簡単な手順を7ステップで紹介します。豆の選別と水洗い、浸水するかどうか、玉ねぎとにんにくで風味を出す、水の量、弱火でことこと煮る、塩と酢を入れるタイミング、味見してとろみをつけて休ませる、の順です。\n\nまとめ：乾燥黒目豆450g（1ポンド）を広げて小石を取り除き、よく洗います。浸水は省いてもかまいません。時短浸水なら2分ゆでてから、ふたをして1時間置きます。中くらいの鍋で玉ねぎ1個とにんにく2片を炒め、水を切った豆と水またはスープ約1.5リットル（6カップ）を加え、沸騰したら弱火にします。ふたを少しずらして静かに煮ます。浸水した豆はふつう45〜60分、浸水なしは60〜90分ほどかかることが多いので、40分ごろから味見を始めましょう。塩は仕上げ近くに、酢やトマトは豆がやわらかくなってから加えます。\n\n燻製ハムやベーコンを加える方法、固い・煮崩れた・味が薄いときの直し方、おすすめの食べ方、残りの保存方法（2時間以内に冷蔵庫へ入れ、3〜4日以内に食べきる）も紹介します。\n\nWikiTubeは毎週新しいハウツー動画を公開しています。チャンネル登録をお願いします。"
+      },
+      "id": {
+        "title": "Cara Memasak Kacang Tunggak (Empuk dan Creamy, Tidak Hancur)",
+        "description": "Cara memasak kacang tunggak (black-eyed peas) kering di atas kompor supaya empuk dan creamy, tidak keras dan tidak hancur. Video langkah demi langkah ini menunjukkan cara sederhana tanpa daging dalam tujuh langkah: menyortir dan mencuci kacang, perlu direndam atau tidak, membangun rasa dengan bawang bombai dan bawang putih, takaran cairan, merebus dengan api kecil, waktu menambahkan garam dan cuka, lalu mencicipi, mengentalkan, dan mendiamkan.\n\nRingkasan: sortir 450 g (1 pon) kacang tunggak kering, buang kerikil, lalu cuci bersih. Perendaman boleh dilewati; untuk rendaman cepat, rebus 2 menit, tutup, dan diamkan 1 jam. Tumis satu bawang bombai dan dua siung bawang putih di panci sedang, masukkan kacang yang sudah ditiriskan dan sekitar 1,5 liter (6 cangkir) air atau kaldu, didihkan, lalu kecilkan api. Masak perlahan dengan tutup sedikit terbuka: kacang yang direndam biasanya perlu 45 sampai 60 menit, yang tidak direndam sering perlu 60 sampai 90 menit. Mulai cicipi sekitar menit ke-40. Beri garam menjelang akhir, dan tambahkan cuka atau tomat hanya setelah kacang empuk.\n\nAda juga cara menambahkan ham asap atau bacon, mengatasi kacang yang keras, hancur, atau hambar, saran penyajian, dan cara menyimpan sisa (masukkan kulkas dalam 2 jam, habiskan dalam 3 sampai 4 hari).\n\nWikiTube merilis tutorial baru setiap minggu. Subscribe supaya tidak ketinggalan."
+      }
+    }
+  },
+  "short": {
+    "title": "Stop boiling your black-eyed peas hard #shorts",
+    "description": "A hard boil tosses the peas around and splits their skins. Bring the pot to a boil, then turn it down to a gentle simmer. Full 7-step guide on the channel. #blackeyedpeas #cooking #howto",
+    "hook": "Stop boiling your black-eyed peas hard. That splits them.",
+    "punch": "Don't boil",
+    "hookShot": "4-8",
+    "steps": [
+      {
+        "title": "Boil, then turn down",
+        "narration": "One. Bring the pot to a boil, then turn it down."
+      },
+      {
+        "title": "Small bubbles only",
+        "narration": "Two. Keep only small bubbles breaking the surface."
+      },
+      {
+        "title": "Tilt the lid",
+        "narration": "Three. Tilt the lid, so steam can escape."
+      }
+    ],
+    "cta": "Full guide on the channel."
+  },
+  "short2": {
+    "kind": "mistake",
+    "title": "Don't add vinegar to your peas yet #shorts",
+    "description": "Acid can keep black-eyed peas firm. Wait until they are soft, then add a splash of vinegar if you like. Full 7-step guide on the channel. #blackeyedpeas #cooking #howto",
+    "headline": "Don't add vinegar yet",
+    "hook": "Don't add vinegar to your peas yet.",
+    "shot": "short2-hook.jpg",
+    "beats": [
+      {
+        "label": "Why it fails",
+        "title": "Acid keeps them firm",
+        "narration": "Added early, acid can keep the peas firm.",
+        "shot": "6-6"
+      },
+      {
+        "label": "Do this instead",
+        "title": "Wait until soft",
+        "narration": "Wait until they are soft, then add a splash.",
+        "shot": "6-7"
+      }
+    ],
+    "cta": "The full seven-step guide is on the channel."
+  }
+}

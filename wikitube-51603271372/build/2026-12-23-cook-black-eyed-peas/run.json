@@ -1,0 +1,44 @@
+{
+  "startedAt": "2026-12-24T14:21:03.461Z",
+  "mock": false,
+  "skipUpload": true,
+  "steps": [
+    {
+      "id": "generate",
+      "status": "ok",
+      "seconds": 0
+    },
+    {
+      "id": "tts",
+      "status": "ok",
+      "seconds": 33
+    },
+    {
+      "id": "images",
+      "status": "ok",
+      "seconds": 0
+    },
+    {
+      "id": "render",
+      "status": "ok",
+      "seconds": 861
+    },
+    {
+      "id": "srt",
+      "status": "ok",
+      "seconds": 0
+    },
+    {
+      "id": "qc",
+      "status": "ok",
+      "seconds": 11
+    },
+    {
+      "id": "upload",
+      "status": "skipped"
+    }
+  ],
+  "ok": true,
+  "finishedAt": "2026-12-24T14:36:08.983Z",
+  "episodeId": "2026-12-23-cook-black-eyed-peas"
+}

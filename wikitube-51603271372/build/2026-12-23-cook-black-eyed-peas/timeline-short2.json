@@ -1,0 +1,290 @@
+{
+  "kind": "short",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "totalSec": 12.666666666666666,
+  "durationInFrames": 380,
+  "scenes": [
+    {
+      "type": "short2-hook",
+      "kind": "mistake",
+      "title": "Don't add vinegar yet",
+      "image": {
+        "key": "short2-hook.jpg",
+        "kind": "photo",
+        "width": 1080,
+        "height": 1920,
+        "provider": "gemini-web",
+        "file": "assets/2026-12-23-cook-black-eyed-peas/images/short2-hook.jpg",
+        "focus": null
+      },
+      "start": 0,
+      "duration": 2.4,
+      "segments": [
+        {
+          "id": "short2-hook",
+          "file": "assets/2026-12-23-cook-black-eyed-peas/audio/short2-hook.mp3",
+          "at": 0,
+          "duration": 2.043356,
+          "words": [
+            {
+              "w": "Don't",
+              "s": 0,
+              "e": 0.244
+            },
+            {
+              "w": "add",
+              "s": 0.29,
+              "e": 0.441
+            },
+            {
+              "w": "vinegar",
+              "s": 0.499,
+              "e": 0.859
+            },
+            {
+              "w": "to",
+              "s": 0.917,
+              "e": 0.987
+            },
+            {
+              "w": "your",
+              "s": 1.068,
+              "e": 1.184
+            },
+            {
+              "w": "peas",
+              "s": 1.242,
+              "e": 1.498
+            },
+            {
+              "w": "yet.",
+              "s": 1.579,
+              "e": 2.044
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "short2-beat",
+      "kind": "mistake",
+      "index": 1,
+      "total": 2,
+      "label": "Why it fails",
+      "title": "Acid keeps them firm",
+      "image": {
+        "key": "step-6",
+        "query": "salting pot of beans",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand holding two whole red tomatoes back away from a medium stainless steel pot of black-eyed peas, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "assets/2026-12-23-cook-black-eyed-peas/images/step-6-6.jpg",
+        "kind": "photo",
+        "width": 1920,
+        "height": 1080,
+        "provider": "gemini-web",
+        "credit": null,
+        "text": "Don't add vinegar or tomatoes early, because acid can keep the peas firm.",
+        "wordStart": 60,
+        "focus": null,
+        "notes": null,
+        "fx": null,
+        "punchOn": null,
+        "compareFile": null,
+        "compareLabels": null
+      },
+      "start": 2.4,
+      "duration": 3.2666666666666666,
+      "segments": [
+        {
+          "id": "short2-beat-1",
+          "file": "assets/2026-12-23-cook-black-eyed-peas/audio/short2-beat-1.mp3",
+          "at": 2.4,
+          "duration": 2.925714,
+          "words": [
+            {
+              "w": "Added",
+              "s": 0,
+              "e": 0.302
+            },
+            {
+              "w": "early,",
+              "s": 0.348,
+              "e": 0.766
+            },
+            {
+              "w": "acid",
+              "s": 1.045,
+              "e": 1.428
+            },
+            {
+              "w": "can",
+              "s": 1.474,
+              "e": 1.625
+            },
+            {
+              "w": "keep",
+              "s": 1.683,
+              "e": 1.869
+            },
+            {
+              "w": "the",
+              "s": 1.915,
+              "e": 1.985
+            },
+            {
+              "w": "peas",
+              "s": 2.031,
+              "e": 2.264
+            },
+            {
+              "w": "firm.",
+              "s": 2.345,
+              "e": 2.925
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "short2-beat",
+      "kind": "mistake",
+      "index": 2,
+      "total": 2,
+      "label": "Do this instead",
+      "title": "Wait until soft",
+      "image": {
+        "key": "step-6",
+        "query": "salting pot of beans",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand adding a small splash of vinegar from a metal tablespoon into a medium stainless steel pot of soft creamy cooked black-eyed peas (soft beige beans, each with one dark spot). Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "assets/2026-12-23-cook-black-eyed-peas/images/step-6-7.jpg",
+        "kind": "photo",
+        "width": 1920,
+        "height": 1080,
+        "provider": "gemini-web",
+        "credit": null,
+        "text": "Wait until they are soft, and then add a splash of vinegar if you like.",
+        "wordStart": 73,
+        "focus": null,
+        "notes": null,
+        "fx": null,
+        "punchOn": null,
+        "compareFile": null,
+        "compareLabels": null
+      },
+      "start": 5.666666666666667,
+      "duration": 3.5,
+      "segments": [
+        {
+          "id": "short2-beat-2",
+          "file": "assets/2026-12-23-cook-black-eyed-peas/audio/short2-beat-2.mp3",
+          "at": 5.666666666666667,
+          "duration": 3.157914,
+          "words": [
+            {
+              "w": "Wait",
+              "s": 0,
+              "e": 0.209
+            },
+            {
+              "w": "until",
+              "s": 0.267,
+              "e": 0.476
+            },
+            {
+              "w": "they",
+              "s": 0.522,
+              "e": 0.627
+            },
+            {
+              "w": "are",
+              "s": 0.673,
+              "e": 0.778
+            },
+            {
+              "w": "soft,",
+              "s": 0.813,
+              "e": 1.346
+            },
+            {
+              "w": "then",
+              "s": 1.73,
+              "e": 1.973
+            },
+            {
+              "w": "add",
+              "s": 2.066,
+              "e": 2.275
+            },
+            {
+              "w": "a",
+              "s": 2.322,
+              "e": 2.345
+            },
+            {
+              "w": "splash.",
+              "s": 2.391,
+              "e": 3.158
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "short-cta",
+      "start": 9.166666666666666,
+      "duration": 3.5,
+      "segments": [
+        {
+          "id": "short2-cta",
+          "file": "assets/2026-12-23-cook-black-eyed-peas/audio/short2-cta.mp3",
+          "at": 9.166666666666666,
+          "duration": 2.507755,
+          "words": [
+            {
+              "w": "The",
+              "s": 0,
+              "e": 0.128
+            },
+            {
+              "w": "full",
+              "s": 0.174,
+              "e": 0.406
+            },
+            {
+              "w": "seven-step",
+              "s": 0.488,
+              "e": 1.034
+            },
+            {
+              "w": "guide",
+              "s": 1.103,
+              "e": 1.44
+            },
+            {
+              "w": "is",
+              "s": 1.475,
+              "e": 1.556
+            },
+            {
+              "w": "on",
+              "s": 1.626,
+              "e": 1.73
+            },
+            {
+              "w": "the",
+              "s": 1.788,
+              "e": 1.858
+            },
+            {
+              "w": "channel.",
+              "s": 1.893,
+              "e": 2.508
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "chapters": []
+}

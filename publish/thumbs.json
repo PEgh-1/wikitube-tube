@@ -695,5 +695,36 @@
    "position": "80% 85%",
    "zoom": 1.6
   }
+ },
+ "2026-12-23-cook-black-eyed-peas": {
+  "photo": "thumbs/peas.jpg",
+  "lines": [
+   {
+    "text": "CREAMY",
+    "hi": true,
+    "size": 150
+   },
+   {
+    "text": "NEVER HARD",
+    "size": 130
+   }
+  ],
+  "badge": "BLACK-EYED PEAS",
+  "mascot": "chef",
+  "layout": "full",
+  "full": {
+   "lines": [
+    {
+     "text": "CREAMY"
+    },
+    {
+     "text": "NEVER HARD",
+     "hi": true
+    }
+   ],
+   "side": "left",
+   "position": "85% 70%",
+   "zoom": 1.45
+  }
  }
 }

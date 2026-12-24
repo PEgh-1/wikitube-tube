@@ -1,0 +1,503 @@
+{
+ "extras": {
+  "intro": {
+   "pose": "chef",
+   "diagram": "pea-pot",
+   "title": "What makes good peas",
+   "mode": "sort",
+   "chips": [
+    {
+     "on": "sort",
+     "label": "Sort out pebbles",
+     "mode": "sort"
+    },
+    {
+     "on": "soak",
+     "label": "Soak them if you like",
+     "mode": "soak"
+    },
+    {
+     "on": "simmer",
+     "label": "Simmer gently",
+     "mode": "simmer"
+    },
+    {
+     "on": "salt",
+     "label": "Salt near the end",
+     "mode": "season"
+    },
+    {
+     "on": "tender",
+     "label": "Taste until tender",
+     "mode": "tender"
+    }
+   ],
+   "gags": []
+  },
+  "step-1": {
+   "ticks": [
+    {
+     "shot": 4,
+     "on": "tip",
+     "label": "A colander"
+    }
+   ],
+   "facts": [
+    {
+     "shot": 1,
+     "on": "pound",
+     "kind": "measure",
+     "big": "1 lb",
+     "small": "450 grams",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 7,
+     "on": "skip",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Skipping the sorting: a tiny stone can hide.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 9,
+     "on": "Next",
+     "pose": "idea",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": [
+    {
+     "shot": 2,
+     "on": "Sort",
+     "name": "pea-pot",
+     "mode": "sort",
+     "title": "On the baking sheet",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-2": {
+   "ticks": [
+    {
+     "shot": 3,
+     "on": "refrigerator",
+     "label": "Refrigerator"
+    }
+   ],
+   "facts": [
+    {
+     "shot": 5,
+     "on": "two",
+     "kind": "timer",
+     "big": "2 min",
+     "small": "boil the peas",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 7,
+     "on": "drain",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Cooking in the soaking water.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 8,
+     "on": "usually",
+     "pose": "thumbs",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": [
+    {
+     "shot": 1,
+     "on": "soak",
+     "name": "pea-pot",
+     "mode": "soak",
+     "title": "If you like",
+     "dur": 4.0
+    },
+    {
+     "shot": 6,
+     "on": "cover",
+     "name": "pea-pot",
+     "mode": "quick",
+     "title": "Off the heat",
+     "dur": 4.0
+    }
+   ]
+  },
+  "step-3": {
+   "ticks": [
+    {
+     "shot": 1,
+     "on": "build",
+     "label": "A medium stainless steel pot"
+    }
+   ],
+   "facts": [
+    {
+     "shot": 2,
+     "on": "tablespoon",
+     "kind": "measure",
+     "big": "1 tbsp",
+     "small": "oil",
+     "dur": 4.0
+    },
+    {
+     "shot": 3,
+     "on": "onion",
+     "kind": "timer",
+     "big": "5 min",
+     "small": "until it turns soft",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 5,
+     "on": "Garlic",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Walking away: garlic burns fast.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 7,
+     "on": "smoky",
+     "pose": "idea",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": []
+  },
+  "step-4": {
+   "ticks": [
+    {
+     "shot": 1,
+     "on": "peas",
+     "label": "The drained peas"
+    }
+   ],
+   "facts": [
+    {
+     "shot": 2,
+     "on": "six",
+     "kind": "measure",
+     "big": "6 cups",
+     "small": "water or broth",
+     "dur": 4.0
+    },
+    {
+     "shot": 3,
+     "on": "cover",
+     "kind": "measure",
+     "big": "2 in",
+     "small": "or 5 centimeters",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 8,
+     "on": "hard",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "A hard boil: it splits their skins.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 5,
+     "on": "Stay",
+     "pose": "panic",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": []
+  },
+  "step-5": {
+   "ticks": [
+    {
+     "shot": 2,
+     "on": "lid",
+     "label": "Slightly tilted"
+    }
+   ],
+   "facts": [
+    {
+     "shot": 5,
+     "on": "Soaked",
+     "kind": "timer",
+     "big": "45–60 min",
+     "small": "soaked peas",
+     "dur": 4.0
+    },
+    {
+     "shot": 6,
+     "on": "Peas",
+     "kind": "timer",
+     "big": "60–90 min",
+     "small": "not soaked",
+     "dur": 4.0
+    }
+   ],
+   "cards": [],
+   "gags": [
+    {
+     "shot": 8,
+     "on": "tasting",
+     "pose": "idea",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": [
+    {
+     "shot": 1,
+     "on": "Simmer",
+     "name": "pea-pot",
+     "mode": "simmer",
+     "title": "Small bubbles",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-6": {
+   "ticks": [
+    {
+     "shot": 7,
+     "on": "soft",
+     "label": "Vinegar, if you like"
+    }
+   ],
+   "facts": [
+    {
+     "shot": 2,
+     "on": "teaspoon",
+     "kind": "measure",
+     "big": "1 tsp",
+     "small": "salt",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 6,
+     "on": "vinegar",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Adding vinegar or tomatoes early: acid can keep the peas firm.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 4,
+     "on": "taste",
+     "pose": "idea",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": [
+    {
+     "shot": 3,
+     "on": "Salt",
+     "name": "pea-pot",
+     "mode": "season",
+     "title": "Taste as you go",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-7": {
+   "ticks": [
+    {
+     "shot": 4,
+     "on": "ready",
+     "label": "Bay leaf"
+    }
+   ],
+   "facts": [
+    {
+     "shot": 6,
+     "on": "heat",
+     "kind": "timer",
+     "big": "10 min",
+     "small": "let it rest",
+     "dur": 4.0
+    }
+   ],
+   "cards": [
+    {
+     "shot": 1,
+     "on": "Taste",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Tasting just one pea: they do not all cook at the same speed.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 5,
+     "on": "mash",
+     "pose": "thumbs",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": [
+    {
+     "shot": 2,
+     "on": "Keep",
+     "name": "pea-pot",
+     "mode": "tender",
+     "title": "Creamy inside",
+     "dur": 4.0
+    }
+   ]
+  },
+  "step-8": {
+   "ticks": [
+    {
+     "shot": 2,
+     "on": "ham",
+     "label": "Smoked ham hock"
+    }
+   ],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 7,
+     "on": "taste",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Salting before you taste.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 4,
+     "on": "lift",
+     "pose": "thumbs",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": []
+  },
+  "step-9": {
+   "ticks": [
+    {
+     "shot": 2,
+     "on": "hard",
+     "label": "Hot water"
+    }
+   ],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 4,
+     "on": "mushy",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Heat too high: the peas turn mushy.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 5,
+     "on": "Mushy",
+     "pose": "idea",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": []
+  },
+  "step-10": {
+   "ticks": [
+    {
+     "shot": 2,
+     "on": "rice",
+     "label": "Hot rice"
+    },
+    {
+     "shot": 3,
+     "on": "cornbread",
+     "label": "Cornbread"
+    }
+   ],
+   "facts": [],
+   "cards": [],
+   "gags": [
+    {
+     "shot": 5,
+     "on": "fresh",
+     "pose": "idea",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": []
+  },
+  "step-11": {
+   "ticks": [],
+   "facts": [
+    {
+     "shot": 2,
+     "on": "leftovers",
+     "kind": "timer",
+     "big": "2 hours",
+     "small": "in the refrigerator",
+     "dur": 4.0
+    },
+    {
+     "shot": 3,
+     "on": "Eat",
+     "kind": "timer",
+     "big": "3–4 days",
+     "small": "eat them within",
+     "dur": 4.0
+    }
+   ],
+   "cards": [],
+   "gags": [
+    {
+     "shot": 4,
+     "on": "freeze",
+     "pose": "thumbs",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": []
+  }
+ },
+ "shots": {},
+ "short": [
+  "4-7",
+  "5-1",
+  "5-2"
+ ]
+}

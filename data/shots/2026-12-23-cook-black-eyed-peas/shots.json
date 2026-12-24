@@ -1,0 +1,989 @@
+{
+  "episodeId": "2026-12-23-cook-black-eyed-peas",
+  "version": 3,
+  "source": "gemini-web (navigateur, sans API)",
+  "style": "Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+  "hero": {
+    "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a white bowl of tender creamy cooked black-eyed peas (soft beige beans, each with one dark spot) topped with sliced green onion, next to a medium stainless steel pot full of the same peas with a wooden spoon in it, three-quarter view. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+    "file": "hero.jpg"
+  },
+  "youneed": {
+    "prompt": "Flat lay photographed from directly above on a light oak wooden surface, items neatly arranged with clear space between them: a white bowl of dry black-eyed peas (small cream-colored dried beans, each with one black spot), an empty medium stainless steel pot with its lid beside it, a metal colander, a whole yellow onion and a head of garlic, a clear glass measuring jug of golden vegetable broth with a completely blank side, a small bowl of coarse salt beside a small bowl of black pepper, and at the edge two dried bay leaves. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+    "file": "youneed.jpg",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  "mistakesSubtitle": "that leave peas hard or mushy",
+  "mistakes": [
+    {
+      "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand pouring dry black-eyed peas (small cream-colored dried beans, each with one black spot) straight from a plain bowl into a medium stainless steel pot, a few small gray pebbles clearly visible among the peas as they fall, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+      "file": "mistake-1.jpg",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a medium stainless steel pot on the gas range with a high blue flame, the broth boiling violently with big splashing bubbles, split and broken cooked black-eyed peas (soft beige beans, each with one dark spot) tossed at the surface, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+      "file": "mistake-2.jpg",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand pouring clear vinegar from a plain glass bottle with no label into a medium stainless steel pot of pale, still firm black-eyed peas in clear cooking water on the gas range, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+      "file": "mistake-3.jpg",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "shots": {
+    "step-1": [
+      {
+        "text": "Step one. Measure one pound of dry black-eyed peas, about 450 grams.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand pouring dry black-eyed peas (small cream-colored dried beans, each with one black spot) from a plain bowl into a metal measuring cup standing on a small kitchen scale with a plain blank display on the counter. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-1.jpg"
+      },
+      {
+        "text": "Sort out pebbles on a baking sheet, with the peas spread in one thin layer.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: dry black-eyed peas (small cream-colored dried beans, each with one black spot) spread in one thin layer on a metal baking sheet, fingers picking a small gray pebble out from among them, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-2.jpg"
+      },
+      {
+        "text": "Look for bits of soil too, and any badly shriveled or broken peas.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: close-up of fingers pushing aside a few shriveled and broken dry beans and a little clump of soil at the edge of a metal baking sheet of dry black-eyed peas (small cream-colored dried beans, each with one black spot). Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-3.jpg"
+      },
+      {
+        "text": "Then tip the good peas into a colander.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: two hands tilting a metal baking sheet to pour dry black-eyed peas (small cream-colored dried beans, each with one black spot) into a metal colander on the counter. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-4.jpg"
+      },
+      {
+        "text": "Rinse them well under cold running water.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a metal colander of dry black-eyed peas (small cream-colored dried beans, each with one black spot) held under a running kitchen tap over the sink, water streaming through it. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-5.jpg"
+      },
+      {
+        "text": "Move them around with your hand, so every pea gets washed.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: close-up of a hand stirring wet dry black-eyed peas (small cream-colored dried beans, each with one black spot) around inside a metal colander under running water. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-6.jpg"
+      },
+      {
+        "text": "Don't skip the sorting, because a tiny stone can hide among dry peas.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: extreme close-up of one small gray pebble lying among dry black-eyed peas (small cream-colored dried beans, each with one black spot), about the same size as the peas. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-7.jpg"
+      },
+      {
+        "text": "It only takes a few minutes.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a metal baking sheet with a tiny pile of pebbles and broken bits in one corner, a metal colander of rinsed black-eyed peas beside it, a hand resting on the colander. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-8.jpg"
+      },
+      {
+        "text": "Next, the soak.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a large clear glass bowl next to a metal colander of rinsed dry black-eyed peas (small cream-colored dried beans, each with one black spot), a hand reaching for a glass jug of water. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-9.jpg"
+      }
+    ],
+    "step-2": [
+      {
+        "text": "Step two. You can soak them if you like, but black-eyed peas do not strictly need it.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: two bowls side by side on the counter, one with dry black-eyed peas (small cream-colored dried beans, each with one black spot) and one with soaked black-eyed peas (plump cream-colored beans, each with one black spot) in water, a hand hovering between them. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-1.jpg"
+      },
+      {
+        "text": "For a long soak, cover them with plenty of cold water.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand pouring cold water from a clear glass jug into a large clear glass bowl of dry black-eyed peas (small cream-colored dried beans, each with one black spot), plenty of water above the peas. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-2.jpg"
+      },
+      {
+        "text": "Then leave the bowl in the refrigerator overnight, because the peas will drink up water and swell.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand placing a large clear glass bowl of black-eyed peas covered in water on a shelf inside an open refrigerator. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-3.jpg"
+      },
+      {
+        "text": "If you are in a hurry, try the quick soak instead.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand tipping dry black-eyed peas (small cream-colored dried beans, each with one black spot) from a bowl into a medium stainless steel pot on the gas range, a jug of water beside it. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-4.jpg"
+      },
+      {
+        "text": "Boil the peas for two minutes, in plenty of water, in your pot.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a medium stainless steel pot on the gas range full of water and black-eyed peas at a full rolling boil, a small round kitchen timer with a plain blank face on the counter beside the range. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-5.jpg"
+      },
+      {
+        "text": "Then turn off the heat, cover the pot, and let them rest for one hour.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand in a plain gray oven mitt setting a stainless steel lid on a medium stainless steel pot on the gas range with the flame off, the knob turned off. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-6.jpg"
+      },
+      {
+        "text": "Either way, drain the soaking water before you cook.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: two hands in plain gray oven mitts pouring soaked black-eyed peas (plump cream-colored beans, each with one black spot) and their water from a medium stainless steel pot into a metal colander in the sink, light steam. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-7.jpg"
+      },
+      {
+        "text": "Soaked peas usually cook a little faster.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: two small white bowls side by side on the counter, one of small hard dry black-eyed peas (small cream-colored dried beans, each with one black spot) and one of larger plump soaked black-eyed peas (plump cream-colored beans, each with one black spot), close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-8.jpg"
+      }
+    ],
+    "step-3": [
+      {
+        "text": "Step three. Now build the flavor in a medium stainless steel pot.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand placing a medium stainless steel pot, empty, on the black gas range, a chopping board with a whole onion and garlic beside it. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-1.jpg"
+      },
+      {
+        "text": "Warm one tablespoon of oil over medium heat.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand pouring a metal tablespoon of pale golden oil into a medium stainless steel pot over a medium blue gas flame. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-2.jpg"
+      },
+      {
+        "text": "Add one chopped onion, and cook it for about five minutes, until it turns soft.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: chopped white onion softening and turning translucent in a medium stainless steel pot, a hand stirring with a wooden spoon, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-3.jpg"
+      },
+      {
+        "text": "Stir in two minced garlic cloves for just one more minute.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand adding finely minced garlic from a small white bowl into a medium stainless steel pot of softened onion. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-4.jpg"
+      },
+      {
+        "text": "Garlic burns fast, so don't walk away from the pot.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: close-up of minced garlic and onion just turning golden in a medium stainless steel pot, a hand stirring quickly with a wooden spoon. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-5.jpg"
+      },
+      {
+        "text": "Add a bay leaf and some black pepper.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand dropping one dried bay leaf into a medium stainless steel pot of softened onion, a small bowl of black pepper beside the range. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-6.jpg"
+      },
+      {
+        "text": "For a smoky taste without any meat, add a little smoked paprika.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: fingers sprinkling red smoked paprika from a small white bowl over the softened onion in a medium stainless steel pot. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-7.jpg"
+      },
+      {
+        "text": "If you eat meat, this is the moment for a piece of smoked ham or some bacon.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a small white plate holding one smoked ham hock and a few strips of raw bacon on the counter beside a medium stainless steel pot, a hand reaching for the plate. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-8.jpg"
+      },
+      {
+        "text": "Now add the peas.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand holding a bowl of drained soaked black-eyed peas (plump cream-colored beans, each with one black spot) just above a medium stainless steel pot of softened onion on the gas range. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-9.jpg"
+      }
+    ],
+    "step-4": [
+      {
+        "text": "Step four. Add the drained peas to the pot, and stir them into the onion.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand tipping a bowl of soaked black-eyed peas (plump cream-colored beans, each with one black spot) into a medium stainless steel pot with softened onion, a wooden spoon in the other hand. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-1.jpg"
+      },
+      {
+        "text": "Pour in about six cups of water or broth, or about one and a half liters.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand pouring golden vegetable broth from a clear glass measuring jug with a completely blank side into a medium stainless steel pot of black-eyed peas. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-2.jpg"
+      },
+      {
+        "text": "The liquid should cover the peas by about two inches, or five centimeters.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: close-up looking into a medium stainless steel pot, black-eyed peas lying well below the surface of a clear golden broth, a wooden spoon standing in it to show the depth. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-3.jpg"
+      },
+      {
+        "text": "Bring the pot to a boil over high heat.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a medium stainless steel pot of black-eyed peas and broth on a high blue gas flame, starting to boil, steam rising. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-4.jpg"
+      },
+      {
+        "text": "Stay close, because the starchy water can foam up and boil over.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: pale foam rising high toward the rim of a medium stainless steel pot of boiling black-eyed peas, a hand reaching for the burner knob, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-5.jpg"
+      },
+      {
+        "text": "If you see foam on top, skim it off with a spoon.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand skimming pale foam from the surface of a medium stainless steel pot of black-eyed peas with a large metal spoon. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-6.jpg"
+      },
+      {
+        "text": "As soon as it boils, turn the heat down low.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand turning down the knob of the gas range, a medium stainless steel pot of black-eyed peas over a now low blue flame. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-7.jpg"
+      },
+      {
+        "text": "A hard boil tosses the peas around and splits their skins.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a medium stainless steel pot at a violent rolling boil with split black-eyed peas and loose skins swirling at the surface, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-8.jpg"
+      }
+    ],
+    "step-5": [
+      {
+        "text": "Step five. Simmer gently, with only small bubbles breaking the surface.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: close-up of a medium stainless steel pot of black-eyed peas in broth barely simmering, only a few small bubbles breaking the surface. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-1.jpg"
+      },
+      {
+        "text": "Set the lid on the pot, slightly tilted, so some steam can escape.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand in a plain gray oven mitt setting a stainless steel lid slightly tilted on a medium stainless steel pot on the gas range, a thin wisp of steam escaping from the gap. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-2.jpg"
+      },
+      {
+        "text": "Stir now and then, and scrape the bottom, so nothing sticks.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand stirring a medium stainless steel pot of simmering black-eyed peas with a wooden spoon, reaching right to the bottom. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-3.jpg"
+      },
+      {
+        "text": "Keep the peas under the liquid, and add hot water if the level drops.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand pouring hot water from a plain kettle into a medium stainless steel pot of simmering black-eyed peas. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-4.jpg"
+      },
+      {
+        "text": "Soaked peas usually need about forty-five to sixty minutes.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a medium stainless steel pot with its lid tilted simmering on the gas range, a small round kitchen timer with a plain blank face on the counter beside the range. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-5.jpg"
+      },
+      {
+        "text": "Peas that were not soaked often need sixty to ninety minutes.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a bowl of dry black-eyed peas (small cream-colored dried beans, each with one black spot) on the counter in the foreground, a medium stainless steel pot with its lid tilted simmering behind it, a hand setting a small round kitchen timer with a plain blank face. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-6.jpg"
+      },
+      {
+        "text": "Older peas can take even longer.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a clear unlabeled glass jar of older, dull and wrinkled dry black-eyed peas (small cream-colored dried beans, each with one black spot) on the counter beside a medium stainless steel pot, a hand holding the jar. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-7.jpg"
+      },
+      {
+        "text": "So start tasting at around forty minutes, and trust the texture more than the clock.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand lifting a spoonful of cooked black-eyed peas (soft beige beans, each with one dark spot) from a medium stainless steel pot, blowing steam visible, a small round kitchen timer with a plain blank face on the counter. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-8.jpg"
+      },
+      {
+        "text": "Next, the seasoning.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a small bowl of coarse salt and a plain glass bottle of vinegar with no label set beside a medium stainless steel pot on the gas range, a hand reaching for the salt. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-9.jpg"
+      }
+    ],
+    "step-6": [
+      {
+        "text": "Step six. When the peas are nearly tender, it is time to season.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a metal spoon holding a few tender cooked black-eyed peas (soft beige beans, each with one dark spot) above a medium stainless steel pot, a small bowl of coarse salt ready beside the range. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-1.jpg"
+      },
+      {
+        "text": "Start with about one teaspoon of salt, stir well, and wait a few minutes.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand tipping a metal teaspoon of coarse salt into a medium stainless steel pot of black-eyed peas, a wooden spoon in the pot. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-2.jpg"
+      },
+      {
+        "text": "Salt near the end, so you can taste as you go.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand lifting a wooden spoon of broth from a medium stainless steel pot of black-eyed peas to taste it, steam rising. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-3.jpg"
+      },
+      {
+        "text": "If you used ham or bacon, taste first, because that meat is already salty.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a small plate of chopped cooked smoked ham beside a medium stainless steel pot of black-eyed peas, a hand holding a small tasting spoon over the pot. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-4.jpg"
+      },
+      {
+        "text": "Now for the ingredient you should hold back.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a plain glass bottle of vinegar with no label and two whole red tomatoes set apart at the far edge of the counter, a hand raised flat in front of them, a medium stainless steel pot on the range behind. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-5.jpg"
+      },
+      {
+        "text": "Don't add vinegar or tomatoes early, because acid can keep the peas firm.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand holding two whole red tomatoes back away from a medium stainless steel pot of black-eyed peas, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-6.jpg"
+      },
+      {
+        "text": "Wait until they are soft, and then add a splash of vinegar if you like.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand adding a small splash of vinegar from a metal tablespoon into a medium stainless steel pot of soft creamy cooked black-eyed peas (soft beige beans, each with one dark spot). Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-7.jpg"
+      },
+      {
+        "text": "It brightens the flavor of the whole pot.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: close-up of cooked black-eyed peas (soft beige beans, each with one dark spot) glossy in their broth in a medium stainless steel pot, a wooden spoon stirring them. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-8.jpg"
+      }
+    ],
+    "step-7": [
+      {
+        "text": "Step seven. Taste a few peas, not just one, because they do not all cook at the same speed.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand lifting a tasting spoon with several cooked black-eyed peas (soft beige beans, each with one dark spot) from different parts of a medium stainless steel pot. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-1.jpg"
+      },
+      {
+        "text": "Keep cooking until tender and creamy inside.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: macro close-up of fingers pressing one cooked black-eyed pea, its inside soft, smooth and creamy. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-2.jpg"
+      },
+      {
+        "text": "A firm, chalky center means they need more time.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: macro close-up of one black-eyed pea cut in half on a small white plate, a dry chalky white center clearly visible inside. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-3.jpg"
+      },
+      {
+        "text": "When they are ready, take out the bay leaf.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand lifting one bay leaf out of a medium stainless steel pot of creamy black-eyed peas with a metal spoon. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-4.jpg"
+      },
+      {
+        "text": "For a thicker pot, mash a spoonful of peas against the side, and stir them back in.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand mashing a spoonful of black-eyed peas with the back of a wooden spoon against the inside wall of a medium stainless steel pot. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-5.jpg"
+      },
+      {
+        "text": "Then take the pot off the heat, and let it rest for ten minutes.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand in a plain gray oven mitt moving a medium stainless steel pot from the burner to a wooden board on the counter. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-6.jpg"
+      },
+      {
+        "text": "The liquid thickens as it cools a little.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: close-up of thick creamy cooked black-eyed peas (soft beige beans, each with one dark spot) in a medium stainless steel pot resting off the heat, a wooden spoon leaving a trail through the thick liquid. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-7.jpg"
+      },
+      {
+        "text": "Finish with black pepper and sliced green onion.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand sprinkling sliced green onion and black pepper over a white bowl of cooked black-eyed peas (soft beige beans, each with one dark spot). Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-8.jpg"
+      }
+    ],
+    "step-8": [
+      {
+        "text": "A piece of smoked meat adds a deep flavor to the pot.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a smoked ham hock on a white plate beside a medium stainless steel pot of black-eyed peas, a hand holding the plate. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-8-1.jpg"
+      },
+      {
+        "text": "Put a smoked ham hock in with the peas and the liquid.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand lowering a smoked ham hock with tongs into a medium stainless steel pot of black-eyed peas and broth. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-8-2.jpg"
+      },
+      {
+        "text": "Let it simmer gently the whole time.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a medium stainless steel pot with its lid tilted simmering gently, the end of a smoked ham hock visible among the black-eyed peas. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-8-3.jpg"
+      },
+      {
+        "text": "Then lift it out, pull the meat off the bone, and stir it back in.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: two forks pulling shredded pink smoked ham off the bone on a wooden cutting board, a medium stainless steel pot beside the board. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-8-4.jpg"
+      },
+      {
+        "text": "With bacon, brown the chopped pieces in the pot first, until they are cooked.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: chopped bacon browning and fully cooked in a medium stainless steel pot on the gas range, a wooden spoon stirring, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-8-5.jpg"
+      },
+      {
+        "text": "Then soften the onion in a little of that fat.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: chopped onion softening with browned bacon pieces in a little fat in a medium stainless steel pot. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-8-6.jpg"
+      },
+      {
+        "text": "Remember to taste before you add any salt.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand holding a tasting spoon over a medium stainless steel pot of black-eyed peas with ham, a small bowl of salt untouched beside the range. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-8-7.jpg"
+      }
+    ],
+    "step-9": [
+      {
+        "text": "Most problems with peas have a simple fix.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: three small white bowls in a row on the counter: one of firm whole black-eyed peas, one of mushy mashed black-eyed peas and one of black-eyed peas in thin watery broth. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-9-1.jpg"
+      },
+      {
+        "text": "If they are still hard, keep simmering, and add hot water as needed.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand pouring hot water from a plain kettle into a medium stainless steel pot of firm black-eyed peas on a low flame. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-9-2.jpg"
+      },
+      {
+        "text": "Very old peas may stay firm much longer.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a small bowl of dull, wrinkled old dry black-eyed peas (small cream-colored dried beans, each with one black spot) next to a wall clock with a plain blank face, a medium stainless steel pot simmering behind. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-9-3.jpg"
+      },
+      {
+        "text": "If they turned mushy, the heat was too high, or they cooked too long.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a wooden spoon lifting very soft, broken, mushy black-eyed peas from a medium stainless steel pot, close-up. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-9-4.jpg"
+      },
+      {
+        "text": "Mushy peas still make a tasty mash on toast.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand spreading mashed black-eyed peas on a slice of toasted bread on a white plate. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-9-5.jpg"
+      },
+      {
+        "text": "If the pot is too thin, simmer it without the lid for a few minutes.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a medium stainless steel pot of black-eyed peas simmering without a lid, plenty of steam rising, the lid lying on the counter beside the range. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-9-6.jpg"
+      },
+      {
+        "text": "If it tastes flat, add a pinch of salt and a little vinegar.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand adding a pinch of salt to a medium stainless steel pot of black-eyed peas, a metal spoon of vinegar in the other hand. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-9-7.jpg"
+      }
+    ],
+    "step-10": [
+      {
+        "text": "These peas are easy to turn into a full meal.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a dinner table seen from above with a wide bowl of black-eyed peas, rice, greens and bread, two hands setting it down. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-10-1.jpg"
+      },
+      {
+        "text": "Spoon them over hot rice, with some of their cooking liquid.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand ladling cooked black-eyed peas (soft beige beans, each with one dark spot) with their liquid over a bowl of hot white rice. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-10-2.jpg"
+      },
+      {
+        "text": "A piece of cornbread is great for soaking up the juices.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand dipping a square piece of golden cornbread into the juices of a bowl of black-eyed peas. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-10-3.jpg"
+      },
+      {
+        "text": "Cooked greens make a tasty side dish.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a white plate of cooked green collard leaves beside a bowl of black-eyed peas, a hand holding a fork. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-10-4.jpg"
+      },
+      {
+        "text": "For a fresh finish, add chopped parsley or a few drops of hot sauce.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand sprinkling chopped fresh parsley over a bowl of black-eyed peas, a small plain bottle of red hot sauce with no label beside it. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-10-5.jpg"
+      },
+      {
+        "text": "You can also chill drained peas, and toss them into a salad with tomato and cucumber.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand tossing drained cold black-eyed peas with diced tomato and cucumber in a clear glass salad bowl. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-10-6.jpg"
+      }
+    ],
+    "step-11": [
+      {
+        "text": "Cooked peas keep well if you chill them soon.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a medium stainless steel pot of black-eyed peas off the heat beside two empty shallow clear glass containers, a hand holding a ladle. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-11-1.jpg"
+      },
+      {
+        "text": "Put leftovers in shallow containers in the refrigerator within two hours of cooking.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand placing a shallow closed clear glass container of black-eyed peas on a shelf inside an open refrigerator. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-11-2.jpg"
+      },
+      {
+        "text": "Eat them within three to four days.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand taking a closed clear glass container of black-eyed peas out of an open refrigerator, fresh vegetables on the shelves. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-11-3.jpg"
+      },
+      {
+        "text": "For longer storage, freeze them in sealed containers, with a little room at the top.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand placing a sealed freezer container of black-eyed peas, not filled to the top, into an open freezer drawer. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-11-4.jpg"
+      },
+      {
+        "text": "To reheat, warm them gently with a splash of water, and stir until they are steaming hot.",
+        "prompt": "In a bright kitchen with a black gas range, a light oak wooden counter, a white subway-tile backsplash and a window: a hand stirring black-eyed peas with a splash of water in a medium stainless steel pot over a low blue flame, steam rising. Photorealistic photograph for a practical home cooking how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a rust orange cotton shirt, only hands and forearms in the frame, no head, no face. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-11-5.jpg"
+      }
+    ]
+  },
+  "extras": {
+    "intro": {
+      "pose": "chef",
+      "diagram": "pea-pot",
+      "title": "What makes good peas",
+      "mode": "sort",
+      "chips": [
+        {
+          "on": "sort",
+          "label": "Sort out pebbles",
+          "mode": "sort"
+        },
+        {
+          "on": "soak",
+          "label": "Soak them if you like",
+          "mode": "soak"
+        },
+        {
+          "on": "simmer",
+          "label": "Simmer gently",
+          "mode": "simmer"
+        },
+        {
+          "on": "salt",
+          "label": "Salt near the end",
+          "mode": "season"
+        },
+        {
+          "on": "tender",
+          "label": "Taste until tender",
+          "mode": "tender"
+        }
+      ],
+      "gags": []
+    },
+    "step-1": {
+      "ticks": [
+        {
+          "shot": 4,
+          "on": "tip",
+          "label": "A colander"
+        }
+      ],
+      "facts": [
+        {
+          "shot": 1,
+          "on": "pound",
+          "kind": "measure",
+          "big": "1 lb",
+          "small": "450 grams",
+          "dur": 4.0
+        }
+      ],
+      "cards": [
+        {
+          "shot": 7,
+          "on": "skip",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "Skipping the sorting: a tiny stone can hide.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [
+        {
+          "shot": 9,
+          "on": "Next",
+          "pose": "idea",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": [
+        {
+          "shot": 2,
+          "on": "Sort",
+          "name": "pea-pot",
+          "mode": "sort",
+          "title": "On the baking sheet",
+          "dur": 4.8
+        }
+      ]
+    },
+    "step-2": {
+      "ticks": [
+        {
+          "shot": 3,
+          "on": "refrigerator",
+          "label": "Refrigerator"
+        }
+      ],
+      "facts": [
+        {
+          "shot": 5,
+          "on": "two",
+          "kind": "timer",
+          "big": "2 min",
+          "small": "boil the peas",
+          "dur": 4.0
+        }
+      ],
+      "cards": [
+        {
+          "shot": 7,
+          "on": "drain",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "Cooking in the soaking water.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [
+        {
+          "shot": 8,
+          "on": "usually",
+          "pose": "thumbs",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": [
+        {
+          "shot": 1,
+          "on": "soak",
+          "name": "pea-pot",
+          "mode": "soak",
+          "title": "If you like",
+          "dur": 4.0
+        },
+        {
+          "shot": 6,
+          "on": "cover",
+          "name": "pea-pot",
+          "mode": "quick",
+          "title": "Off the heat",
+          "dur": 4.0
+        }
+      ]
+    },
+    "step-3": {
+      "ticks": [
+        {
+          "shot": 1,
+          "on": "build",
+          "label": "A medium stainless steel pot"
+        }
+      ],
+      "facts": [
+        {
+          "shot": 2,
+          "on": "tablespoon",
+          "kind": "measure",
+          "big": "1 tbsp",
+          "small": "oil",
+          "dur": 4.0
+        },
+        {
+          "shot": 3,
+          "on": "onion",
+          "kind": "timer",
+          "big": "5 min",
+          "small": "until it turns soft",
+          "dur": 4.0
+        }
+      ],
+      "cards": [
+        {
+          "shot": 5,
+          "on": "Garlic",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "Walking away: garlic burns fast.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [
+        {
+          "shot": 7,
+          "on": "smoky",
+          "pose": "idea",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": []
+    },
+    "step-4": {
+      "ticks": [
+        {
+          "shot": 1,
+          "on": "peas",
+          "label": "The drained peas"
+        }
+      ],
+      "facts": [
+        {
+          "shot": 2,
+          "on": "six",
+          "kind": "measure",
+          "big": "6 cups",
+          "small": "water or broth",
+          "dur": 4.0
+        },
+        {
+          "shot": 3,
+          "on": "cover",
+          "kind": "measure",
+          "big": "2 in",
+          "small": "or 5 centimeters",
+          "dur": 4.0
+        }
+      ],
+      "cards": [
+        {
+          "shot": 8,
+          "on": "hard",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "A hard boil: it splits their skins.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [
+        {
+          "shot": 5,
+          "on": "Stay",
+          "pose": "panic",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": []
+    },
+    "step-5": {
+      "ticks": [
+        {
+          "shot": 2,
+          "on": "lid",
+          "label": "Slightly tilted"
+        }
+      ],
+      "facts": [
+        {
+          "shot": 5,
+          "on": "Soaked",
+          "kind": "timer",
+          "big": "45–60 min",
+          "small": "soaked peas",
+          "dur": 4.0
+        },
+        {
+          "shot": 6,
+          "on": "Peas",
+          "kind": "timer",
+          "big": "60–90 min",
+          "small": "not soaked",
+          "dur": 4.0
+        }
+      ],
+      "cards": [],
+      "gags": [
+        {
+          "shot": 8,
+          "on": "tasting",
+          "pose": "idea",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": [
+        {
+          "shot": 1,
+          "on": "Simmer",
+          "name": "pea-pot",
+          "mode": "simmer",
+          "title": "Small bubbles",
+          "dur": 4.8
+        }
+      ]
+    },
+    "step-6": {
+      "ticks": [
+        {
+          "shot": 7,
+          "on": "soft",
+          "label": "Vinegar, if you like"
+        }
+      ],
+      "facts": [
+        {
+          "shot": 2,
+          "on": "teaspoon",
+          "kind": "measure",
+          "big": "1 tsp",
+          "small": "salt",
+          "dur": 4.0
+        }
+      ],
+      "cards": [
+        {
+          "shot": 6,
+          "on": "vinegar",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "Adding vinegar or tomatoes early: acid can keep the peas firm.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [
+        {
+          "shot": 4,
+          "on": "taste",
+          "pose": "idea",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": [
+        {
+          "shot": 3,
+          "on": "Salt",
+          "name": "pea-pot",
+          "mode": "season",
+          "title": "Taste as you go",
+          "dur": 4.8
+        }
+      ]
+    },
+    "step-7": {
+      "ticks": [
+        {
+          "shot": 4,
+          "on": "ready",
+          "label": "Bay leaf"
+        }
+      ],
+      "facts": [
+        {
+          "shot": 6,
+          "on": "heat",
+          "kind": "timer",
+          "big": "10 min",
+          "small": "let it rest",
+          "dur": 4.0
+        }
+      ],
+      "cards": [
+        {
+          "shot": 1,
+          "on": "Taste",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "Tasting just one pea: they do not all cook at the same speed.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [
+        {
+          "shot": 5,
+          "on": "mash",
+          "pose": "thumbs",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": [
+        {
+          "shot": 2,
+          "on": "Keep",
+          "name": "pea-pot",
+          "mode": "tender",
+          "title": "Creamy inside",
+          "dur": 4.0
+        }
+      ]
+    },
+    "step-8": {
+      "ticks": [
+        {
+          "shot": 2,
+          "on": "ham",
+          "label": "Smoked ham hock"
+        }
+      ],
+      "facts": [],
+      "cards": [
+        {
+          "shot": 7,
+          "on": "taste",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "Salting before you taste.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [
+        {
+          "shot": 4,
+          "on": "lift",
+          "pose": "thumbs",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": []
+    },
+    "step-9": {
+      "ticks": [
+        {
+          "shot": 2,
+          "on": "hard",
+          "label": "Hot water"
+        }
+      ],
+      "facts": [],
+      "cards": [
+        {
+          "shot": 4,
+          "on": "mushy",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "Heat too high: the peas turn mushy.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [
+        {
+          "shot": 5,
+          "on": "Mushy",
+          "pose": "idea",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": []
+    },
+    "step-10": {
+      "ticks": [
+        {
+          "shot": 2,
+          "on": "rice",
+          "label": "Hot rice"
+        },
+        {
+          "shot": 3,
+          "on": "cornbread",
+          "label": "Cornbread"
+        }
+      ],
+      "facts": [],
+      "cards": [],
+      "gags": [
+        {
+          "shot": 5,
+          "on": "fresh",
+          "pose": "idea",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": []
+    },
+    "step-11": {
+      "ticks": [],
+      "facts": [
+        {
+          "shot": 2,
+          "on": "leftovers",
+          "kind": "timer",
+          "big": "2 hours",
+          "small": "in the refrigerator",
+          "dur": 4.0
+        },
+        {
+          "shot": 3,
+          "on": "Eat",
+          "kind": "timer",
+          "big": "3–4 days",
+          "small": "eat them within",
+          "dur": 4.0
+        }
+      ],
+      "cards": [],
+      "gags": [
+        {
+          "shot": 4,
+          "on": "freeze",
+          "pose": "thumbs",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": []
+    }
+  },
+  "short": [
+    "4-7",
+    "5-1",
+    "5-2"
+  ]
+}

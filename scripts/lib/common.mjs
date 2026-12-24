@@ -139,13 +139,14 @@ export async function measureLoudness(file) {
 
 /**
  * Mastering du rendu : le mixage final (voix + musique + bruitages) est ramené à -14 LUFS, pic ≤ -1,5 dBTP.
+ * Un limiteur (-2 dBFS) suit loudnorm : en mode linéaire, un gain positif laissait passer des pics au-dessus de 0 dBTP (faux-filet, 24/12/2026).
  * L'image n'est pas réencodée. Sans mesure exploitable (silence, mode mock), le fichier est laissé tel quel.
  */
 export async function masterLoudness(file, target = -14) {
   const l = await measureLoudness(file);
   if (!l || !Number.isFinite(l.integrated) || l.integrated < -60) return null;
   const j = l.raw;
-  const af = `loudnorm=I=${target}:TP=-1.5:LRA=11:measured_I=${j.input_i}:measured_TP=${j.input_tp}:measured_LRA=${j.input_lra}:measured_thresh=${j.input_thresh}:offset=${j.target_offset}:linear=true`;
+  const af = `loudnorm=I=${target}:TP=-1.5:LRA=11:measured_I=${j.input_i}:measured_TP=${j.input_tp}:measured_LRA=${j.input_lra}:measured_thresh=${j.input_thresh}:offset=${j.target_offset}:linear=true,alimiter=limit=0.79:attack=5:release=50:level=false`;
   const tmp = file.replace(/\.mp4$/, ".master.mp4");
   await run("ffmpeg", ["-y", "-hide_banner", "-loglevel", "error", "-i", file, "-map", "0:v:0", "-map", "0:a:0", "-c:v", "copy", "-af", af, "-ar", "48000", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", tmp], { quiet: true });
   fs.renameSync(tmp, file);

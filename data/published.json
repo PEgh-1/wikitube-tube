@@ -589,5 +589,25 @@
       "publishAt": "2026-12-25T11:30:00.000Z",
       "url": "https://youtube.com/shorts/n_QLodugEuE"
     }
+  },
+  {
+    "episodeId": "2026-12-23-cook-black-eyed-peas",
+    "title": "How to Cook Black-Eyed Peas So They're Never Hard (Don't Add This Too Early)",
+    "long": {
+      "videoId": "2r1qECypOxE",
+      "publishAt": "2026-12-28T16:30:00.000Z",
+      "url": "https://youtu.be/2r1qECypOxE"
+    },
+    "short": {
+      "videoId": "P-2I5FLPto4",
+      "publishAt": "2026-12-28T17:00:00.000Z",
+      "url": "https://youtube.com/shorts/P-2I5FLPto4"
+    },
+    "uploadedAt": "2026-12-28T10:45:29.699Z",
+    "short2": {
+      "videoId": "gtTbL2-TOK0",
+      "publishAt": "2026-12-28T11:30:00.000Z",
+      "url": "https://youtube.com/shorts/gtTbL2-TOK0"
+    }
   }
 ]

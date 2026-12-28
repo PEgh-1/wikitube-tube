@@ -5,112 +5,128 @@
   "slug": "clean-cast-iron-skillet",
   "category": "Kitchen",
   "title": "How to Clean a Cast Iron Skillet",
-  "hook": "Most people ruin their cast iron skillet in the sink in under a year. Yet it can outlive you. Seven steps keep a skillet black, slick and rust free for decades. Stay for step five: you wipe the oil on, then wipe it all back off.",
+  "hook": "A long soak can leave a cast iron skillet orange with rust. Cleaned right, it stays black and slick. Seven steps: a warm rinse, a salt scrub, a thin coat of oil. Stay for step five: you add oil, then wipe nearly all of it off.",
   "hookWords": [
-    "Outlive you",
+    "Black",
     "Seven steps",
-    "Rust free"
+    "Salt scrub",
+    "Step five"
   ],
-  "intro": "Cast iron is not like a regular non-stick pan. The non-stick surface is a thin layer of baked-on oil called the seasoning, and every wash either builds it up or strips it away. Cleaning it properly takes about five minutes and needs almost nothing you don't already have in your kitchen.",
+  "intro": "Cast iron has a coating called seasoning: thin layers of oil baked onto the metal. Good care protects it. That means no long soak, a quick scrub, full drying and very little oil. Careful: the skillet and its handle get very hot, and hot oil can smoke, so use an oven mitt.",
   "youNeed": [
     "Coarse salt",
     "A little neutral oil",
     "A lint-free towel",
-    "A stiff brush or pan scraper"
+    "Paper towels",
+    "A stiff brush or scraper",
+    "An oven mitt"
   ],
-  "youNeedNarration": "You'll need coarse salt, which works as a gentle abrasive, a little neutral oil, like canola, vegetable or flaxseed, a clean, lint-free towel, and a stiff brush or a plastic pan scraper.",
+  "youNeedNarration": "You'll need coarse salt, a little neutral oil, a lint-free towel, paper towels, a stiff brush or pan scraper, and an oven mitt. Mild soap is optional.",
   "heroImageQuery": "cast iron skillet on wooden table",
-  "heroImagePrompt": "A well seasoned black cast iron skillet resting on a rustic wooden kitchen counter, soft morning side light, shallow depth of field, warm cream tones, photorealistic, no text",
+  "heroImagePrompt": "A clean, well seasoned black cast iron skillet on a light oak wooden counter, a small bowl of coarse salt beside it, soft daylight, shallow depth of field, photorealistic, no text",
   "steps": [
     {
       "title": "Rinse it while it's still warm",
-      "narration": "Step one. Clean the skillet while it is still warm, right after cooking. Run hot water over it and use your brush or scraper to lift the loose food. Warm iron releases residue far more easily than cold iron, and a quick rinse now saves you a scrubbing session later. If the pan is screaming hot, let it cool for a couple of minutes first, because a blast of cold water on very hot iron can crack it.",
+      "narration": "Step one. Clean the skillet soon after cooking, while it is still warm. Put on your oven mitt, because the handle can burn you. First, tip the extra fat into a heatproof bowl, not the drain. Let a very hot pan cool for a few minutes. A sudden splash of cold water can warp or even crack it. Then run hot water into the pan. Loosen the food with your stiff brush or scraper. A little mild soap is fine on a well seasoned pan. Just don't let it sit and soak. Next, the salt.",
       "tip": "Warm pan, hot water, no shock",
-      "mistake": "Pouring cold water on a smoking hot pan",
-      "imageQuery": "rinsing cast iron skillet hot water sink",
-      "imagePrompt": "Hands rinsing a black cast iron skillet under running hot water in a farmhouse sink, steam rising, warm kitchen light, photorealistic, no text"
+      "mistake": "Cold water on a very hot pan",
+      "imageQuery": "rinsing cast iron skillet hot water",
+      "imagePrompt": "Hands rinsing a black cast iron skillet under hot running water in a white sink Photorealistic photograph for a home how-to video. Bright, clean kitchen, soft daylight. Adult hands, no face visible. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
     },
     {
       "title": "Scrub with coarse salt",
-      "narration": "Step two. For anything that didn't rinse off, pour in a generous handful of coarse salt and a splash of water. Work it around with a towel or your brush in small circles. The salt grains scrub away stuck-on bits without cutting into the seasoning the way a steel scouring pad would. When the salt turns brown, you've picked up the grime. Rinse it out and check the surface. If something is still stuck, the next step is for you.",
-      "tip": "Salt scrubs without scratching",
-      "mistake": "Using a steel wool pad on the cooking surface",
-      "imageQuery": "coarse salt cast iron pan scrubbing",
-      "imagePrompt": "Close-up of coarse sea salt being rubbed in a black cast iron skillet with a folded kitchen towel, overhead view, warm tones, photorealistic, no text"
+      "narration": "Step two. For food that is still stuck, reach for coarse salt. Shake a good handful into the damp pan. Rub it around in small circles with your brush or a folded cloth. The rough grains lift off stuck bits and are gentle on the seasoning. Skip the steel wool for everyday cleaning, because it can strip that coating. When the salt turns brown, it has picked up the grime. Tip the dirty salt into the trash. Then give the pan a quick rinse with hot water. The surface should look smooth, with no crusty patches.",
+      "tip": "Small circles, coarse salt",
+      "mistake": "Using steel wool for everyday cleaning",
+      "imageQuery": "coarse salt scrubbing cast iron pan",
+      "imagePrompt": "Coarse salt being rubbed in a black cast iron skillet with a folded cloth Photorealistic photograph for a home how-to video. Bright, clean kitchen, soft daylight. Adult hands, no face visible. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
     },
     {
-      "title": "Boil off stubborn residue",
-      "narration": "Step three. Stuck-on food that won't budge gets the boiling trick. Add a centimetre of water to the pan, put it back on the stove and bring it to a simmer for two or three minutes. The heat and the water loosen the burnt layer, and a gentle nudge with a wooden spatula lifts it right off. Pour the water out and move on. Never let the pan sit in that water once the heat is off.",
-      "tip": "Two minutes of simmering beats ten of scrubbing",
-      "mistake": "Letting the pan soak after boiling",
-      "imageQuery": "cast iron skillet boiling water stove",
-      "imagePrompt": "A cast iron skillet on a gas stove with a shallow layer of water gently simmering, small bubbles, blue flame visible, photorealistic, no text"
+      "title": "Simmer off burnt patches",
+      "narration": "Step three. If something still won't budge, use a little water and heat. Pour about half an inch of water into the skillet. Set it on the burner, and bring the water to a gentle simmer. Let it bubble for a few minutes. The heat helps soften the burnt layer. Then push it loose with a flat wooden spatula. Turn off the burner, and let the water cool a little. Wear your mitt, and pour it out carefully. Never leave water sitting in the pan, because it starts rust. Now the drying begins.",
+      "tip": "Simmer, then nudge with a wooden spatula",
+      "mistake": "Leaving the water in the pan",
+      "imageQuery": "cast iron skillet simmering water",
+      "imagePrompt": "A black cast iron skillet with a little water simmering on a black gas range Photorealistic photograph for a home how-to video. Bright, clean kitchen, soft daylight. Adult hands, no face visible. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
     },
     {
       "title": "Dry it completely on the stove",
-      "narration": "Step four. Towel-dry the skillet, then put it back on a medium burner for one or two minutes. You want every trace of moisture gone, including the water hiding in the pores of the iron that a towel can't reach. When the surface looks dull and dry all the way across, and the handle is warm to the touch, you're ready for oil. Moisture is the single biggest cause of rust, so don't skip this. Next comes the oil, and the amount matters.",
-      "tip": "Towel first, then heat",
-      "mistake": "Air-drying on the rack",
-      "imageQuery": "cast iron skillet drying stove heat",
-      "imagePrompt": "A dry black cast iron skillet sitting on a lit stove burner, slight heat shimmer, dark kitchen background, photorealistic, no text"
+      "narration": "Step four. Wipe the skillet with your lint-free towel, inside and out. A towel can still leave a film of moisture behind. So set the pan back on a burner over low to medium heat. Warm it for a few minutes, until every damp spot has gone. Watch the surface change from glossy wet to dull and dry. Stay close by, because an empty pan keeps getting hotter. Never leave it to dry on a rack. Slow drying in the air gives rust time to form.",
+      "tip": "Towel first, then gentle heat",
+      "mistake": "Air-drying on a rack",
+      "imageQuery": "drying cast iron skillet on stove",
+      "imagePrompt": "A dry black cast iron skillet warming on a black gas range Photorealistic photograph for a home how-to video. Bright, clean kitchen, soft daylight. Adult hands, no face visible. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
     },
     {
-      "title": "Wipe on a thin coat of oil",
-      "narration": "Step five. While the pan is still warm, pour in about a teaspoon of neutral oil. Use a folded paper towel to spread it over the entire cooking surface, up the sides and across the handle. Then take a fresh towel and wipe it all back off, as if you had made a mistake. The microscopic layer left behind is exactly the right amount. If the pan looks shiny or wet, there's too much oil.",
+      "title": "Wipe on a very thin coat of oil",
+      "narration": "Step five. While the pan is still warm, add about half a teaspoon of neutral oil. Canola or vegetable oil works well. Spread it over the cooking surface with a paper towel. Rub it up the sides, around the rim, and over the handle. Now take a clean paper towel. Wipe the pan again, as if the oil was a mistake. The surface should look satin, not wet. A thin film is still there, even if you can barely see it. Too much oil turns tacky and sticky. If you see pools or streaks, keep wiping. Next, a little heat sets it.",
       "tip": "Wipe it on, then wipe it off",
-      "mistake": "Leaving a thick, sticky layer of oil",
-      "imageQuery": "oiling cast iron skillet paper towel",
-      "imagePrompt": "A hand with a folded paper towel wiping a thin sheen of oil onto a black cast iron skillet, glossy surface, warm light, photorealistic, no text"
+      "mistake": "Leaving a thick layer of oil",
+      "imageQuery": "wiping oil on cast iron skillet",
+      "imagePrompt": "A hand wiping a thin film of oil onto a black cast iron skillet with a paper towel Photorealistic photograph for a home how-to video. Bright, clean kitchen, soft daylight. Adult hands, no face visible. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
     },
     {
       "title": "Heat until it just starts to smoke",
-      "narration": "Step six. Put the oiled skillet back on the burner and turn the heat up. In a minute or two you'll see a faint wisp of smoke. That means the oil has reached its smoke point and is bonding to the iron, which is what actually builds the seasoning. Let it go for about thirty seconds, then turn off the heat. Doing this after every wash is how a pan gets that deep, glassy black finish. One step is left: putting the skillet away.",
-      "tip": "A wisp of smoke means it's working",
-      "mistake": "Turning off the heat before the oil smokes",
-      "imageQuery": "cast iron skillet smoking seasoning stove",
-      "imagePrompt": "A cast iron skillet on a stove with a faint wisp of smoke rising, dark moody kitchen, light from the window, photorealistic, no text"
+      "narration": "Step six. Put the oiled pan back on the burner over medium heat. Switch on the kitchen fan, or open a window. Watch the surface closely. In a few minutes, you should see the first faint wisp of smoke. That tells you the oil is hot enough to start bonding to the iron. Give it just a minute more. Then turn off the heat. Don't walk off while it is smoking, because oil that keeps heating can catch fire. Leave the skillet on the burner to cool. Warn others in the kitchen that it is still hot. Each round adds a little more to the seasoning.",
+      "tip": "A faint wisp is your signal",
+      "mistake": "Walking away from a smoking pan",
+      "imageQuery": "cast iron skillet light smoke stove",
+      "imagePrompt": "A faint wisp of smoke rising from a black cast iron skillet on a black gas range Photorealistic photograph for a home how-to video. Bright, clean kitchen, soft daylight. Adult hands, no face visible. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
     },
     {
       "title": "Store it dry and uncovered",
-      "narration": "Step seven. Let the skillet cool completely, then store it somewhere dry. Leave the lid off so air can circulate, and if you stack other pans inside it, slide a paper towel in between to protect the surface. Avoid cupboards right under the sink or next to the dishwasher, where humidity collects. A pan stored this way will be ready to cook the moment you take it out.",
+      "narration": "Step seven. Once the skillet is completely cool, it is ready to put away. Choose a dry cupboard, a shelf, or a sturdy hook. Slide a paper towel inside, to catch any moisture. If you stack pans, put that towel between them. Leave any lid off, or prop it open with a folded towel. A closed lid can trap damp air, and damp leads to rust. Keep the pan away from the damp space under the sink. Stored like this, it will be ready for your next meal.",
       "tip": "Air, not humidity",
-      "mistake": "Storing it with the lid on while still warm",
-      "imageQuery": "cast iron skillet hanging kitchen wall",
-      "imagePrompt": "Several black cast iron skillets hanging on hooks on a cream kitchen wall, tidy and dry, soft daylight, photorealistic, no text"
+      "mistake": "Storing it with a closed lid",
+      "imageQuery": "storing cast iron skillet shelf",
+      "imagePrompt": "A black cast iron skillet on a dry wooden shelf with a paper towel inside Photorealistic photograph for a home how-to video. Bright, clean kitchen, soft daylight. Adult hands, no face visible. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
     }
   ],
   "mistakesToAvoid": {
-    "narration": "Now, the three mistakes that ruin more skillets than anything else. One, soaking. Even an hour in the sink starts rust. Two, the dishwasher. The detergent and the long steam cycle strip the seasoning completely. And three, putting it away wet. If you remember nothing else, remember this: cast iron never sits in water, and it never goes to bed damp.",
+    "narration": "Here are three mistakes to avoid. First, leaving the pan to soak in the sink. A few hours of that can bring on rust. Second, running it through the dishwasher. The harsh wash and the damp cycle can strip the seasoning. And third, putting it away damp. Dry it on the heat, then add a thin coat of oil.",
     "items": [
-      "Soaking the pan in the sink",
+      "Soaking it in the sink",
       "Running it through the dishwasher",
-      "Putting it away even slightly damp"
+      "Putting it away damp"
     ]
   },
   "recap": {
-    "narration": "Let's run through the whole routine one more time. Rinse it warm. Scrub with coarse salt. Boil off anything stubborn. Dry it on the stove. Wipe on a thin coat of oil. Heat it until it just smokes. And store it dry and uncovered. Seven steps, five minutes, and a skillet that gets better every single year.",
+    "narration": "Let's recap. Rinse the skillet while it is still warm. Scrub stuck bits with coarse salt. Simmer a little water for burnt patches. Dry it on the stove. Wipe on oil, then wipe nearly all of it off. Heat it until it just starts to smoke. And store it dry and uncovered. Seven steps for a black, slick pan. Bonus sections cover rust, oven seasoning, common problems, and everyday habits.",
     "items": [
       "Rinse while warm",
       "Scrub with coarse salt",
-      "Boil off stubborn residue",
+      "Simmer off burnt patches",
       "Dry it on the stove",
-      "Thin coat of oil",
-      "Heat until it smokes",
+      "Wipe on a very thin coat",
+      "Heat until it just smokes",
       "Store dry and uncovered"
     ]
   },
-  "outro": "That's how you clean a cast iron skillet without ruining the seasoning. If this saved your pan, subscribe to WikiTube, we publish a new how-to every single day. And tell us in the comments what you want us to explain next. See you tomorrow.",
+  "outro": "That's how you clean a cast iron skillet and keep its seasoning in good shape. If your pan looks better now, subscribe to WikiTube, because we publish new how-tos every week. Tell us in the comments what you cook in your skillet, and what you would like us to explain next. See you in the next one.",
   "metadata": {
     "title": "How to Clean a Cast Iron Skillet Without Ruining the Seasoning (7 Steps)",
-    "description": "Cast iron lasts a lifetime, if you clean it right. In this video you'll learn the 7 steps to clean a cast iron skillet after cooking, dry it properly, re-season it in two minutes and store it so it never rusts. No soap debates, no steel wool, no dishwasher.\n\nYou'll need: coarse salt, a little neutral oil, a lint-free towel and a stiff brush or pan scraper.\n\nWikiTube publishes a new step-by-step how-to video every day. Subscribe so you don't miss the next one.",
+    "description": "How to clean a cast iron skillet after cooking without ruining the seasoning or letting it rust. In this step-by-step video for beginners you'll learn a simple routine in seven steps: how to rinse the pan while it is still warm, how to scrub stuck-on food with coarse salt, how to simmer off burnt patches, how to dry it on the stove, how much oil to leave on it, when to turn off the heat, and how to store it.\n\nQuick guide: let a very hot pan cool for a few minutes, then rinse it with hot water and scrub with a stiff brush or scraper. A little mild soap is fine on a well seasoned pan, but don't let it soak. Use coarse salt for stuck bits. Simmer about half an inch of water for burnt patches. Dry the pan with a towel, then on a burner over low to medium heat. Wipe on about half a teaspoon of neutral oil, then wipe nearly all of it off. Heat until you see a faint wisp of smoke, give it a minute more, and turn off the heat. Store it dry and uncovered.\n\nYou'll also learn how to remove light rust, how to season the skillet in the oven (450 to 500°F, about 230 to 260°C, upside down for one hour), how to fix a sticky or flaking pan, and which everyday habits make cleanup easier.\n\nYou'll need: coarse salt, a little neutral oil, a lint-free towel, paper towels, a stiff brush or pan scraper and an oven mitt.\n\nWikiTube publishes new step-by-step how-to videos every week. Subscribe so you don't miss the next one.",
     "tags": [
       "how to clean cast iron",
+      "how to clean a cast iron skillet",
       "cast iron skillet",
       "clean cast iron skillet",
-      "season cast iron",
+      "how to season cast iron",
       "cast iron care",
-      "cast iron rust",
+      "how to remove rust from cast iron",
+      "sticky cast iron",
+      "cast iron for beginners",
+      "salt scrub cast iron",
+      "kitchen cleaning",
       "kitchen tips",
+      "cooking for beginners",
       "how to",
       "wikitube"
     ],
@@ -119,80 +135,119 @@
     "localizations": {
       "es": {
         "title": "Cómo limpiar una sartén de hierro fundido sin arruinar el curado (7 pasos)",
-        "description": "Aprende los 7 pasos para limpiar, secar, curar y guardar una sartén de hierro fundido para que nunca se oxide. Un tutorial paso a paso nuevo cada día en WikiTube."
+        "description": "Cómo limpiar una sartén de hierro fundido después de cocinar sin estropear el curado y sin que se oxide. En este vídeo paso a paso para principiantes aprenderás una rutina sencilla de siete pasos: enjuagarla aún templada, frotar los restos pegados con sal gruesa, soltar lo quemado con un poco de agua a fuego suave, secarla en el fuego, engrasarla con muy poco aceite, calentarla y guardarla.\n\nResumen: si la sartén está muy caliente, déjala enfriar unos minutos; después usa agua caliente y un cepillo o rasqueta. Un poco de jabón suave está bien en una sartén bien curada, pero no la dejes en remojo. Sécala con un paño y luego al fuego, pon media cucharadita de aceite neutro y retira casi todo. Guárdala seca y sin tapar.\n\nTambién verás cómo quitar óxido ligero, cómo curarla en el horno (230 a 260 °C, boca abajo, una hora), cómo arreglar una superficie pegajosa o que se descascarilla y qué hábitos facilitan la limpieza.\n\nWikiTube publica nuevos tutoriales cada semana. Suscríbete para no perderte el siguiente."
       },
       "pt": {
         "title": "Como limpar uma frigideira de ferro fundido sem estragar a cura (7 passos)",
-        "description": "Aprenda os 7 passos para limpar, secar, curar e guardar uma frigideira de ferro fundido para que nunca enferruje. Um novo tutorial passo a passo todos os dias na WikiTube."
+        "description": "Como limpar uma frigideira de ferro fundido depois de cozinhar sem estragar a cura e sem deixar enferrujar. Neste vídeo passo a passo para iniciantes você aprende uma rotina simples em sete etapas: enxaguar ainda morna, esfregar os restos com sal grosso, soltar o queimado com um pouco de água em fogo baixo, secar no fogão, untar com muito pouco óleo, aquecer e guardar.\n\nResumo: se a frigideira estiver muito quente, espere alguns minutos; depois use água quente e uma escova ou raspador. Um pouco de sabão neutro não faz mal numa frigideira bem curada, mas não deixe de molho. Seque com um pano e depois no fogo, passe meia colher de chá de óleo neutro e retire quase tudo. Guarde seca e sem tampa.\n\nVocê também vai ver como tirar ferrugem leve, como curar no forno (230 a 260 °C, virada para baixo, por uma hora), como resolver uma superfície grudenta ou descascando e quais hábitos facilitam a limpeza.\n\nO WikiTube publica novos tutoriais toda semana. Inscreva-se para não perder o próximo."
       },
       "fr": {
         "title": "Comment nettoyer une poêle en fonte sans abîmer le culottage (7 étapes)",
-        "description": "Les 7 étapes pour nettoyer, sécher, culotter et ranger une poêle en fonte pour qu'elle ne rouille jamais. Un nouveau tutoriel pas à pas chaque jour sur WikiTube."
+        "description": "Comment nettoyer une poêle en fonte après la cuisson sans abîmer le culottage ni la laisser rouiller. Dans cette vidéo pas à pas pour débutants, une routine simple en sept étapes : rincer la poêle encore tiède, frotter les restes collés au gros sel, décoller le brûlé avec un peu d'eau frémissante, sécher sur le feu, huiler très légèrement, chauffer puis ranger.\n\nEn bref : si la poêle est très chaude, laissez-la tiédir quelques minutes, puis utilisez de l'eau chaude et une brosse ou un grattoir. Un peu de savon doux est acceptable sur une poêle bien culottée, mais pas de trempage. Essuyez, séchez sur le feu, étalez une demi-cuillère à café d'huile neutre puis essuyez presque tout. Rangez au sec, sans couvercle.\n\nVous verrez aussi comment enlever une rouille légère, reculotter au four (230 à 260 °C, poêle à l'envers, une heure), rattraper une surface collante ou qui s'écaille, et les bons réflexes qui facilitent le nettoyage.\n\nWikiTube publie de nouveaux tutoriels chaque semaine. Abonnez-vous pour ne pas manquer le prochain."
       },
       "de": {
         "title": "Gusseisenpfanne reinigen, ohne die Patina zu zerstören (7 Schritte)",
-        "description": "Lerne die 7 Schritte, um eine Gusseisenpfanne zu reinigen, zu trocknen, einzubrennen und zu lagern, damit sie nie rostet. Jeden Tag eine neue Schritt-für-Schritt-Anleitung auf WikiTube."
+        "description": "So reinigst du eine Gusseisenpfanne nach dem Kochen, ohne die Patina zu beschädigen und ohne dass sie rostet. Dieses Video für Einsteiger zeigt Schritt für Schritt eine einfache Routine in sieben Schritten: noch warm abspülen, Angebranntes mit grobem Salz schrubben, Krusten mit etwas köchelndem Wasser lösen, auf dem Herd trocknen, hauchdünn einölen, erhitzen und verstauen.\n\nKurz gesagt: Eine sehr heiße Pfanne erst ein paar Minuten abkühlen lassen, dann mit heißem Wasser und Bürste oder Schaber reinigen. Etwas mildes Spülmittel ist bei guter Patina in Ordnung, aber nicht einweichen. Abtrocknen, auf dem Herd nachtrocknen, einen halben Teelöffel neutrales Öl verteilen und fast alles wieder abwischen. Trocken und offen lagern.\n\nAußerdem: leichten Rost entfernen, im Ofen neu einbrennen (230 bis 260 °C, umgedreht, eine Stunde), klebrige oder abblätternde Pfannen retten und Gewohnheiten, die das Reinigen erleichtern.\n\nWikiTube veröffentlicht jede Woche neue Anleitungen. Abonniere, um die nächste nicht zu verpassen."
       },
       "hi": {
         "title": "कास्ट आयरन तवे को बिना सीज़निंग खराब किए कैसे साफ करें (7 स्टेप)",
-        "description": "कास्ट आयरन तवे को साफ करने, सुखाने, सीज़न करने और रखने के 7 स्टेप सीखें ताकि उसमें कभी जंग न लगे। WikiTube पर हर दिन एक नया स्टेप-बाय-स्टेप ट्यूटोरियल।"
+        "description": "खाना पकाने के बाद कास्ट आयरन तवे को इस तरह साफ़ करें कि उसकी सीज़निंग खराब न हो और जंग न लगे। शुरुआती लोगों के लिए इस वीडियो में सात आसान चरण हैं: गुनगुना रहते धोना, चिपके खाने को मोटे नमक से रगड़ना, जली परत को थोड़े पानी में धीमी आँच पर ढीला करना, चूल्हे पर सुखाना, बहुत कम तेल लगाना, गरम करना और रखना।\n\nसंक्षेप में: बहुत गरम तवे को पहले कुछ मिनट ठंडा होने दें, फिर गरम पानी और ब्रश या स्क्रेपर से साफ़ करें। अच्छी सीज़निंग वाले तवे पर थोड़ा हल्का साबुन ठीक है, पर भिगोकर न रखें। कपड़े से पोंछें, चूल्हे पर सुखाएँ, आधा चम्मच तेल लगाकर लगभग सारा पोंछ दें। सूखी जगह पर बिना ढक्कन रखें।\n\nसाथ ही: हल्का जंग हटाना, ओवन में दोबारा सीज़न करना (230 से 260 °C, उल्टा, एक घंटा), चिपचिपे या पपड़ी छोड़ते तवे को ठीक करना।\n\nWikiTube हर हफ्ते नए वीडियो लाता है। अगला वीडियो न चूकें, सब्सक्राइब करें।"
       },
       "it": {
         "title": "Come pulire una padella in ghisa senza rovinare la stagionatura (7 passaggi)",
-        "description": "Impara i 7 passaggi per pulire, asciugare, stagionare e conservare una padella in ghisa perché non si arrugginisca mai. Un nuovo tutorial passo passo ogni giorno su WikiTube."
+        "description": "Come pulire una padella in ghisa dopo la cottura senza rovinare la stagionatura e senza farla arrugginire. In questo video passo passo per principianti trovi una routine semplice in sette passaggi: sciacquarla ancora tiepida, strofinare i residui con sale grosso, staccare il bruciato con un po' d'acqua che sobbolle, asciugarla sul fornello, ungerla pochissimo, scaldarla e riporla.\n\nIn breve: se la padella è molto calda, lasciala intiepidire qualche minuto, poi usa acqua calda e una spazzola o un raschietto. Un po' di sapone delicato va bene su una padella ben stagionata, ma niente ammollo. Asciuga con un panno e poi sul fuoco, stendi mezzo cucchiaino di olio neutro e togline quasi tutto. Riponila asciutta e senza coperchio.\n\nVedrai anche come togliere la ruggine leggera, stagionare in forno (230-260 °C, capovolta, un'ora), rimediare a una superficie appiccicosa o che si sfalda e quali abitudini facilitano la pulizia.\n\nWikiTube pubblica nuovi tutorial ogni settimana. Iscriviti per non perdere il prossimo."
       },
       "ja": {
         "title": "鋳鉄スキレットをシーズニングを傷めずに洗う方法（7ステップ）",
-        "description": "鋳鉄スキレットを洗い、乾かし、シーズニングし、錆びないように保管する7つのステップを解説します。WikiTubeでは毎日新しいハウツー動画を公開しています。"
+        "description": "調理後の鋳鉄スキレットを、シーズニングを傷めず、錆びさせずに手入れする方法です。初心者向けに7ステップで紹介します。温かいうちに洗う、こびりつきは粗塩でこする、焦げは少量の水を弱く沸かして落とす、コンロで乾かす、油をごく薄く塗る、加熱する、収納する、の順です。\n\nまとめ：とても熱いときは数分冷ましてから、お湯とブラシやスクレーパーで洗います。よくシーズニングされた鍋なら少量の中性洗剤は使えますが、つけ置きはしません。布で拭いてコンロで乾かし、小さじ半分の油を塗ってほとんど拭き取ります。ふたをせず、乾いた場所に保管します。\n\n軽い錆の落とし方、オーブンでのシーズニング（230〜260℃、伏せて1時間）、べたつきや剥がれの直し方、掃除が楽になる使い方の習慣も紹介します。\n\nWikiTubeは毎週新しいハウツー動画を公開しています。チャンネル登録をお願いします。"
       },
       "id": {
         "title": "Cara Membersihkan Wajan Besi Cor Tanpa Merusak Lapisan Seasoning (7 Langkah)",
-        "description": "Pelajari 7 langkah untuk membersihkan, mengeringkan, melapisi, dan menyimpan wajan besi cor agar tidak pernah berkarat. Tutorial langkah demi langkah baru setiap hari di WikiTube."
+        "description": "Cara membersihkan wajan besi cor setelah memasak tanpa merusak lapisan seasoning dan tanpa berkarat. Video langkah demi langkah untuk pemula ini menunjukkan rutinitas sederhana dalam tujuh langkah: bilas saat masih hangat, gosok sisa makanan dengan garam kasar, lunakkan kerak gosong dengan sedikit air di api kecil, keringkan di atas kompor, olesi minyak sangat tipis, panaskan, lalu simpan.\n\nRingkasan: jika wajan sangat panas, tunggu beberapa menit, lalu gunakan air panas dan sikat atau pengerik. Sedikit sabun lembut tidak masalah pada wajan yang seasoning-nya baik, tetapi jangan direndam. Lap, keringkan di kompor, oleskan setengah sendok teh minyak netral, lalu lap hampir seluruhnya. Simpan kering tanpa tutup.\n\nAda juga cara menghilangkan karat ringan, seasoning ulang di oven (230 sampai 260 °C, terbalik, satu jam), mengatasi wajan lengket atau mengelupas, dan kebiasaan yang memudahkan pembersihan.\n\nWikiTube merilis tutorial baru setiap minggu. Subscribe supaya tidak ketinggalan."
       }
     }
   },
   "short": {
-    "title": "Stop washing cast iron like this #shorts",
-    "description": "Rinse warm, salt scrub, oil and heat. Full 7-step guide on the channel. #castiron #kitchentips #howto",
-    "hook": "You're ruining your cast iron every time you soak it. Do this instead.",
-    "punch": "Never soak this",
+    "title": "Stop soaking your cast iron #shorts",
+    "description": "Soaking can bring on rust. Rinse it warm, dry it on the stove, then wipe on a very thin coat of oil. Full 7-step guide on the channel. #castiron #kitchentips #howto",
+    "hook": "Stop soaking your cast iron skillet. That invites rust.",
+    "punch": "Don't soak",
+    "hookShot": "mistake-1",
     "steps": [
       {
         "title": "Rinse it warm",
-        "narration": "One. Rinse it with hot water while it's still warm. No soaking, ever."
+        "narration": "One. Rinse it with hot water while still warm."
       },
       {
-        "title": "Scrub with salt",
-        "narration": "Two. Scrub stuck-on bits with a handful of coarse salt, then rinse."
+        "title": "Dry on the stove",
+        "narration": "Two. Dry it on a burner until no damp remains."
       },
       {
-        "title": "Oil and heat",
-        "narration": "Three. Dry it on the stove, wipe on a thin coat of oil and heat it until it just smokes."
+        "title": "Thin coat of oil",
+        "narration": "Three. Wipe on a little oil, then wipe it off."
       }
     ],
     "cta": "Full guide on the channel."
   },
   "short2": {
-    "kind": "tip",
-    "title": "Wipe the oil OFF your cast iron #shorts",
-    "description": "After washing, wipe a teaspoon of neutral oil over the warm pan, then wipe it all back off. The microscopic layer left behind is exactly the right amount. Full 7-step guide on the channel. #castiron #kitchentips #howto",
-    "headline": "Wipe it back off",
-    "hook": "Oiling your cast iron? Wipe it all back off.",
+    "kind": "mistake",
+    "title": "Don't leave oil on your cast iron #shorts",
+    "description": "Too much oil turns tacky and sticky. Wipe it on, then wipe nearly all of it off. Full 7-step guide on the channel. #castiron #kitchentips #howto",
+    "headline": "Don't leave it oily",
+    "hook": "Don't leave your cast iron looking oily.",
     "shot": "short2-hook.jpg",
     "beats": [
       {
-        "label": "Do this",
-        "title": "Wipe on, wipe off",
-        "narration": "Spread about a teaspoon of neutral oil over the warm pan, then take a fresh towel and wipe it all back off.",
-        "shot": "5-3"
+        "label": "Why it fails",
+        "title": "Too much turns sticky",
+        "narration": "A thick layer of oil turns tacky and sticky.",
+        "shot": "5-9"
       },
       {
-        "label": "Why it works",
-        "title": "A microscopic layer",
-        "narration": "The microscopic layer left behind is exactly the right amount. If the pan looks shiny or wet, there's too much oil.",
-        "shot": "5-4"
+        "label": "Do this instead",
+        "title": "Wipe it back off",
+        "narration": "Wipe it on, then wipe nearly all of it off.",
+        "shot": "5-6"
       }
     ],
     "cta": "The full seven-step guide is on the channel."
-  }
+  },
+  "bonus": [
+    {
+      "label": "BRING IT BACK",
+      "title": "Remove light rust",
+      "narration": "A rusty skillet can often be saved. Scrub the orange spots with steel wool, until you reach sound, bare metal. This is the one time steel wool makes sense. Then wash the pan with warm water and a little mild soap. Dry it right away on the burner. Now it needs a new coat of seasoning, in the oven. But if the pan is cracked, or deeply pitted, it is safer to replace it.",
+      "tip": "Scrub, wash, dry, then season",
+      "imageQuery": "rusty cast iron skillet",
+      "imagePrompt": "A black cast iron skillet with orange rust spots next to a pad of steel wool Photorealistic photograph for a home how-to video. Bright, clean kitchen, soft daylight. Adult hands, no face visible. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
+    },
+    {
+      "label": "FULL SEASONING",
+      "title": "Season it again in the oven",
+      "narration": "For a fresh, even coating, season the pan in the oven. Heat the oven to between 450 and 500 degrees Fahrenheit, or about 230 to 260 Celsius. Rub a very thin layer of oil over the whole dry pan. Then wipe off as much of it as you can. Set the pan upside down on the middle rack. Put foil on the rack below, to catch any drips. Bake it for one hour. Then turn the oven off, and let the pan cool inside.",
+      "tip": "Upside down, very little oil",
+      "imageQuery": "seasoning cast iron skillet oven",
+      "imagePrompt": "A black cast iron skillet upside down on the middle rack of an open oven Photorealistic photograph for a home how-to video. Bright, clean kitchen, soft daylight. Adult hands, no face visible. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
+    },
+    {
+      "label": "NOT WORKING?",
+      "title": "Fix sticky or flaking pans",
+      "narration": "Most problems with a skillet can be fixed. If it feels sticky, there is usually too much oil on it. Bake it upside down in a hot oven for an hour, to harden that film. If it stays gummy, scrub it and season it again. If black flakes come off, it is often burnt food or built-up oil. Scrub the loose bits away, then rinse, dry and oil the pan. If food keeps sticking, preheat longer, and cook with a bit more fat.",
+      "tip": "Sticky usually means too much oil",
+      "imageQuery": "sticky cast iron skillet",
+      "imagePrompt": "A fingertip testing the surface of a black cast iron skillet Photorealistic photograph for a home how-to video. Bright, clean kitchen, soft daylight. Adult hands, no face visible. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
+    },
+    {
+      "label": "EVERYDAY HABITS",
+      "title": "Cook so it cleans easily",
+      "narration": "A few habits make the next cleanup easier. Warm the pan gradually over medium heat before you add food. Add a little oil or butter, and let that warm too. Don't rush to flip food, because it often releases once it has browned. Go easy on long, slow tomato sauces while the seasoning is new, because acid can wear it down. Regular use, with a bit of fat, helps keep it slick.",
+      "tip": "Preheat gradually, then add fat",
+      "imageQuery": "cooking in cast iron skillet",
+      "imagePrompt": "Food browning in a black cast iron skillet on a black gas range Photorealistic photograph for a home how-to video. Bright, clean kitchen, soft daylight. Adult hands, no face visible. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
+    }
+  ]
 }

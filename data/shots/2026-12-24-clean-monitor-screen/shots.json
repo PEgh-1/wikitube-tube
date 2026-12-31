@@ -1,0 +1,976 @@
+{
+  "episodeId": "2026-12-24-clean-monitor-screen",
+  "version": 3,
+  "source": "gemini-web (navigateur, sans API)",
+  "style": "Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+  "hero": {
+    "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a black desktop computer monitor on its stand, its screen switched off and plain black, perfectly clean with no dust and no streaks, a hand resting a folded light grey microfiber cloth on the desk beside it, a plain keyboard pushed to the side, three-quarter view. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+    "file": "hero.jpg"
+  },
+  "youneed": {
+    "prompt": "Flat lay photographed from directly above on a white desk surface, items neatly arranged with clear space between them: a folded light grey microfiber cloth, a folded blue microfiber cloth, a small plain clear bottle of water with no label, a small empty white ceramic bowl, a soft dry dusting brush with pale bristles and a plain wooden handle, and a thin plain white instruction booklet with a completely blank cover. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+    "file": "youneed.jpg",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  "mistakesSubtitle": "that damage a monitor screen",
+  "mistakes": [
+    {
+      "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand spraying a plain unlabeled spray bottle directly at the black screen of a black desktop computer monitor on its stand, its screen switched off and plain black, a mist of droplets on the screen and several drops running down toward the bottom frame, close-up on the hand and the screen. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+      "file": "mistake-1.jpg",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand rubbing the black screen of a black desktop computer monitor on its stand, its screen switched off and plain black with a crumpled white paper towel, a plain unlabeled spray bottle of blue window cleaner standing on the desk beside it, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+      "file": "mistake-2.jpg",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand pressing a cloth hard with stiff fingertips against one spot on the black screen of a black desktop computer monitor on its stand, its screen switched off and plain black, the knuckles tense, a faint pale ripple around the fingertips on the screen, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+      "file": "mistake-3.jpg",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "shots": {
+    "step-1": [
+      {
+        "text": "Step one. Turn the monitor off with its power button.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a fingertip pressing the small power button under the bottom edge of a black desktop computer monitor on its stand, its screen switched off and plain black, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-1.jpg"
+      },
+      {
+        "text": "Then unplug its power cord from the wall outlet.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand pulling a black power plug out of a white wall outlet near the floor, the cable leading up toward the white desk where a black desktop computer monitor on its stand, its screen switched off and plain black stands, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-2.jpg"
+      },
+      {
+        "text": "That protects you and the monitor if any moisture gets in.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a black desktop computer monitor on its stand, its screen switched off and plain black with its black power cord lying unplugged and coiled on the white desk beside it, a hand resting on the desk, three-quarter view. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-3.jpg"
+      },
+      {
+        "text": "If the screen feels warm, let it cool down for a few minutes.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: the back of a hand held lightly close to the black screen of a black desktop computer monitor on its stand, its screen switched off and plain black to feel its warmth, without touching it, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-4.jpg"
+      },
+      {
+        "text": "A black screen helps you too.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a black desktop computer monitor on its stand, its screen switched off and plain black seen from the front, the plain black screen filling most of the frame, a hand resting on the desk in front of it. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-5.jpg"
+      },
+      {
+        "text": "Dust and fingerprints stand out clearly against it.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: close-up at a low angle of the black screen of a black desktop computer monitor on its stand, its screen switched off and plain black, a thin layer of grey dust and several greasy fingerprints clearly visible in the side light from the window. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-6.jpg"
+      },
+      {
+        "text": "Clear the desk in front of the monitor, so you have room to work.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: two hands sliding a plain keyboard and a plain mouse away to the side of the white desk in front of a black desktop computer monitor on its stand, its screen switched off and plain black. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-7.jpg"
+      },
+      {
+        "text": "When you need to steady the monitor, hold it by its frame, never by the screen.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: one hand holding the side of the black frame of a black desktop computer monitor on its stand, its screen switched off and plain black to steady it, fingers on the frame only, not touching the screen, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-8.jpg"
+      },
+      {
+        "text": "Next, the cloth.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand picking up a folded light grey microfiber cloth from the white desk in front of a black desktop computer monitor on its stand, its screen switched off and plain black. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-1-9.jpg"
+      }
+    ],
+    "step-2": [
+      {
+        "text": "Step two. Pick a soft microfiber cloth, the kind made for glasses or screens.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand holding up a soft light grey microfiber cloth, a pair of plain glasses lying on the white desk beside it, a black desktop computer monitor on its stand, its screen switched off and plain black in the background, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-1.jpg"
+      },
+      {
+        "text": "Check that it is clean and completely dry.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: two hands spreading a light grey microfiber cloth flat on the white desk to inspect it, the cloth spotless and dry, close-up from above. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-2.jpg"
+      },
+      {
+        "text": "Shake it out, and look at both sides in the light.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: two hands shaking out a light grey microfiber cloth in the daylight from the window, the cloth hanging open, a black desktop computer monitor on its stand, its screen switched off and plain black in the soft background. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-3.jpg"
+      },
+      {
+        "text": "One trapped grain of grit can scratch the screen.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: macro close-up of a single small dark grain of grit caught in the fibers of a light grey microfiber cloth, a fingertip pointing at it. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-4.jpg"
+      },
+      {
+        "text": "Fold the cloth into a flat pad.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: two hands folding a light grey microfiber cloth into a neat flat square pad on the white desk, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-5.jpg"
+      },
+      {
+        "text": "That gives you several fresh faces to work with.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand turning over a folded light grey microfiber pad to show a clean fresh side, close-up, a black desktop computer monitor on its stand, its screen switched off and plain black in the background. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-6.jpg"
+      },
+      {
+        "text": "Leave paper towels and tissues out of this job.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand pushing a roll of plain white paper towels and a plain box of tissues away to the far edge of the white desk, a black desktop computer monitor on its stand, its screen switched off and plain black beside them. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-7.jpg"
+      },
+      {
+        "text": "Their rough fibers can leave fine scratches and lint.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: macro close-up of the rough, coarse fibers of a torn white paper towel, with small bits of white lint coming off it onto a black surface. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-8.jpg"
+      },
+      {
+        "text": "An old T-shirt or a dish towel is no better.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: an old folded white cotton T-shirt and a checked kitchen dish towel lying on the white desk, a hand pushing them aside, a black desktop computer monitor on its stand, its screen switched off and plain black in the background. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-2-9.jpg"
+      }
+    ],
+    "step-3": [
+      {
+        "text": "Step three. Start dry, before any water comes near the screen.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand bringing a dry folded light grey microfiber pad toward the dusty black screen of a black desktop computer monitor on its stand, its screen switched off and plain black, a small white ceramic bowl of clear water set far away at the other end of the desk. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-1.jpg"
+      },
+      {
+        "text": "Lay the pad flat against a top corner.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand laying a folded light grey microfiber pad flat against the top left corner of the black screen of a black desktop computer monitor on its stand, its screen switched off and plain black, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-2.jpg"
+      },
+      {
+        "text": "Wipe in long, straight lines, from one side to the other.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand wiping the black screen of a black desktop computer monitor on its stand, its screen switched off and plain black with a folded light grey microfiber pad in one long straight horizontal line, a clean dust-free band left behind it on the dusty screen. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-3.jpg"
+      },
+      {
+        "text": "Work your way down, one band at a time.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand wiping a lower band of the black screen of a black desktop computer monitor on its stand, its screen switched off and plain black with a folded light grey microfiber pad, the upper half of the screen already clean and the lower half still dusty. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-4.jpg"
+      },
+      {
+        "text": "Let the cloth do the work, with barely any pressure.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: close-up of relaxed fingers resting very lightly on a folded light grey microfiber pad gliding over the black screen of a black desktop computer monitor on its stand, its screen switched off and plain black, an obviously gentle touch. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-5.jpg"
+      },
+      {
+        "text": "Pressing can leave marks, and it can damage the panel.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a fingertip pressing hard on the black screen of a black desktop computer monitor on its stand, its screen switched off and plain black, a pale ripple mark spreading on the screen around the fingertip, the other hand raised flat in a stop gesture, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-6.jpg"
+      },
+      {
+        "text": "When one face looks dusty, turn the pad to a clean one.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand turning over a folded light grey microfiber pad, one side visibly covered in grey dust and the other side clean, in front of a black desktop computer monitor on its stand, its screen switched off and plain black, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-7.jpg"
+      },
+      {
+        "text": "For dust in the corners, use a folded edge of the cloth.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand using the folded edge of a light grey microfiber cloth to reach the bottom corner of the black screen of a black desktop computer monitor on its stand, its screen switched off and plain black, where the screen meets the frame, macro close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-8.jpg"
+      },
+      {
+        "text": "Often, this dry pass is all a monitor needs.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a black desktop computer monitor on its stand, its screen switched off and plain black with a clean, dust-free black screen, a hand setting a folded light grey microfiber pad down on the white desk beside it. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-9.jpg"
+      },
+      {
+        "text": "If fingerprints remain, it is time for water.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: macro close-up of two greasy fingerprints still visible on the otherwise clean black screen of a black desktop computer monitor on its stand, its screen switched off and plain black, a fingertip pointing at them without touching. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-3-10.jpg"
+      }
+    ],
+    "step-4": [
+      {
+        "text": "Step four. Take your second microfiber cloth and the distilled water.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand holding a folded blue microfiber cloth next to a small plain clear bottle of water with no label on the white desk, a black desktop computer monitor on its stand, its screen switched off and plain black in the background. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-1.jpg"
+      },
+      {
+        "text": "Distilled water has had its minerals removed, so it is less likely to leave spots.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand pouring clear water from a small plain clear bottle with no label into a small white ceramic bowl on the white desk, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-2.jpg"
+      },
+      {
+        "text": "Never spray or pour anything onto the screen itself.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand holding a plain unlabeled spray bottle pointed at the black screen of a black desktop computer monitor on its stand, its screen switched off and plain black, the other hand raised flat in a stop gesture between the bottle and the screen, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-3.jpg"
+      },
+      {
+        "text": "A single drop can run down the panel and slip inside the bottom frame.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: macro close-up of a single drop of water running down the black screen of a black desktop computer monitor on its stand, its screen switched off and plain black and reaching the gap of the bottom frame. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-4.jpg"
+      },
+      {
+        "text": "So the water goes on the cloth, well away from the monitor.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand holding a blue microfiber cloth over a small white ceramic bowl of clear water at the far end of the white desk, a black desktop computer monitor on its stand, its screen switched off and plain black well away at the other end of the desk. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-5.jpg"
+      },
+      {
+        "text": "Dip one corner of the cloth into the bowl.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand dipping one corner of a blue microfiber cloth into a small white ceramic bowl of clear water on the white desk, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-6.jpg"
+      },
+      {
+        "text": "Then squeeze that corner hard.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a fist squeezing the wet corner of a blue microfiber cloth hard over a small white ceramic bowl of clear water, a few drops falling into the bowl, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-7.jpg"
+      },
+      {
+        "text": "It should feel barely damp.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a fingertip touching the slightly darker, barely damp corner of a blue microfiber cloth held in the other hand, no drops, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-8.jpg"
+      },
+      {
+        "text": "If you can squeeze out a drop, it is still too wet.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand pinching the corner of a blue microfiber cloth, one single drop of water hanging from it over a small white ceramic bowl of clear water, macro close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-4-9.jpg"
+      }
+    ],
+    "step-5": [
+      {
+        "text": "Step five. Wipe the screen with the damp corner, in the same straight lines.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand wiping the black screen of a black desktop computer monitor on its stand, its screen switched off and plain black with the corner of a blue microfiber cloth in a straight horizontal line, a faint damp trace behind it, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-1.jpg"
+      },
+      {
+        "text": "Go from top to bottom, and overlap each pass a little.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand wiping the black screen of a black desktop computer monitor on its stand, its screen switched off and plain black with a blue microfiber cloth, working downward from the top, the upper part of the screen faintly damp in overlapping bands. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-2.jpg"
+      },
+      {
+        "text": "Keep your touch as light as it was with the dry cloth.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: close-up of relaxed fingers guiding a blue microfiber cloth very lightly over the black screen of a black desktop computer monitor on its stand, its screen switched off and plain black, an obviously gentle touch. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-3.jpg"
+      },
+      {
+        "text": "On a stubborn fingerprint, don't scrub.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: macro close-up of one stubborn greasy fingerprint on the black screen of a black desktop computer monitor on its stand, its screen switched off and plain black, a hand holding a blue microfiber cloth just beside it, not rubbing. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-4.jpg"
+      },
+      {
+        "text": "Pass over it a few more times, and let the moisture loosen it.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand passing the damp corner of a blue microfiber cloth gently over one fingerprint on the black screen of a black desktop computer monitor on its stand, its screen switched off and plain black, the fingerprint half gone, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-5.jpg"
+      },
+      {
+        "text": "Never scrape a mark with a fingernail or any tool.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a fingernail about to scratch at a small mark on the black screen of a black desktop computer monitor on its stand, its screen switched off and plain black, the other hand raised flat in a stop gesture, macro close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-6.jpg"
+      },
+      {
+        "text": "Go gently near the edges, so no moisture creeps under the frame.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand wiping carefully with a blue microfiber cloth along the edge of the black screen of a black desktop computer monitor on its stand, its screen switched off and plain black, just beside the thin black frame, macro close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-7.jpg"
+      },
+      {
+        "text": "If the cloth dries out, dampen it again, away from the monitor.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand dipping the corner of a blue microfiber cloth into a small white ceramic bowl of clear water again at the far end of the white desk, a black desktop computer monitor on its stand, its screen switched off and plain black well away in the background. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-8.jpg"
+      },
+      {
+        "text": "Now dry the screen, before streaks can set.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand setting a blue microfiber cloth down on the white desk and picking up a folded light grey microfiber cloth, the black screen of a black desktop computer monitor on its stand, its screen switched off and plain black faintly damp. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-5-9.jpg"
+      }
+    ],
+    "step-6": [
+      {
+        "text": "Step six. Pick up the dry cloth again, and turn it to a clean face.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand turning a folded light grey microfiber pad to a clean side in front of the faintly damp black screen of a black desktop computer monitor on its stand, its screen switched off and plain black, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-1.jpg"
+      },
+      {
+        "text": "Follow the same path, with long, light strokes.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand drying the black screen of a black desktop computer monitor on its stand, its screen switched off and plain black with a folded light grey microfiber pad in one long straight horizontal line, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-2.jpg"
+      },
+      {
+        "text": "This lifts the last moisture before it can dry into streaks.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: macro close-up of a folded light grey microfiber pad lifting a faint film of moisture off the black screen of a black desktop computer monitor on its stand, its screen switched off and plain black, a dry clear band behind the cloth. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-3.jpg"
+      },
+      {
+        "text": "Now look across the screen from the side, toward the light.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a low side view along the surface of the black screen of a black desktop computer monitor on its stand, its screen switched off and plain black, looking toward the bright window, a hand resting on the top of the frame. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-4.jpg"
+      },
+      {
+        "text": "Streaks and missed spots show up best at an angle.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a side view at a sharp angle of the black screen of a black desktop computer monitor on its stand, its screen switched off and plain black, a few faint streaks catching the light from the window, a fingertip pointing at them. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-5.jpg"
+      },
+      {
+        "text": "If you find one, go over just that area, damp, then dry.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand going over one small area of the black screen of a black desktop computer monitor on its stand, its screen switched off and plain black with the corner of a blue microfiber cloth, a folded light grey microfiber cloth ready in the other hand, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-6.jpg"
+      },
+      {
+        "text": "Then leave the monitor alone for a few minutes.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a black desktop computer monitor on its stand, its screen switched off and plain black standing clean and untouched on the white desk, a small round kitchen timer with a plain blank face beside it, hands resting on the desk away from the monitor. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-7.jpg"
+      },
+      {
+        "text": "It must be completely dry before you plug it back in.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand holding a black power plug in the air, not yet plugged into the white wall outlet beside it, the white desk with a black desktop computer monitor on its stand, its screen switched off and plain black in the background. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-6-8.jpg"
+      }
+    ],
+    "step-7": [
+      {
+        "text": "Step seven. The frame, the stand and the back collect dust too.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a view from behind of a black desktop computer monitor on its stand, its screen switched off and plain black, showing the dusty black back panel, the stand and the top edge of the frame, a fingertip leaving a clean trail in the dust on the stand. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-1.jpg"
+      },
+      {
+        "text": "Wipe the frame and the stand with the barely damp cloth.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand wiping the thin black frame and the stand of a black desktop computer monitor on its stand, its screen switched off and plain black with a blue microfiber cloth, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-2.jpg"
+      },
+      {
+        "text": "Keep it away from the buttons and the ports.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: macro close-up of the small buttons and the cable ports on the underside and back of a black desktop computer monitor, a hand holding a blue microfiber cloth well away from them. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-3.jpg"
+      },
+      {
+        "text": "Then dust the vents on the back with a soft, dry brush.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand dusting the ventilation slots on the black back panel of a desktop computer monitor with a soft dry dusting brush with pale bristles, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-4.jpg"
+      },
+      {
+        "text": "Sweep the dust outward, away from the openings.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: macro close-up of a soft dry dusting brush sweeping grey dust away from the ventilation slots on the back of a black desktop computer monitor, small dust particles in the air. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-5.jpg"
+      },
+      {
+        "text": "Never push anything into a vent, and keep all liquid away from it.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: macro close-up of the ventilation slots on the back of a black desktop computer monitor, a hand holding a cotton swab back away from the slots, the other hand raised flat in a stop gesture. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-6.jpg"
+      },
+      {
+        "text": "Wipe the unplugged cables with the dry cloth.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand sliding a folded light grey microfiber cloth along a loose black power cable lying unplugged on the white desk behind a black desktop computer monitor on its stand, its screen switched off and plain black, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-7.jpg"
+      },
+      {
+        "text": "When everything is dry, plug the power cord back in.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand pushing a black power plug into a white wall outlet near the floor, the white desk with a black desktop computer monitor on its stand, its screen switched off and plain black above, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-8.jpg"
+      },
+      {
+        "text": "Turn the monitor on, and enjoy a clear screen.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a black desktop computer monitor on its stand, switched on and showing one plain solid soft blue color across the whole screen with no text and no icons, perfectly clean and streak-free, a hand resting on the white desk in front of it. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-7-9.jpg"
+      }
+    ],
+    "step-8": [
+      {
+        "text": "Some marks resist plain water, such as a greasy splash.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: macro close-up of a dried greasy splash mark on the black screen of a black desktop computer monitor on its stand, its screen switched off and plain black, a fingertip pointing at it without touching. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-8-1.jpg"
+      },
+      {
+        "text": "Before you reach for any product, open your monitor's manual.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: two hands opening a thin plain white instruction booklet with blank pages on the white desk in front of a black desktop computer monitor on its stand, its screen switched off and plain black, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-8-2.jpg"
+      },
+      {
+        "text": "The manufacturer lists what is safe for that exact screen.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a fingertip resting on a page of an open plain white instruction booklet whose pages show only blurred grey lines, a black desktop computer monitor on its stand, its screen switched off and plain black in the soft background, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-8-3.jpg"
+      },
+      {
+        "text": "Some manuals allow a mild cleaner or an alcohol wipe, and others forbid them.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a plain unlabeled bottle of clear liquid and a plain white sealed wipe sachet with no label on the white desk, an open plain white instruction booklet between them and a black desktop computer monitor on its stand, its screen switched off and plain black, a hand hovering undecided above them. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-8-4.jpg"
+      },
+      {
+        "text": "If the manual is lost, look up your model on the maker's website.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand opening the lid of a plain silver laptop with a black screen on the white desk beside a black desktop computer monitor on its stand, its screen switched off and plain black, the back of the monitor turned slightly toward the camera. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-8-5.jpg"
+      },
+      {
+        "text": "When in doubt, stay with distilled water and patience.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand holding a blue microfiber cloth next to a small plain clear bottle of water with no label on the white desk in front of a black desktop computer monitor on its stand, its screen switched off and plain black, calm and tidy. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-8-6.jpg"
+      },
+      {
+        "text": "Skip glass cleaner, ammonia, and anything abrasive.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a plain unlabeled spray bottle of blue window cleaner and a green abrasive scouring pad on the white desk, a hand pushing them firmly away from a black desktop computer monitor on its stand, its screen switched off and plain black. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-8-7.jpg"
+      },
+      {
+        "text": "And whatever you use goes on the cloth, never on the screen.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand spraying a light mist from a plain unlabeled spray bottle onto a folded blue microfiber cloth held low over the white desk, far away from a black desktop computer monitor on its stand, its screen switched off and plain black in the background. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-8-8.jpg"
+      }
+    ],
+    "step-9": [
+      {
+        "text": "If streaks stay, the cloth is often the cause.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a side view at a sharp angle of the black screen of a black desktop computer monitor on its stand, its screen switched off and plain black with several long streaks catching the window light, a hand holding a microfiber cloth beside it. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-9-1.jpg"
+      },
+      {
+        "text": "A dirty or greasy cloth only spreads the film around.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: macro close-up of a dirty light grey microfiber cloth with dark greasy patches, held open in two hands. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-9-2.jpg"
+      },
+      {
+        "text": "Switch to a fresh one, and try again.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand taking a fresh clean folded light grey microfiber cloth from a small neat stack on the white desk, the dirty cloth set aside, a black desktop computer monitor on its stand, its screen switched off and plain black in the background. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-9-3.jpg"
+      },
+      {
+        "text": "A cloth that is too wet leaves trails as it dries.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: macro close-up of wet trails and small beads of water left on the black screen of a black desktop computer monitor on its stand, its screen switched off and plain black behind a soaked blue microfiber cloth. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-9-4.jpg"
+      },
+      {
+        "text": "Squeeze it harder, and dry the screen sooner.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a fist squeezing a blue microfiber cloth hard over a small white ceramic bowl of clear water, several drops falling, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-9-5.jpg"
+      },
+      {
+        "text": "Tap water can leave pale mineral spots, so stay with distilled.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: macro close-up of a few pale chalky dried water spots on the black screen of a black desktop computer monitor on its stand, its screen switched off and plain black, a plain glass of tap water on the white desk beside it. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-9-6.jpg"
+      },
+      {
+        "text": "If a mark never changes, it may be damage in the coating itself.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: macro close-up at an angle of a dull, slightly lighter worn patch in the surface of the black screen of a black desktop computer monitor on its stand, its screen switched off and plain black, a fingertip pointing at it without touching. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-9-7.jpg"
+      },
+      {
+        "text": "More rubbing will not fix that, so stop there.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand lifting a folded light grey microfiber cloth away from the black screen of a black desktop computer monitor on its stand, its screen switched off and plain black and setting it down on the white desk. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-9-8.jpg"
+      }
+    ],
+    "step-10": [
+      {
+        "text": "If liquid does run inside the frame, don't turn the monitor on to test it.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: macro close-up of drops of water sitting along the bottom frame of a black desktop computer monitor on its stand, its screen switched off and plain black and seeping into the gap, a fingertip held back above the power button without pressing it. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-10-1.jpg"
+      },
+      {
+        "text": "Leave it unplugged.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a black desktop computer monitor on its stand, its screen switched off and plain black with its black power cord lying unplugged on the white desk beside it, a hand moving the plug farther away. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-10-2.jpg"
+      },
+      {
+        "text": "Blot the outside with a dry cloth.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand gently blotting the bottom frame of a black desktop computer monitor on its stand, its screen switched off and plain black with a folded dry light grey microfiber cloth, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-10-3.jpg"
+      },
+      {
+        "text": "Don't try to speed things up with a hair dryer or a heater.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand holding a plain white hair dryer pointed toward a black desktop computer monitor on its stand, its screen switched off and plain black, the other hand raised flat in a stop gesture in front of it, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-10-4.jpg"
+      },
+      {
+        "text": "Before you power it up again, check the manual or contact the manufacturer's support.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand holding a plain smartphone with a black screen next to an open plain white instruction booklet on the white desk, a black desktop computer monitor on its stand, its screen switched off and plain black unplugged in the background. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-10-5.jpg"
+      },
+      {
+        "text": "They can tell you what is safe for your model.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand holding a plain smartphone with a black screen close to the desk, the other hand resting on the frame of a black desktop computer monitor on its stand, its screen switched off and plain black, a plain notepad with blank pages and a pen beside it. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-10-6.jpg"
+      },
+      {
+        "text": "And if dark patches or lines appear on the picture later, have the monitor serviced.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a black desktop computer monitor on its stand, switched on and showing one plain solid pale grey color with no text and no icons, with one dark irregular patch and one thin vertical dark line on the picture, a fingertip pointing at the patch. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-10-7.jpg"
+      }
+    ],
+    "step-11": [
+      {
+        "text": "A few habits keep the screen clean for longer.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a black desktop computer monitor on its stand, its screen switched off and plain black, perfectly clean, on a tidy white desk with a plain keyboard and a small green plant, a hand resting on the desk. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-11-1.jpg"
+      },
+      {
+        "text": "Point at things on the screen without touching it.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand pointing an index finger toward the black screen of a black desktop computer monitor on its stand, its screen switched off and plain black, the fingertip stopping clearly a short distance in front of the screen without touching it, side view close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-11-2.jpg"
+      },
+      {
+        "text": "Dust it with the dry cloth whenever you notice a film.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand lightly dusting the black screen of a black desktop computer monitor on its stand, its screen switched off and plain black with a folded dry light grey microfiber cloth, a faint film of dust on the part not yet wiped. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-11-3.jpg"
+      },
+      {
+        "text": "Save the damp cloth for real smudges.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a folded blue microfiber cloth resting beside a small white ceramic bowl of clear water on the white desk, a hand picking it up, one small fingerprint visible on the black screen of a black desktop computer monitor on its stand, its screen switched off and plain black behind. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-11-4.jpg"
+      },
+      {
+        "text": "Wash your cloths with a little mild soap, and skip the fabric softener.",
+        "prompt": "at a white bathroom sink, two hands washing a light grey microfiber cloth in a little soapy water, a plain unlabeled bottle of fabric softener pushed away to the back of the counter, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-11-5.jpg"
+      },
+      {
+        "text": "Let them air-dry, then store them somewhere clean.",
+        "prompt": "a light grey microfiber cloth and a blue microfiber cloth hanging to dry on a small white drying rack near a window, a hand placing a third folded cloth into a clean white drawer. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-11-6.jpg"
+      },
+      {
+        "text": "Keep food and drinks at a distance from the monitor.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand moving a plain white mug of coffee and a small plate with a sandwich away from a black desktop computer monitor on its stand, its screen switched off and plain black to the far side of the white desk. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-11-7.jpg"
+      },
+      {
+        "text": "A clean cloth within reach makes all of this easy.",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a neatly folded light grey microfiber cloth lying within reach on the white desk right beside the stand of a black desktop computer monitor on its stand, its screen switched off and plain black, a hand reaching for it. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "step-11-8.jpg"
+      }
+    ]
+  },
+  "extras": {
+    "intro": {
+      "pose": "chef",
+      "diagram": "monitor-screen",
+      "title": "Why a screen marks easily",
+      "mode": "layers",
+      "chips": [
+        {
+          "on": "delicate",
+          "label": "A delicate layer",
+          "mode": "layers"
+        },
+        {
+          "on": "coating",
+          "label": "Anti-glare coating"
+        },
+        {
+          "on": "Pressure",
+          "label": "No pressure",
+          "mode": "press"
+        },
+        {
+          "on": "paper",
+          "label": "Nothing rough or harsh",
+          "mode": "wear"
+        },
+        {
+          "on": "Liquid",
+          "label": "No liquid in the frame",
+          "mode": "drip"
+        }
+      ],
+      "gags": []
+    },
+    "step-1": {
+      "ticks": [
+        {
+          "shot": 2,
+          "on": "unplug",
+          "label": "Power cord out"
+        }
+      ],
+      "facts": [],
+      "cards": [
+        {
+          "shot": 3,
+          "on": "protects",
+          "kind": "why",
+          "title": "Why it works",
+          "text": "It protects you and the monitor from moisture.",
+          "dur": 4.4
+        },
+        {
+          "shot": 8,
+          "on": "steady",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "Holding the monitor by its screen.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [
+        {
+          "shot": 5,
+          "on": "black",
+          "pose": "idea",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": []
+    },
+    "step-2": {
+      "ticks": [
+        {
+          "shot": 1,
+          "on": "soft",
+          "label": "A microfiber cloth"
+        }
+      ],
+      "facts": [],
+      "cards": [
+        {
+          "shot": 7,
+          "on": "paper",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "Paper towels and tissues.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [
+        {
+          "shot": 6,
+          "on": "gives",
+          "pose": "thumbs",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": [
+        {
+          "shot": 4,
+          "on": "trapped",
+          "name": "monitor-screen",
+          "mode": "wear",
+          "title": "Grit can scratch the screen",
+          "dur": 4.8
+        }
+      ]
+    },
+    "step-3": {
+      "ticks": [
+        {
+          "shot": 2,
+          "on": "pad",
+          "label": "The dry cloth"
+        }
+      ],
+      "facts": [],
+      "cards": [],
+      "gags": [
+        {
+          "shot": 9,
+          "on": "dry",
+          "pose": "thumbs",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": [
+        {
+          "shot": 6,
+          "on": "Pressing",
+          "name": "monitor-screen",
+          "mode": "press",
+          "title": "Pressing can damage the panel",
+          "dur": 4.8
+        }
+      ]
+    },
+    "step-4": {
+      "ticks": [
+        {
+          "shot": 1,
+          "on": "second",
+          "label": "Distilled water"
+        }
+      ],
+      "facts": [],
+      "cards": [
+        {
+          "shot": 2,
+          "on": "minerals",
+          "kind": "why",
+          "title": "Why it works",
+          "text": "Distilled water is less likely to leave spots.",
+          "dur": 4.4
+        },
+        {
+          "shot": 9,
+          "on": "squeeze",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "A cloth that is still too wet.",
+          "dur": 3.4
+        }
+      ],
+      "gags": [
+        {
+          "shot": 7,
+          "on": "squeeze",
+          "pose": "idea",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": [
+        {
+          "shot": 4,
+          "on": "drop",
+          "name": "monitor-screen",
+          "mode": "drip",
+          "title": "A drop can slip inside the frame",
+          "dur": 4.8
+        }
+      ]
+    },
+    "step-5": {
+      "ticks": [
+        {
+          "shot": 1,
+          "on": "damp",
+          "label": "The damp corner"
+        }
+      ],
+      "facts": [],
+      "cards": [
+        {
+          "shot": 6,
+          "on": "scrape",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "Scraping a mark with a fingernail or a tool.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [
+        {
+          "shot": 4,
+          "on": "stubborn",
+          "pose": "no",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": []
+    },
+    "step-6": {
+      "ticks": [
+        {
+          "shot": 1,
+          "on": "dry",
+          "label": "The dry cloth again"
+        }
+      ],
+      "facts": [],
+      "cards": [
+        {
+          "shot": 3,
+          "on": "lifts",
+          "kind": "why",
+          "title": "Why it works",
+          "text": "It lifts moisture before it dries into streaks.",
+          "dur": 4.4
+        },
+        {
+          "shot": 8,
+          "on": "completely",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "Plugging it back in before it is completely dry.",
+          "dur": 3.6
+        }
+      ],
+      "gags": [
+        {
+          "shot": 4,
+          "on": "look",
+          "pose": "point",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": []
+    },
+    "step-7": {
+      "ticks": [
+        {
+          "shot": 4,
+          "on": "vents",
+          "label": "A soft, dry brush"
+        }
+      ],
+      "facts": [],
+      "cards": [
+        {
+          "shot": 6,
+          "on": "push",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "Pushing anything into a vent.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [
+        {
+          "shot": 9,
+          "on": "monitor",
+          "pose": "party",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": []
+    },
+    "step-8": {
+      "ticks": [
+        {
+          "shot": 2,
+          "on": "reach",
+          "label": "The monitor's manual"
+        }
+      ],
+      "facts": [],
+      "cards": [
+        {
+          "shot": 7,
+          "on": "glass",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "Glass cleaner, ammonia, anything abrasive.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [
+        {
+          "shot": 4,
+          "on": "manuals",
+          "pose": "idea",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": []
+    },
+    "step-9": {
+      "ticks": [
+        {
+          "shot": 3,
+          "on": "fresh",
+          "label": "A fresh cloth"
+        }
+      ],
+      "facts": [],
+      "cards": [
+        {
+          "shot": 2,
+          "on": "dirty",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "A dirty or greasy cloth: it spreads the film.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [
+        {
+          "shot": 5,
+          "on": "Squeeze",
+          "pose": "idea",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": [
+        {
+          "shot": 7,
+          "on": "mark",
+          "name": "monitor-screen",
+          "mode": "wear",
+          "title": "Damage in the coating",
+          "dur": 4.8
+        }
+      ]
+    },
+    "step-10": {
+      "ticks": [
+        {
+          "shot": 3,
+          "on": "Blot",
+          "label": "A dry cloth"
+        }
+      ],
+      "facts": [],
+      "cards": [
+        {
+          "shot": 1,
+          "on": "inside",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "Turning the monitor on to test it.",
+          "dur": 4.4
+        },
+        {
+          "shot": 4,
+          "on": "speed",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "A hair dryer or a heater.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [
+        {
+          "shot": 5,
+          "on": "power",
+          "pose": "point",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": []
+    },
+    "step-11": {
+      "ticks": [
+        {
+          "shot": 3,
+          "on": "dry",
+          "label": "The dry cloth"
+        }
+      ],
+      "facts": [],
+      "cards": [
+        {
+          "shot": 2,
+          "on": "things",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "Touching the screen.",
+          "dur": 4.4
+        },
+        {
+          "shot": 5,
+          "on": "little",
+          "kind": "avoid",
+          "title": "Avoid",
+          "text": "Fabric softener on your cloths.",
+          "dur": 4.4
+        }
+      ],
+      "gags": [
+        {
+          "shot": 8,
+          "on": "clean",
+          "pose": "thumbs",
+          "side": "left",
+          "dur": 2.8
+        }
+      ],
+      "diagrams": []
+    }
+  },
+  "short": [
+    "1-2",
+    "3-3",
+    "4-6"
+  ]
+}

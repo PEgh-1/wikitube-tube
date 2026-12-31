@@ -1,0 +1,252 @@
+{
+  "$schema": "../episode.schema.json",
+  "id": "2026-12-24-clean-monitor-screen",
+  "date": "2026-12-24",
+  "slug": "clean-monitor-screen",
+  "category": "Tech",
+  "title": "How to Clean a Monitor Screen",
+  "hook": "Glass cleaner and a paper towel can leave a monitor streaky, and can even damage its coating. Cleaned right, it looks clear and even. Seven steps: power off, a dry wipe, a barely damp cloth. Stay for step four: the water goes on the cloth, never on the screen.",
+  "hookWords": [
+    "Clear",
+    "Seven steps",
+    "Dry wipe",
+    "Step four"
+  ],
+  "intro": "A monitor is not a window. Its front is a thin, delicate layer, often with an anti-glare coating. Pressure can leave a mark. Rough paper and harsh cleaners can damage that coating. Liquid can also run down behind the frame. So before you clean, turn the monitor off and unplug it.",
+  "youNeed": [
+    "Two microfiber cloths",
+    "A little distilled water",
+    "A small bowl",
+    "A soft, dry brush",
+    "Your monitor's manual"
+  ],
+  "youNeedNarration": "You'll need two clean microfiber cloths, a little distilled water, a small bowl, a soft, dry brush, and your monitor's manual. No glass cleaner, and no paper towels.",
+  "heroImageQuery": "clean computer monitor on desk",
+  "heroImagePrompt": "A clean black desktop computer monitor with thin bezels on a white desk in a bright home office, its screen switched off and plain black, a folded grey microfiber cloth beside it, soft daylight, photorealistic, no text, no logo",
+  "steps": [
+    {
+      "title": "Turn it off and unplug it",
+      "narration": "Step one. Turn the monitor off with its power button. Then unplug its power cord from the wall outlet. That protects you and the monitor if any moisture gets in. If the screen feels warm, let it cool down for a few minutes. A black screen helps you too. Dust and fingerprints stand out clearly against it. Clear the desk in front of the monitor, so you have room to work. When you need to steady the monitor, hold it by its frame, never by the screen. Next, the cloth.",
+      "tip": "Off, unplugged and cool",
+      "mistake": "Cleaning a screen that is still on",
+      "imageQuery": "turning off computer monitor",
+      "imagePrompt": "A hand unplugging the power cord of a black desktop monitor from a wall outlet Photorealistic photograph for a home how-to video. Bright home office, soft daylight. Adult hands, no face visible. The monitor screen is switched off and plain black. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
+    },
+    {
+      "title": "Choose a clean microfiber cloth",
+      "narration": "Step two. Pick a soft microfiber cloth, the kind made for glasses or screens. Check that it is clean and completely dry. Shake it out, and look at both sides in the light. One trapped grain of grit can scratch the screen. Fold the cloth into a flat pad. That gives you several fresh faces to work with. Leave paper towels and tissues out of this job. Their rough fibers can leave fine scratches and lint. An old T-shirt or a dish towel is no better.",
+      "tip": "Clean, dry and folded flat",
+      "mistake": "Grabbing a paper towel or a tissue",
+      "imageQuery": "microfiber cloth on desk",
+      "imagePrompt": "Hands folding a clean grey microfiber cloth into a flat pad in front of a black desktop monitor Photorealistic photograph for a home how-to video. Bright home office, soft daylight. Adult hands, no face visible. The monitor screen is switched off and plain black. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
+    },
+    {
+      "title": "Dust the screen with the dry cloth",
+      "narration": "Step three. Start dry, before any water comes near the screen. Lay the pad flat against a top corner. Wipe in long, straight lines, from one side to the other. Work your way down, one band at a time. Let the cloth do the work, with barely any pressure. Pressing can leave marks, and it can damage the panel. When one face looks dusty, turn the pad to a clean one. For dust in the corners, use a folded edge of the cloth. Often, this dry pass is all a monitor needs. If fingerprints remain, it is time for water.",
+      "tip": "Long straight lines, no pressure",
+      "mistake": "Pressing on the screen to rub off dust",
+      "imageQuery": "wiping monitor with microfiber cloth",
+      "imagePrompt": "A hand wiping the black screen of a desktop monitor with a dry grey microfiber cloth in a straight line Photorealistic photograph for a home how-to video. Bright home office, soft daylight. Adult hands, no face visible. The monitor screen is switched off and plain black. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
+    },
+    {
+      "title": "Dampen the cloth, never the screen",
+      "narration": "Step four. Take your second microfiber cloth and the distilled water. Distilled water has had its minerals removed, so it is less likely to leave spots. Never spray or pour anything onto the screen itself. A single drop can run down the panel and slip inside the bottom frame. So the water goes on the cloth, well away from the monitor. Dip one corner of the cloth into the bowl. Then squeeze that corner hard. It should feel barely damp. If you can squeeze out a drop, it is still too wet.",
+      "tip": "Barely damp, never dripping",
+      "mistake": "Spraying liquid straight onto the screen",
+      "imageQuery": "damp microfiber cloth bowl of water",
+      "imagePrompt": "A hand dipping one corner of a blue microfiber cloth into a small white bowl of water on a white desk, away from a black desktop monitor Photorealistic photograph for a home how-to video. Bright home office, soft daylight. Adult hands, no face visible. The monitor screen is switched off and plain black. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
+    },
+    {
+      "title": "Wipe smudges with light strokes",
+      "narration": "Step five. Wipe the screen with the damp corner, in the same straight lines. Go from top to bottom, and overlap each pass a little. Keep your touch as light as it was with the dry cloth. On a stubborn fingerprint, don't scrub. Pass over it a few more times, and let the moisture loosen it. Never scrape a mark with a fingernail or any tool. Go gently near the edges, so no moisture creeps under the frame. If the cloth dries out, dampen it again, away from the monitor. Now dry the screen, before streaks can set.",
+      "tip": "Light passes, top to bottom",
+      "mistake": "Scrubbing or scraping a stubborn mark",
+      "imageQuery": "cleaning fingerprints monitor screen",
+      "imagePrompt": "A hand gently wiping a fingerprint off the black screen of a desktop monitor with a barely damp blue microfiber cloth Photorealistic photograph for a home how-to video. Bright home office, soft daylight. Adult hands, no face visible. The monitor screen is switched off and plain black. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
+    },
+    {
+      "title": "Dry it and check for streaks",
+      "narration": "Step six. Pick up the dry cloth again, and turn it to a clean face. Follow the same path, with long, light strokes. This lifts the last moisture before it can dry into streaks. Now look across the screen from the side, toward the light. Streaks and missed spots show up best at an angle. If you find one, go over just that area, damp, then dry. Then leave the monitor alone for a few minutes. It must be completely dry before you plug it back in.",
+      "tip": "Dry, then look from the side",
+      "mistake": "Plugging it in while it is still damp",
+      "imageQuery": "drying monitor screen microfiber",
+      "imagePrompt": "A hand drying the black screen of a desktop monitor with a dry grey microfiber cloth, daylight from a window at the side Photorealistic photograph for a home how-to video. Bright home office, soft daylight. Adult hands, no face visible. The monitor screen is switched off and plain black. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
+    },
+    {
+      "title": "Clean the frame, stand and vents",
+      "narration": "Step seven. The frame, the stand and the back collect dust too. Wipe the frame and the stand with the barely damp cloth. Keep it away from the buttons and the ports. Then dust the vents on the back with a soft, dry brush. Sweep the dust outward, away from the openings. Never push anything into a vent, and keep all liquid away from it. Wipe the unplugged cables with the dry cloth. When everything is dry, plug the power cord back in. Turn the monitor on, and enjoy a clear screen.",
+      "tip": "Damp for the frame, dry for the vents",
+      "mistake": "Letting liquid reach the vents or ports",
+      "imageQuery": "dusting back of monitor vents brush",
+      "imagePrompt": "A hand dusting the vents on the back of a black desktop monitor with a soft dry brush Photorealistic photograph for a home how-to video. Bright home office, soft daylight. Adult hands, no face visible. The monitor screen is switched off and plain black. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
+    }
+  ],
+  "bonus": [
+    {
+      "label": "STUBBORN SPOTS",
+      "title": "Check the manual first",
+      "narration": "Some marks resist plain water, such as a greasy splash. Before you reach for any product, open your monitor's manual. The manufacturer lists what is safe for that exact screen. Some manuals allow a mild cleaner or an alcohol wipe, and others forbid them. If the manual is lost, look up your model on the maker's website. When in doubt, stay with distilled water and patience. Skip glass cleaner, ammonia, and anything abrasive. And whatever you use goes on the cloth, never on the screen.",
+      "tip": "The manual decides, not the label",
+      "imageQuery": "open user manual on desk",
+      "imagePrompt": "Hands holding an open plain user manual booklet in front of a black desktop monitor Photorealistic photograph for a home how-to video. Bright home office, soft daylight. Adult hands, no face visible. The monitor screen is switched off and plain black. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
+    },
+    {
+      "label": "NOT WORKING?",
+      "title": "Fix streaks that stay",
+      "narration": "If streaks stay, the cloth is often the cause. A dirty or greasy cloth only spreads the film around. Switch to a fresh one, and try again. A cloth that is too wet leaves trails as it dries. Squeeze it harder, and dry the screen sooner. Tap water can leave pale mineral spots, so stay with distilled. If a mark never changes, it may be damage in the coating itself. More rubbing will not fix that, so stop there.",
+      "tip": "Fresh cloth, less water",
+      "imageQuery": "streaks on monitor screen",
+      "imagePrompt": "A fingertip pointing at faint streaks on the black screen of a desktop monitor lit from the side Photorealistic photograph for a home how-to video. Bright home office, soft daylight. Adult hands, no face visible. The monitor screen is switched off and plain black. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
+    },
+    {
+      "label": "LIQUID INSIDE?",
+      "title": "If liquid gets into the frame",
+      "narration": "If liquid does run inside the frame, don't turn the monitor on to test it. Leave it unplugged. Blot the outside with a dry cloth. Don't try to speed things up with a hair dryer or a heater. Before you power it up again, check the manual or contact the manufacturer's support. They can tell you what is safe for your model. And if dark patches or lines appear on the picture later, have the monitor serviced.",
+      "tip": "Unplugged until you get advice",
+      "imageQuery": "unplugged computer monitor desk",
+      "imagePrompt": "A black desktop monitor on a white desk with its power cord lying unplugged beside it, a hand blotting the lower frame with a dry cloth Photorealistic photograph for a home how-to video. Bright home office, soft daylight. Adult hands, no face visible. The monitor screen is switched off and plain black. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
+    },
+    {
+      "label": "KEEP IT CLEAN",
+      "title": "Keep the screen clean for longer",
+      "narration": "A few habits keep the screen clean for longer. Point at things on the screen without touching it. Dust it with the dry cloth whenever you notice a film. Save the damp cloth for real smudges. Wash your cloths with a little mild soap, and skip the fabric softener. Let them air-dry, then store them somewhere clean. Keep food and drinks at a distance from the monitor. A clean cloth within reach makes all of this easy.",
+      "tip": "Dry dusting first, damp only for smudges",
+      "imageQuery": "microfiber cloth beside monitor",
+      "imagePrompt": "A folded grey microfiber cloth kept on a white desk beside a clean black desktop monitor Photorealistic photograph for a home how-to video. Bright home office, soft daylight. Adult hands, no face visible. The monitor screen is switched off and plain black. 16:9 landscape format. No text, no letters, no logos, no watermark.",
+      "media": "photo"
+    }
+  ],
+  "mistakesToAvoid": {
+    "narration": "Here are three mistakes to avoid. First, spraying liquid straight onto the screen. It can run down and get inside the frame. Second, reaching for glass cleaner or paper towels. Harsh chemicals such as ammonia can damage the coating, and paper can scratch it. And third, pressing hard on a stubborn spot. Pressure can damage the panel, so stay gentle.",
+    "items": [
+      "Spraying liquid onto the screen",
+      "Glass cleaner or paper towels",
+      "Pressing hard on a spot"
+    ]
+  },
+  "recap": {
+    "narration": "Let's recap. Turn the monitor off and unplug it. Choose a clean microfiber cloth. Dust the screen dry. Dampen the cloth, never the screen. Wipe smudges with light strokes. Dry the screen, and check it from the side. And clean the frame, the stand and the vents. Seven steps for a clear screen. Bonus sections cover stubborn spots, streaks, liquid inside, and everyday habits.",
+    "items": [
+      "Turn it off and unplug it",
+      "Choose a clean microfiber cloth",
+      "Dust the screen dry",
+      "Dampen the cloth only",
+      "Wipe with light strokes",
+      "Dry it and check for streaks",
+      "Clean the frame, stand and vents"
+    ]
+  },
+  "outro": "That's how you clean a monitor screen without streaks or damage. If your screen looks clear now, subscribe to WikiTube, because we publish new how-tos every week. Tell us in the comments which device you would like us to clean next, and what you would like us to explain after that. See you in the next one.",
+  "metadata": {
+    "title": "How to Clean a Monitor Screen Without Streaks or Damage (Never Spray It)",
+    "description": "How to clean a monitor screen without streaks and without damaging its coating. In this step-by-step video for beginners you'll learn a safe routine in seven steps for a desktop computer monitor: how to turn it off and unplug it, how to choose a clean microfiber cloth, how to dust the screen dry, how to dampen the cloth and never the screen, how to wipe fingerprints with light strokes, how to dry the screen and check it for streaks, and how to clean the frame, the stand and the vents.\n\nQuick guide: turn the monitor off, unplug it and let it cool. Start with a clean, dry microfiber cloth, in long straight lines, with barely any pressure. If fingerprints remain, dip one corner of a second cloth in distilled water and squeeze it until it is barely damp. Never spray or pour liquid onto the screen. Wipe gently, dry with the dry cloth, look at the screen from the side, and let it dry completely before you plug it back in.\n\nYou'll also learn what to do with stubborn spots (check your monitor's manual before you use any product), how to fix streaks that stay, what to do if liquid gets inside the frame, and which habits keep the screen clean for longer. Skip glass cleaner, ammonia, paper towels and pressure.\n\nYou'll need: two clean microfiber cloths, a little distilled water, a small bowl, a soft, dry brush and your monitor's manual.\n\nWikiTube publishes new step-by-step how-to videos every week. Subscribe so you don't miss the next one.",
+    "tags": [
+      "how to clean monitor",
+      "how to clean a monitor screen",
+      "how to clean computer screen",
+      "clean monitor screen",
+      "how to clean a computer monitor",
+      "monitor cleaning",
+      "clean screen without streaks",
+      "how to clean pc monitor",
+      "microfiber cloth",
+      "anti-glare screen cleaning",
+      "how to clean lcd screen",
+      "desk setup cleaning",
+      "tech tips",
+      "how to",
+      "wikitube"
+    ],
+    "thumbnailTitle": "Clean your monitor the RIGHT way",
+    "chapters": "auto",
+    "localizations": {
+      "es": {
+        "title": "Cómo limpiar la pantalla de un monitor sin rayas ni daños (nunca la rocíes)",
+        "description": "Cómo limpiar la pantalla de un monitor de ordenador sin dejar rayas y sin dañar su recubrimiento. En este vídeo paso a paso para principiantes verás una rutina segura en siete pasos: apagar y desenchufar el monitor, elegir un paño de microfibra limpio, quitar el polvo en seco, humedecer el paño y nunca la pantalla, limpiar las huellas con pasadas suaves, secar y revisar a contraluz, y limpiar el marco, el pie y las rejillas.\n\nResumen: apaga el monitor, desenchúfalo y deja que se enfríe. Empieza con un paño de microfibra limpio y seco, en líneas rectas y casi sin presión. Si quedan huellas, moja una esquina de un segundo paño en agua destilada y escúrrela hasta que esté apenas húmeda. Nunca rocíes ni viertas líquido sobre la pantalla. Seca con el paño seco y deja que se seque del todo antes de enchufarlo.\n\nTambién verás qué hacer con las manchas rebeldes (consulta el manual del fabricante antes de usar cualquier producto), cómo quitar las rayas que no se van y qué hacer si entra líquido en el marco. Evita el limpiacristales, el amoniaco, el papel de cocina y la presión.\n\nWikiTube publica nuevos tutoriales cada semana. Suscríbete para no perderte el siguiente."
+      },
+      "pt": {
+        "title": "Como limpar a tela do monitor sem manchas nem danos (nunca borrife nela)",
+        "description": "Como limpar a tela de um monitor de computador sem deixar marcas e sem danificar o revestimento. Neste vídeo passo a passo para iniciantes você aprende uma rotina segura em sete etapas: desligar e tirar o monitor da tomada, escolher um pano de microfibra limpo, tirar o pó a seco, umedecer o pano e nunca a tela, limpar as marcas de dedo com passadas leves, secar e conferir contra a luz, e limpar a moldura, a base e as saídas de ar.\n\nResumo: desligue o monitor, tire da tomada e deixe esfriar. Comece com um pano de microfibra limpo e seco, em linhas retas e quase sem pressão. Se ainda houver marcas, molhe uma ponta de um segundo pano em água destilada e torça até ficar apenas úmida. Nunca borrife nem derrame líquido na tela. Seque com o pano seco e espere secar por completo antes de ligar na tomada.\n\nVocê também vai ver o que fazer com manchas difíceis (consulte o manual do fabricante antes de usar qualquer produto), como resolver marcas que não saem e o que fazer se entrar líquido na moldura. Evite limpa-vidros, amoníaco, papel-toalha e pressão.\n\nO WikiTube publica novos tutoriais toda semana. Inscreva-se para não perder o próximo."
+      },
+      "fr": {
+        "title": "Comment nettoyer un écran d'ordinateur sans traces ni dégâts (ne le vaporisez jamais)",
+        "description": "Comment nettoyer l'écran d'un moniteur d'ordinateur sans laisser de traces et sans abîmer son revêtement. Dans cette vidéo pas à pas pour débutants, une routine sûre en sept étapes : éteindre et débrancher l'écran, choisir un chiffon microfibre propre, dépoussiérer à sec, humidifier le chiffon et jamais l'écran, essuyer les traces de doigts sans appuyer, sécher et vérifier à contre-jour, puis nettoyer le cadre, le pied et les aérations.\n\nEn bref : éteignez l'écran, débranchez-le et laissez-le refroidir. Commencez avec un chiffon microfibre propre et sec, en lignes droites, presque sans pression. S'il reste des traces, trempez un coin d'un second chiffon dans de l'eau distillée et essorez-le jusqu'à ce qu'il soit à peine humide. Ne vaporisez et ne versez jamais de liquide sur l'écran. Séchez avec le chiffon sec et attendez qu'il soit complètement sec avant de le rebrancher.\n\nVous verrez aussi que faire des taches tenaces (consultez la notice du fabricant avant tout produit), comment faire partir les traces qui restent et que faire si du liquide entre dans le cadre. Pas de produit à vitres, d'ammoniaque, d'essuie-tout ni de pression.\n\nWikiTube publie de nouveaux tutoriels chaque semaine. Abonnez-vous pour ne pas manquer le prochain."
+      },
+      "de": {
+        "title": "Monitor reinigen ohne Streifen und Schäden (niemals direkt besprühen)",
+        "description": "So reinigst du einen Computermonitor, ohne Streifen zu hinterlassen und ohne die Beschichtung zu beschädigen. Dieses Video für Einsteiger zeigt Schritt für Schritt eine sichere Routine in sieben Schritten: Monitor ausschalten und Netzstecker ziehen, ein sauberes Mikrofasertuch wählen, trocken abstauben, das Tuch anfeuchten und niemals den Bildschirm, Fingerabdrücke mit leichten Zügen abwischen, trocknen und im Seitenlicht prüfen sowie Rahmen, Standfuß und Lüftungsschlitze reinigen.\n\nKurz gesagt: Monitor ausschalten, Stecker ziehen und abkühlen lassen. Mit einem sauberen, trockenen Mikrofasertuch in geraden Bahnen und fast ohne Druck beginnen. Bleiben Fingerabdrücke, eine Ecke eines zweiten Tuchs in destilliertes Wasser tauchen und ausdrücken, bis sie nur noch leicht feucht ist. Niemals Flüssigkeit auf den Bildschirm sprühen oder gießen. Mit dem trockenen Tuch nachwischen und vollständig trocknen lassen, bevor der Stecker wieder eingesteckt wird.\n\nAußerdem: hartnäckige Flecken (vor jedem Mittel in die Anleitung des Herstellers schauen), Streifen, die bleiben, und was zu tun ist, wenn Flüssigkeit in den Rahmen läuft. Kein Glasreiniger, kein Ammoniak, kein Küchenpapier, kein Druck.\n\nWikiTube veröffentlicht jede Woche neue Anleitungen. Abonniere, um die nächste nicht zu verpassen."
+      },
+      "hi": {
+        "title": "मॉनिटर स्क्रीन बिना धारियों और नुकसान के कैसे साफ़ करें (उस पर स्प्रे न करें)",
+        "description": "कंप्यूटर मॉनिटर की स्क्रीन को बिना धारियाँ छोड़े और उसकी कोटिंग को नुकसान पहुँचाए बिना साफ़ करने का तरीका। शुरुआती लोगों के लिए इस वीडियो में सात आसान चरण हैं: मॉनिटर बंद करके प्लग निकालना, साफ़ माइक्रोफ़ाइबर कपड़ा चुनना, सूखे कपड़े से धूल हटाना, कपड़े को गीला करना और स्क्रीन को कभी नहीं, हल्के हाथ से उँगलियों के निशान पोंछना, सुखाना और तिरछी रोशनी में जाँचना, और फ्रेम, स्टैंड व वेंट साफ़ करना।\n\nसंक्षेप में: मॉनिटर बंद करें, प्लग निकालें और ठंडा होने दें। पहले साफ़, सूखे माइक्रोफ़ाइबर कपड़े से सीधी रेखाओं में, लगभग बिना दबाव के पोंछें। निशान रह जाएँ तो दूसरे कपड़े का एक कोना डिस्टिल्ड पानी में डुबोकर अच्छी तरह निचोड़ें। स्क्रीन पर कभी भी तरल न छिड़कें और न डालें। सूखे कपड़े से सुखाएँ और दोबारा प्लग लगाने से पहले पूरी तरह सूखने दें।\n\nसाथ ही: ज़िद्दी दाग (कोई भी उत्पाद इस्तेमाल करने से पहले निर्माता की मैनुअल देखें), बची हुई धारियाँ, और फ्रेम में तरल चले जाने पर क्या करें। ग्लास क्लीनर, अमोनिया, पेपर टॉवल और दबाव से बचें।\n\nWikiTube हर हफ्ते नए वीडियो लाता है। अगला वीडियो न चूकें, सब्सक्राइब करें।"
+      },
+      "it": {
+        "title": "Come pulire lo schermo del monitor senza aloni né danni (mai spruzzarlo)",
+        "description": "Come pulire lo schermo di un monitor per computer senza lasciare aloni e senza rovinarne il rivestimento. In questo video passo passo per principianti trovi una routine sicura in sette passaggi: spegnere e scollegare il monitor, scegliere un panno in microfibra pulito, togliere la polvere a secco, inumidire il panno e mai lo schermo, eliminare le impronte con passate leggere, asciugare e controllare in controluce, pulire la cornice, il piedistallo e le prese d'aria.\n\nIn breve: spegni il monitor, stacca la spina e lascialo raffreddare. Inizia con un panno in microfibra pulito e asciutto, con passate dritte e quasi senza pressione. Se restano impronte, immergi un angolo di un secondo panno in acqua distillata e strizzalo finché è appena umido. Non spruzzare e non versare mai liquidi sullo schermo. Asciuga con il panno asciutto e aspetta che sia completamente asciutto prima di ricollegarlo.\n\nVedrai anche cosa fare con le macchie ostinate (consulta il manuale del produttore prima di usare qualsiasi prodotto), come eliminare gli aloni che restano e cosa fare se entra del liquido nella cornice. Niente detergente per vetri, ammoniaca, carta da cucina o pressione.\n\nWikiTube pubblica nuovi tutorial ogni settimana. Iscriviti per non perdere il prossimo."
+      },
+      "ja": {
+        "title": "モニター画面を拭き跡も傷もなく掃除する方法（直接スプレーしない）",
+        "description": "パソコン用モニターの画面を、拭き跡を残さず、コーティングを傷めずに掃除する方法です。初心者向けに安全な手順を7ステップで紹介します。電源を切ってプラグを抜く、清潔なマイクロファイバークロスを選ぶ、乾いたクロスでほこりを取る、画面ではなくクロスを湿らせる、指紋を軽い力で拭く、乾拭きして斜めから確認する、フレーム・スタンド・通気口を掃除する、の順です。\n\nまとめ：モニターの電源を切り、プラグを抜いて冷まします。まず清潔で乾いたマイクロファイバークロスで、まっすぐに、ほとんど力を入れずに拭きます。指紋が残る場合は、2枚目のクロスの角を精製水に浸し、固く絞ってから拭きます。画面に液体を直接スプレーしたり、かけたりしないでください。乾いたクロスで仕上げ、完全に乾いてからプラグを差します。\n\n落ちにくい汚れ（製品を使う前にメーカーの取扱説明書を確認）、消えない拭き跡、フレームに液体が入ったときの対処も紹介します。ガラスクリーナー、アンモニア、ペーパータオル、強い力は避けてください。\n\nWikiTubeは毎週新しいハウツー動画を公開しています。チャンネル登録をお願いします。"
+      },
+      "id": {
+        "title": "Cara Membersihkan Layar Monitor Tanpa Bekas dan Tanpa Merusak (Jangan Disemprot)",
+        "description": "Cara membersihkan layar monitor komputer tanpa meninggalkan bekas dan tanpa merusak lapisannya. Video langkah demi langkah untuk pemula ini menunjukkan rutinitas aman dalam tujuh langkah: matikan monitor dan cabut kabelnya, pilih kain mikrofiber yang bersih, bersihkan debu dengan kain kering, basahi kainnya dan jangan pernah layarnya, usap sidik jari dengan sapuan ringan, keringkan lalu periksa dari samping, dan bersihkan bingkai, dudukan, serta ventilasi.\n\nRingkasan: matikan monitor, cabut kabel daya, dan biarkan dingin. Mulailah dengan kain mikrofiber yang bersih dan kering, dengan sapuan lurus dan hampir tanpa tekanan. Jika sidik jari masih ada, celupkan satu sudut kain kedua ke air suling lalu peras sampai hanya sedikit lembap. Jangan pernah menyemprot atau menuangkan cairan ke layar. Keringkan dengan kain kering dan tunggu sampai benar-benar kering sebelum kabel dipasang lagi.\n\nAda juga cara menangani noda membandel (periksa buku panduan pabrikan sebelum memakai produk apa pun), bekas usapan yang tidak hilang, dan apa yang harus dilakukan jika cairan masuk ke bingkai. Hindari pembersih kaca, amonia, tisu dapur, dan tekanan.\n\nWikiTube merilis tutorial baru setiap minggu. Subscribe supaya tidak ketinggalan."
+      }
+    }
+  },
+  "short": {
+    "title": "Stop spraying your monitor screen #shorts",
+    "description": "Liquid sprayed on a monitor can run down and get inside the frame. Turn it off, dust it dry, then use a barely damp microfiber cloth. Full 7-step guide on the channel. #monitor #cleaning #howto",
+    "hook": "Stop spraying cleaner on your monitor. It can run inside.",
+    "punch": "Stop spraying",
+    "hookShot": "mistake-1",
+    "steps": [
+      {
+        "title": "Turn it off",
+        "narration": "One. Turn it off and unplug it."
+      },
+      {
+        "title": "Dust it dry",
+        "narration": "Two. Dust it with a clean, dry microfiber cloth."
+      },
+      {
+        "title": "Dampen the cloth",
+        "narration": "Three. For smudges, dampen the cloth, never the screen."
+      }
+    ],
+    "cta": "Full guide on the channel."
+  },
+  "short2": {
+    "kind": "mistake",
+    "title": "Don't use paper towels on your monitor #shorts",
+    "description": "Rough paper fibers can leave fine scratches and lint on a monitor. Use a clean, dry microfiber cloth with barely any pressure. Full 7-step guide on the channel. #monitor #cleaning #howto",
+    "headline": "Don't use paper towels",
+    "hook": "Don't wipe your monitor with a paper towel.",
+    "shot": "short2-hook.jpg",
+    "beats": [
+      {
+        "label": "Why it fails",
+        "title": "Rough fibers scratch",
+        "narration": "Its rough fibers can leave fine scratches and lint.",
+        "shot": "2-8"
+      },
+      {
+        "label": "Do this instead",
+        "title": "Clean microfiber cloth",
+        "narration": "Use a clean microfiber cloth, with barely any pressure.",
+        "shot": "3-5"
+      }
+    ],
+    "cta": "The full seven-step guide is on the channel."
+  }
+}

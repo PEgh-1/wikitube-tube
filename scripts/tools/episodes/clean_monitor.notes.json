@@ -1,0 +1,440 @@
+{
+ "extras": {
+  "intro": {
+   "pose": "chef",
+   "diagram": "monitor-screen",
+   "title": "Why a screen marks easily",
+   "mode": "layers",
+   "chips": [
+    {
+     "on": "delicate",
+     "label": "A delicate layer",
+     "mode": "layers"
+    },
+    {
+     "on": "coating",
+     "label": "Anti-glare coating"
+    },
+    {
+     "on": "Pressure",
+     "label": "No pressure",
+     "mode": "press"
+    },
+    {
+     "on": "paper",
+     "label": "Nothing rough or harsh",
+     "mode": "wear"
+    },
+    {
+     "on": "Liquid",
+     "label": "No liquid in the frame",
+     "mode": "drip"
+    }
+   ],
+   "gags": []
+  },
+  "step-1": {
+   "ticks": [
+    {
+     "shot": 2,
+     "on": "unplug",
+     "label": "Power cord out"
+    }
+   ],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 3,
+     "on": "protects",
+     "kind": "why",
+     "title": "Why it works",
+     "text": "It protects you and the monitor from moisture.",
+     "dur": 4.4
+    },
+    {
+     "shot": 8,
+     "on": "steady",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Holding the monitor by its screen.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 5,
+     "on": "black",
+     "pose": "idea",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": []
+  },
+  "step-2": {
+   "ticks": [
+    {
+     "shot": 1,
+     "on": "soft",
+     "label": "A microfiber cloth"
+    }
+   ],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 7,
+     "on": "paper",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Paper towels and tissues.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 6,
+     "on": "gives",
+     "pose": "thumbs",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": [
+    {
+     "shot": 4,
+     "on": "trapped",
+     "name": "monitor-screen",
+     "mode": "wear",
+     "title": "Grit can scratch the screen",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-3": {
+   "ticks": [
+    {
+     "shot": 2,
+     "on": "pad",
+     "label": "The dry cloth"
+    }
+   ],
+   "facts": [],
+   "cards": [],
+   "gags": [
+    {
+     "shot": 9,
+     "on": "dry",
+     "pose": "thumbs",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": [
+    {
+     "shot": 6,
+     "on": "Pressing",
+     "name": "monitor-screen",
+     "mode": "press",
+     "title": "Pressing can damage the panel",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-4": {
+   "ticks": [
+    {
+     "shot": 1,
+     "on": "second",
+     "label": "Distilled water"
+    }
+   ],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 2,
+     "on": "minerals",
+     "kind": "why",
+     "title": "Why it works",
+     "text": "Distilled water is less likely to leave spots.",
+     "dur": 4.4
+    },
+    {
+     "shot": 9,
+     "on": "squeeze",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "A cloth that is still too wet.",
+     "dur": 3.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 7,
+     "on": "squeeze",
+     "pose": "idea",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": [
+    {
+     "shot": 4,
+     "on": "drop",
+     "name": "monitor-screen",
+     "mode": "drip",
+     "title": "A drop can slip inside the frame",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-5": {
+   "ticks": [
+    {
+     "shot": 1,
+     "on": "damp",
+     "label": "The damp corner"
+    }
+   ],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 6,
+     "on": "scrape",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Scraping a mark with a fingernail or a tool.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 4,
+     "on": "stubborn",
+     "pose": "no",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": []
+  },
+  "step-6": {
+   "ticks": [
+    {
+     "shot": 1,
+     "on": "dry",
+     "label": "The dry cloth again"
+    }
+   ],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 3,
+     "on": "lifts",
+     "kind": "why",
+     "title": "Why it works",
+     "text": "It lifts moisture before it dries into streaks.",
+     "dur": 4.4
+    },
+    {
+     "shot": 8,
+     "on": "completely",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Plugging it back in before it is completely dry.",
+     "dur": 3.6
+    }
+   ],
+   "gags": [
+    {
+     "shot": 4,
+     "on": "look",
+     "pose": "point",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": []
+  },
+  "step-7": {
+   "ticks": [
+    {
+     "shot": 4,
+     "on": "vents",
+     "label": "A soft, dry brush"
+    }
+   ],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 6,
+     "on": "push",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Pushing anything into a vent.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 9,
+     "on": "monitor",
+     "pose": "party",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": []
+  },
+  "step-8": {
+   "ticks": [
+    {
+     "shot": 2,
+     "on": "reach",
+     "label": "The monitor's manual"
+    }
+   ],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 7,
+     "on": "glass",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Glass cleaner, ammonia, anything abrasive.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 4,
+     "on": "manuals",
+     "pose": "idea",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": []
+  },
+  "step-9": {
+   "ticks": [
+    {
+     "shot": 3,
+     "on": "fresh",
+     "label": "A fresh cloth"
+    }
+   ],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 2,
+     "on": "dirty",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "A dirty or greasy cloth: it spreads the film.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 5,
+     "on": "Squeeze",
+     "pose": "idea",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": [
+    {
+     "shot": 7,
+     "on": "mark",
+     "name": "monitor-screen",
+     "mode": "wear",
+     "title": "Damage in the coating",
+     "dur": 4.8
+    }
+   ]
+  },
+  "step-10": {
+   "ticks": [
+    {
+     "shot": 3,
+     "on": "Blot",
+     "label": "A dry cloth"
+    }
+   ],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 1,
+     "on": "inside",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Turning the monitor on to test it.",
+     "dur": 4.4
+    },
+    {
+     "shot": 4,
+     "on": "speed",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "A hair dryer or a heater.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 5,
+     "on": "power",
+     "pose": "point",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": []
+  },
+  "step-11": {
+   "ticks": [
+    {
+     "shot": 3,
+     "on": "dry",
+     "label": "The dry cloth"
+    }
+   ],
+   "facts": [],
+   "cards": [
+    {
+     "shot": 2,
+     "on": "things",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Touching the screen.",
+     "dur": 4.4
+    },
+    {
+     "shot": 5,
+     "on": "little",
+     "kind": "avoid",
+     "title": "Avoid",
+     "text": "Fabric softener on your cloths.",
+     "dur": 4.4
+    }
+   ],
+   "gags": [
+    {
+     "shot": 8,
+     "on": "clean",
+     "pose": "thumbs",
+     "side": "left",
+     "dur": 2.8
+    }
+   ],
+   "diagrams": []
+  }
+ },
+ "shots": {},
+ "short": [
+  "1-2",
+  "3-3",
+  "4-6"
+ ]
+}

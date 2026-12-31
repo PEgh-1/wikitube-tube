@@ -1,0 +1,365 @@
+{
+  "kind": "short",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "totalSec": 19,
+  "durationInFrames": 570,
+  "scenes": [
+    {
+      "type": "short-hook",
+      "title": "How to Clean a Monitor Screen",
+      "punch": "Stop spraying",
+      "image": {
+        "key": "mistake-1",
+        "kind": "photo",
+        "width": 1920,
+        "height": 1080,
+        "provider": "gemini-web",
+        "file": "assets/2026-12-24-clean-monitor-screen/images/mistake-1.jpg",
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "start": 0,
+      "duration": 4.033333333333333,
+      "segments": [
+        {
+          "id": "short-hook",
+          "file": "assets/2026-12-24-clean-monitor-screen/audio/short-hook.mp3",
+          "at": 0,
+          "duration": 3.668753,
+          "words": [
+            {
+              "w": "Stop",
+              "s": 0,
+              "e": 0.302
+            },
+            {
+              "w": "spraying",
+              "s": 0.372,
+              "e": 0.778
+            },
+            {
+              "w": "cleaner",
+              "s": 0.824,
+              "e": 1.161
+            },
+            {
+              "w": "on",
+              "s": 1.219,
+              "e": 1.289
+            },
+            {
+              "w": "your",
+              "s": 1.323,
+              "e": 1.428
+            },
+            {
+              "w": "monitor.",
+              "s": 1.463,
+              "e": 1.939
+            },
+            {
+              "w": "It",
+              "s": 2.322,
+              "e": 2.461
+            },
+            {
+              "w": "can",
+              "s": 2.508,
+              "e": 2.624
+            },
+            {
+              "w": "run",
+              "s": 2.682,
+              "e": 2.844
+            },
+            {
+              "w": "inside.",
+              "s": 2.902,
+              "e": 3.669
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "short-step",
+      "index": 1,
+      "total": 3,
+      "title": "Turn it off",
+      "image": {
+        "key": "step-1",
+        "query": "turning off computer monitor",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand pulling a black power plug out of a white wall outlet near the floor, the cable leading up toward the white desk where a black desktop computer monitor on its stand, its screen switched off and plain black stands, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "assets/2026-12-24-clean-monitor-screen/images/step-1-2.jpg",
+        "kind": "photo",
+        "width": 1920,
+        "height": 1080,
+        "provider": "gemini-web",
+        "credit": null,
+        "text": "Then unplug its power cord from the wall outlet.",
+        "wordStart": 10,
+        "focus": null,
+        "notes": null,
+        "fx": null,
+        "punchOn": null,
+        "compareFile": null,
+        "compareLabels": null
+      },
+      "start": 4.033333333333333,
+      "duration": 3,
+      "segments": [
+        {
+          "id": "short-step-1",
+          "file": "assets/2026-12-24-clean-monitor-screen/audio/short-step-1.mp3",
+          "at": 4.033333333333333,
+          "duration": 2.647075,
+          "words": [
+            {
+              "w": "One.",
+              "s": 0,
+              "e": 0.36
+            },
+            {
+              "w": "Turn",
+              "s": 0.743,
+              "e": 0.975
+            },
+            {
+              "w": "it",
+              "s": 1.022,
+              "e": 1.092
+            },
+            {
+              "w": "off",
+              "s": 1.15,
+              "e": 1.37
+            },
+            {
+              "w": "and",
+              "s": 1.544,
+              "e": 1.719
+            },
+            {
+              "w": "unplug",
+              "s": 1.811,
+              "e": 2.195
+            },
+            {
+              "w": "it.",
+              "s": 2.253,
+              "e": 2.647
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "short-step",
+      "index": 2,
+      "total": 3,
+      "title": "Dust it dry",
+      "image": {
+        "key": "step-3",
+        "query": "wiping monitor with microfiber cloth",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand wiping the black screen of a black desktop computer monitor on its stand, its screen switched off and plain black with a folded light grey microfiber pad in one long straight horizontal line, a clean dust-free band left behind it on the dusty screen. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "assets/2026-12-24-clean-monitor-screen/images/step-3-3.jpg",
+        "kind": "photo",
+        "width": 1920,
+        "height": 1080,
+        "provider": "gemini-web",
+        "credit": null,
+        "text": "Wipe in long, straight lines, from one side to the other.",
+        "wordStart": 19,
+        "focus": null,
+        "notes": null,
+        "fx": null,
+        "punchOn": null,
+        "compareFile": null,
+        "compareLabels": null
+      },
+      "start": 7.033333333333333,
+      "duration": 4.566666666666666,
+      "segments": [
+        {
+          "id": "short-step-2",
+          "file": "assets/2026-12-24-clean-monitor-screen/audio/short-step-2.mp3",
+          "at": 7.033333333333333,
+          "duration": 4.226032,
+          "words": [
+            {
+              "w": "Two.",
+              "s": 0,
+              "e": 0.488
+            },
+            {
+              "w": "Dust",
+              "s": 0.998,
+              "e": 1.335
+            },
+            {
+              "w": "it",
+              "s": 1.393,
+              "e": 1.497
+            },
+            {
+              "w": "with",
+              "s": 1.555,
+              "e": 1.706
+            },
+            {
+              "w": "a",
+              "s": 1.741,
+              "e": 1.764
+            },
+            {
+              "w": "clean,",
+              "s": 1.834,
+              "e": 2.252
+            },
+            {
+              "w": "dry",
+              "s": 2.287,
+              "e": 2.612
+            },
+            {
+              "w": "microfiber",
+              "s": 2.728,
+              "e": 3.436
+            },
+            {
+              "w": "cloth.",
+              "s": 3.494,
+              "e": 4.226
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "short-step",
+      "index": 3,
+      "total": 3,
+      "title": "Dampen the cloth",
+      "image": {
+        "key": "step-4",
+        "query": "damp microfiber cloth bowl of water",
+        "prompt": "In a bright home office with a white desk, a pale wall, a small green plant and a window on the left: a hand dipping one corner of a blue microfiber cloth into a small white ceramic bowl of clear water on the white desk, close-up. Photorealistic photograph for a practical home how-to video, soft natural daylight. Adult hands, rolled-up sleeves of a sage green cotton shirt, only hands and forearms in the frame, no head, no face, no reflection of a person in the screen. The computer monitor is plain black with thin bezels, no brand and no logo, and its screen is always switched off and plain black with nothing displayed, unless a plain solid color with no text is described. Plain objects with no brand and no label. 16:9 landscape format. No text, no letters, no numbers, no brand names, no logos, no watermark.",
+        "file": "assets/2026-12-24-clean-monitor-screen/images/step-4-6.jpg",
+        "kind": "photo",
+        "width": 1920,
+        "height": 1080,
+        "provider": "gemini-web",
+        "credit": null,
+        "text": "Dip one corner of the cloth into the bowl.",
+        "wordStart": 61,
+        "focus": null,
+        "notes": null,
+        "fx": null,
+        "punchOn": null,
+        "compareFile": null,
+        "compareLabels": null
+      },
+      "start": 11.6,
+      "duration": 4.866666666666666,
+      "segments": [
+        {
+          "id": "short-step-3",
+          "file": "assets/2026-12-24-clean-monitor-screen/audio/short-step-3.mp3",
+          "at": 11.6,
+          "duration": 4.504671,
+          "words": [
+            {
+              "w": "Three.",
+              "s": 0,
+              "e": 0.569
+            },
+            {
+              "w": "For",
+              "s": 0.894,
+              "e": 1.068
+            },
+            {
+              "w": "smudges,",
+              "s": 1.126,
+              "e": 1.753
+            },
+            {
+              "w": "dampen",
+              "s": 1.904,
+              "e": 2.299
+            },
+            {
+              "w": "the",
+              "s": 2.369,
+              "e": 2.438
+            },
+            {
+              "w": "cloth,",
+              "s": 2.473,
+              "e": 2.996
+            },
+            {
+              "w": "never",
+              "s": 3.24,
+              "e": 3.53
+            },
+            {
+              "w": "the",
+              "s": 3.611,
+              "e": 3.692
+            },
+            {
+              "w": "screen.",
+              "s": 3.739,
+              "e": 4.505
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "short-cta",
+      "start": 16.466666666666665,
+      "duration": 2.533333333333333,
+      "segments": [
+        {
+          "id": "short-cta",
+          "file": "assets/2026-12-24-clean-monitor-screen/audio/short-cta.mp3",
+          "at": 16.466666666666665,
+          "duration": 1.532517,
+          "words": [
+            {
+              "w": "Full",
+              "s": 0,
+              "e": 0.255
+            },
+            {
+              "w": "guide",
+              "s": 0.325,
+              "e": 0.65
+            },
+            {
+              "w": "on",
+              "s": 0.685,
+              "e": 0.755
+            },
+            {
+              "w": "the",
+              "s": 0.801,
+              "e": 0.871
+            },
+            {
+              "w": "channel.",
+              "s": 0.906,
+              "e": 1.533
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

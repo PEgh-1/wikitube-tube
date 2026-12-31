@@ -1,0 +1,44 @@
+{
+  "startedAt": "2026-12-31T21:27:11.812Z",
+  "mock": false,
+  "skipUpload": true,
+  "steps": [
+    {
+      "id": "generate",
+      "status": "ok",
+      "seconds": 0
+    },
+    {
+      "id": "tts",
+      "status": "ok",
+      "seconds": 0
+    },
+    {
+      "id": "images",
+      "status": "ok",
+      "seconds": 0
+    },
+    {
+      "id": "render",
+      "status": "ok",
+      "seconds": 1178
+    },
+    {
+      "id": "srt",
+      "status": "ok",
+      "seconds": 0
+    },
+    {
+      "id": "qc",
+      "status": "ok",
+      "seconds": 17
+    },
+    {
+      "id": "upload",
+      "status": "skipped"
+    }
+  ],
+  "ok": true,
+  "finishedAt": "2026-12-31T21:47:06.981Z",
+  "episodeId": "2026-12-24-clean-monitor-screen"
+}

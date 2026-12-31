@@ -609,5 +609,25 @@
       "publishAt": "2026-12-28T11:30:00.000Z",
       "url": "https://youtube.com/shorts/gtTbL2-TOK0"
     }
+  },
+  {
+    "episodeId": "2026-11-03-clean-cast-iron-skillet",
+    "title": "How to Clean a Cast Iron Skillet (The Mistake That Makes It Rust)",
+    "long": {
+      "videoId": "tGAKNQi7xpU",
+      "publishAt": "2027-01-01T16:30:00.000Z",
+      "url": "https://youtu.be/tGAKNQi7xpU"
+    },
+    "short": {
+      "videoId": "9COhhSF_LGc",
+      "publishAt": "2027-01-01T17:00:00.000Z",
+      "url": "https://youtube.com/shorts/9COhhSF_LGc"
+    },
+    "uploadedAt": "2026-12-31T11:58:36.611Z",
+    "short2": {
+      "videoId": "f3OUe-LT9n4",
+      "publishAt": "2027-01-01T11:30:00.000Z",
+      "url": "https://youtube.com/shorts/f3OUe-LT9n4"
+    }
   }
 ]

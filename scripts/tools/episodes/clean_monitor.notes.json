@@ -366,7 +366,7 @@
    "cards": [
     {
      "shot": 1,
-     "on": "inside",
+     "on": "turn",
      "kind": "avoid",
      "title": "Avoid",
      "text": "Turning the monitor on to test it.",

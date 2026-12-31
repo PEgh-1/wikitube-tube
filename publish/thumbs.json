@@ -726,5 +726,36 @@
    "position": "85% 70%",
    "zoom": 1.45
   }
+ },
+ "2026-11-03-clean-cast-iron-skillet": {
+  "photo": "thumbs/castiron.jpg",
+  "lines": [
+   {
+    "text": "CLEAN",
+    "hi": true,
+    "size": 150
+   },
+   {
+    "text": "NO RUST",
+    "size": 130
+   }
+  ],
+  "badge": "CAST IRON",
+  "mascot": "chef",
+  "layout": "full",
+  "full": {
+   "lines": [
+    {
+     "text": "CLEAN"
+    },
+    {
+     "text": "NO RUST",
+     "hi": true
+    }
+   ],
+   "side": "left",
+   "position": "60% 50%",
+   "zoom": 1.0
+  }
  }
 }

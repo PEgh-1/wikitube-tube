@@ -757,5 +757,36 @@
    "position": "60% 50%",
    "zoom": 1.0
   }
+ },
+ "2026-12-24-clean-monitor-screen": {
+  "photo": "thumbs/monitor.jpg",
+  "lines": [
+   {
+    "text": "CLEAR",
+    "hi": true,
+    "size": 150
+   },
+   {
+    "text": "NO STREAKS",
+    "size": 130
+   }
+  ],
+  "badge": "MONITOR",
+  "mascot": "chef",
+  "layout": "full",
+  "full": {
+   "lines": [
+    {
+     "text": "CLEAR"
+    },
+    {
+     "text": "NO STREAKS",
+     "hi": true
+    }
+   ],
+   "side": "left",
+   "position": "50% 50%",
+   "zoom": 1.0
+  }
  }
 }

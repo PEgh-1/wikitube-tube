@@ -629,5 +629,25 @@
       "publishAt": "2027-01-01T11:30:00.000Z",
       "url": "https://youtube.com/shorts/f3OUe-LT9n4"
     }
+  },
+  {
+    "episodeId": "2026-12-24-clean-monitor-screen",
+    "title": "How to Clean a Monitor Screen the Right Way (Stop Using Glass Cleaner)",
+    "long": {
+      "videoId": "BIzlGls1KHs",
+      "publishAt": "2027-01-04T16:30:00.000Z",
+      "url": "https://youtu.be/BIzlGls1KHs"
+    },
+    "short": {
+      "videoId": "Jsq9q7PbGQw",
+      "publishAt": "2027-01-04T17:00:00.000Z",
+      "url": "https://youtube.com/shorts/Jsq9q7PbGQw"
+    },
+    "uploadedAt": "2026-12-31T21:58:27.404Z",
+    "short2": {
+      "videoId": "bjaE7bexatU",
+      "publishAt": "2027-01-04T11:30:00.000Z",
+      "url": "https://youtube.com/shorts/bjaE7bexatU"
+    }
   }
 ]
